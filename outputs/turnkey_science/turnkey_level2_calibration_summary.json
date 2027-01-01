@@ -1,0 +1,153 @@
+{
+  "wet_collodion_actinic_filter_profile": {
+    "filter_id": "Rutherfurd_1865_WetCollodion_Actinic_436nm",
+    "effective_wavelength_angstrom": 4368.64,
+    "pivot_wavelength_angstrom": 4324.78,
+    "fwhm_angstrom": 1215.0,
+    "half_power_range_angstrom": [
+      3695.0,
+      4910.0
+    ],
+    "red_cutoff_angstrom": 5420.0,
+    "svo_dat_file": "outputs/turnkey_science/filter_curves/Rutherfurd_1865_WetCollodion_Actinic_436nm.dat"
+  },
+  "master_ephemeris_plates_calibrated": 788,
+  "dated_plates_with_bjd_tdb": 538,
+  "sky_rectified_dedoubled_wcs_fits": [
+    {
+      "id": "cul:b2rbnzsgck",
+      "target": "pleiades_m45",
+      "matched_gaia_stars": 17,
+      "verified_stars_on_northup_wcs": 17,
+      "wcs_rms_arcsec": 0.452,
+      "northup_centroid_med_err_arcsec": 3.875,
+      "is_double_exposure": true,
+      "double_exp_shift_layer_px": [
+        -0.262,
+        32.533
+      ],
+      "northup_fits": "outputs/turnkey_science/sky_rectified_fits/cul_b2rbnzsgck_northup_dedoubled_wcs.fits"
+    },
+    {
+      "id": "cul:c2fqz619fk",
+      "target": "61_cygni",
+      "matched_gaia_stars": 5,
+      "verified_stars_on_northup_wcs": 5,
+      "wcs_rms_arcsec": 0.147,
+      "northup_centroid_med_err_arcsec": 4.613,
+      "is_double_exposure": true,
+      "double_exp_shift_layer_px": [
+        0.004,
+        10.632
+      ],
+      "northup_fits": "outputs/turnkey_science/sky_rectified_fits/cul_c2fqz619fk_northup_dedoubled_wcs.fits"
+    },
+    {
+      "id": "cul:h70rxwdkr5",
+      "target": "61_cygni",
+      "matched_gaia_stars": 9,
+      "verified_stars_on_northup_wcs": 9,
+      "wcs_rms_arcsec": 0.518,
+      "northup_centroid_med_err_arcsec": 5.383,
+      "is_double_exposure": true,
+      "double_exp_shift_layer_px": [
+        0.512,
+        12.364
+      ],
+      "northup_fits": "outputs/turnkey_science/sky_rectified_fits/cul_h70rxwdkr5_northup_dedoubled_wcs.fits"
+    },
+    {
+      "id": "cul:mpg4f4r0fg",
+      "target": "messier3_ngc5272",
+      "matched_gaia_stars": 84,
+      "verified_stars_on_northup_wcs": 84,
+      "wcs_rms_arcsec": 0.66,
+      "northup_centroid_med_err_arcsec": 1.012,
+      "is_double_exposure": false,
+      "double_exp_shift_layer_px": [
+        0.0,
+        0.0
+      ],
+      "northup_fits": "outputs/turnkey_science/sky_rectified_fits/cul_mpg4f4r0fg_northup_dedoubled_wcs.fits"
+    },
+    {
+      "id": "cul:0k6djhb3sj",
+      "target": "messier3_ngc5272",
+      "matched_gaia_stars": 122,
+      "verified_stars_on_northup_wcs": 122,
+      "wcs_rms_arcsec": 0.442,
+      "northup_centroid_med_err_arcsec": 1.384,
+      "is_double_exposure": false,
+      "double_exp_shift_layer_px": [
+        0.0,
+        0.0
+      ],
+      "northup_fits": "outputs/turnkey_science/sky_rectified_fits/cul_0k6djhb3sj_northup_dedoubled_wcs.fits"
+    }
+  ],
+  "upgraded_12hdu_science_fits_cubes": 12,
+  "cubes_with_embedded_celestial_wcs": 3,
+  "planetary_coordinate_gridded_maps": [
+    {
+      "id": "cul:dv41ns20kp",
+      "body": "moon",
+      "label": "1859-02-16 Full Moon (North-Up)",
+      "sub_observer_lon_deg": 1.54,
+      "sub_observer_lat_B0_deg": -1.32,
+      "lro_northup_pearson_r": 0.718,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_dv41ns20kp_moon_gridded_deconv.png"
+    },
+    {
+      "id": "cul:2rbnzs7r0j",
+      "body": "moon",
+      "label": "1859-03-09 Waxing Crescent (North-Up)",
+      "sub_observer_lon_deg": -5.55,
+      "sub_observer_lat_B0_deg": -6.66,
+      "lro_northup_pearson_r": 0.1715,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_2rbnzs7r0j_moon_gridded_deconv.png"
+    },
+    {
+      "id": "cul:hqbzkh1hbn",
+      "body": "moon",
+      "label": "1868-10-30 13-in Gibbous Moon (North-Up)",
+      "sub_observer_lon_deg": -4.55,
+      "sub_observer_lat_B0_deg": 6.32,
+      "lro_northup_pearson_r": 0.784,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_hqbzkh1hbn_moon_gridded_deconv.png"
+    },
+    {
+      "id": "cul:xwdbrv1dd5",
+      "body": "moon",
+      "label": "1877-02-21 First-Quarter LOLA Moon (North-Up)",
+      "sub_observer_lon_deg": -6.28,
+      "sub_observer_lat_B0_deg": -6.65,
+      "lro_northup_pearson_r": 0.8398,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_xwdbrv1dd5_moon_gridded_deconv.png"
+    },
+    {
+      "id": "cul:ghx3ffbq35",
+      "body": "sun",
+      "label": "1860-05-11 Cycle-10 Sunspots",
+      "sub_observer_lon_deg": 0.0,
+      "sub_observer_lat_B0_deg": -2.78,
+      "lro_northup_pearson_r": null,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_ghx3ffbq35_sun_gridded_deconv.png"
+    },
+    {
+      "id": "cul:mcvdnck1z4",
+      "body": "sun",
+      "label": "1860-07-18 NYC Solar Eclipse #1",
+      "sub_observer_lon_deg": 0.0,
+      "sub_observer_lat_B0_deg": 4.86,
+      "lro_northup_pearson_r": null,
+      "gridded_map_png": "outputs/turnkey_science/planetary_rectified/cul_mcvdnck1z4_sun_gridded_deconv.png"
+    }
+  ],
+  "turnkey_uniform_spectra": {
+    "turnkey_uniform_0p05A_spectra_exported": 139,
+    "median_2d_slit_smile_curvature_px": 0.635,
+    "csv_directory": "outputs/turnkey_science/spectra_uniform_csv",
+    "fits_hdu2_extname": "TURNKEY_0P05A"
+  },
+  "elapsed_seconds": 58.87
+}

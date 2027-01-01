@@ -1,0 +1,35 @@
+{
+  "total_archival_spectrum_records": 168,
+  "misfiled_non_spectrum_excluded": "cul:vdncjsxtv6 (Sirius Crossing the Meridian star-drift trail, Jan 31, 1866)",
+  "usable_spectrograms": 161,
+  "blind_wavelength_solved_count": 140,
+  "high_confidence_r_ge_070_count": 108,
+  "contact_positive_slides_identified_and_inverted": 9,
+  "contact_positive_slide_pids": [
+    "cul:0cfxpnw50q",
+    "cul:0rxwdbs32z",
+    "cul:1ns1rn8xfk",
+    "cul:2jm63xsrzj",
+    "cul:69p8cz94b8",
+    "cul:m905qfv29c",
+    "cul:n5tb2rbwwj",
+    "cul:nzs7h44rwb",
+    "cul:wh70rxwngn"
+  ],
+  "median_nso_fts_pearson_r": 0.8679,
+  "max_nso_fts_pearson_r": 0.9754,
+  "median_external_fraunhofer_line_centroid_rms_angstrom": 0.073,
+  "median_internal_dispersion_poly_smoothness_rms_angstrom": 0.058,
+  "median_empirical_resolving_power_R": 9935,
+  "peak_empirical_resolving_power_R": 38000,
+  "solved_wavelength_span_min_angstrom": 3576.5,
+  "solved_wavelength_span_max_angstrom": 5335.6,
+  "median_self_calibrated_gamma_HD": 1.176,
+  "gamma_HD_min_max_range": [
+    0.85,
+    2.45
+  ],
+  "all_168_fits_4_0_verified": true,
+  "total_fits_files_on_disk": 168,
+  "elapsed_seconds": 81.18
+}

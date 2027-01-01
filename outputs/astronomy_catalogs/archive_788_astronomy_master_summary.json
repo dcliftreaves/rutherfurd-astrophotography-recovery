@@ -1,0 +1,13 @@
+{
+  "total_plates_downloaded_and_recovered": 788,
+  "archive_wide_mean_snr_gain": 58.93,
+  "lunar_catalog_plates": 365,
+  "stereoscopic_double_moon_plates_measured": 97,
+  "solar_and_eclipse_plates_measured": 20,
+  "july_18_1860_eclipse_plates_timed": 10,
+  "stellar_plates_measured": 227,
+  "total_unique_stellar_sources_extracted": 8205,
+  "double_exposure_astrometric_plates": 64,
+  "fits_spectra_exported_and_classified": 168,
+  "total_fraunhofer_lines_cataloged": 15868
+}

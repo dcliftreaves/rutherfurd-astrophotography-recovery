@@ -1,0 +1,366 @@
+id,doi,title,date_verified,shelf_box,valid_disc,num_lunar_discs,lunar_radius_px,lunar_radius_mm,plate_scale_arcsec_per_mm,effective_focal_length_mm,measured_illumination_frac,ephemeris_illumination_frac,limb_psf_fwhm_arcsec,double_moon_baseline_mm,double_moon_baseline_arcsec,double_moon_trail_angle_deg,inscribed_notes
+cul:00000006wr,10.7916/9nm1-d123,[Moon],1862-02-13,Moon No 68 (RBML 28),True,1,313.7,30.37,30.87,6682.0,0.954,0.995,14.67,,,,Transcribed from slide: 8 S elongation / 7 in [illegible]
+cul:02v6wwq6h5,10.7916/0yqw-qp04,[Double Moon],1870-09-15,Moon No 69 (RBML 16),True,2,225.7,16.13,54.91,3757.0,0.63,0.683,20.51,25.49,1399.3,172.07,"Transcribed from slide: 5 / 3, 30, 05 / 3, 29, 45 / Sid time"
+cul:02v6wwq6h7,10.7916/vk2v-8n59,[Double Moon],1874-01-27,Moon No 46 (RBML 24),True,2,237.4,17.0,54.95,3754.0,0.828,0.81,27.35,40.1,2203.1,-179.46,"Transcribed from slide: 8, 55 M.T."
+cul:02v6wwq6h8,10.7916/z6k9-se18,[Sun],1866-02-03,Perseus,True,1,253.8,18.36,48.96,4213.0,1.0,0.852,31.74,,,,Transcribed from slide: noon / Ther 26 Bar 29.8
+cul:05qfttf60r,10.7916/59tf-ht43,[Moon],1859-03-13,Moon Andromadae No 67 (RBML 11),True,1,295.8,18.8,51.94,3971.0,0.623,0.712,13.75,,,,Transcribed from slide: 30 S
+cul:05qfttf60t,10.7916/4bw9-gz95,[Moon],1870-03-16,Moon No 70 (RBML 33),True,1,256.7,18.24,54.54,3782.0,1.0,0.995,32.49,,,,
+cul:08kprr55hd,10.7916/85sw-c180,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,463.6,26.13,35.79,5764.0,0.883,,14.21,,,,
+cul:08kprr55hf,10.7916/1gp3-4p68,[Double Moon],1870-08-13,Moon No 69 (RBML 16),True,2,232.3,16.45,55.01,3749.0,0.941,0.922,29.0,42.0,2310.3,-167.47,"Transcribed from slide: 00, 28, 20 / 00, 28, 40 / S, time"
+cul:08kprr55hg,10.7916/3yj6-h272,[Double Moon],1871-02-28,Moon No 52 (RBML 18),True,2,233.3,16.53,54.03,3818.0,0.646,0.655,16.3,36.05,1947.7,-0.51,"Transcribed from slide: 6, 30 sid time"
+cul:0gb5mkm4f5,10.7916/fq9a-2b64,[Moon],1868-11-04,Moon No 63 (RBML 1),True,1,244.7,17.47,54.48,3786.0,0.731,0.838,19.45,,,,Transcribed from slide: 1:30 am / 13 in 2.5 S
+cul:0p2ngf23gf,10.7916/w69t-pm80,[Moon],1862-02-10,Moon No 68 (RBML 28),True,1,309.8,29.58,30.64,6731.0,0.775,0.864,19.5,,,,Transcribed from slide: 10 S / elongation 8 1/2 ap
+cul:0rxwdbs32w,10.7916/8v7t-gt32,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,744.6,43.35,21.57,9563.0,0.595,,4.89,,,,
+cul:0rxwdbs32x,10.7916/5wgp-q924,[Moon],1862-04-12,Moon No 68 (RBML 28),True,1,342.9,31.69,30.85,6687.0,0.944,0.965,12.18,,,,Transcribed from slide: 14 S / 8 1/2 ap / elongation
+cul:0vt4b8h2d2,10.7916/yjsm-9y20,[Moon],1865-02-11,Moon No 66 (RBML 20),True,1,232.3,16.59,53.43,3860.0,0.979,0.98,35.25,,,,Transcribed from slide: 1/2 S
+cul:0vt4b8h2d3,10.7916/1yta-n242,[Moon],1874-10-26,Moon No 46 (RBML 24),True,1,250.2,17.98,55.35,3726.0,0.871,0.951,36.68,,,,"Transcribed from slide: 10h, 20m, m.t."
+cul:0vt4b8h2d6,10.7916/xjb9-cq94,[Moon],1862-04-13,Moon No 68 (RBML 28),True,1,321.9,30.02,32.89,6271.0,0.993,0.994,12.88,,,,Transcribed from slide: 7 S / 8 1/2 ap elongation
+cul:0vt4b8h2d7,10.7916/ggr3-ja25,[fabric?],1850,Perseus,True,1,484.0,34.92,26.77,7704.0,0.462,,8.39,,,,
+cul:0zpc86724s,10.7916/smg6-bg34,[Double Moon],1872-10-20,Moon No 62 (RBML 13),True,2,234.2,16.89,53.65,3844.0,0.782,0.795,24.07,38.19,2048.8,-0.42,"Transcribed from slide: 4, 33, M, T,"
+cul:0zpc86724t,10.7916/dryz-ag87,[Double Moon],1870-08-17,Moon No 69 (RBML 16),True,2,227.2,16.23,54.57,3779.0,0.244,0.615,23.45,38.83,2119.1,-47.41,"Transcribed from slide: 00, 07, 35 / 00, 07, 15 / S, Time"
+cul:15dv41p123,10.7916/nxc3-4m02,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,698.6,40.06,23.34,8837.0,0.797,,5.12,,,,
+cul:18931zd0n8,10.7916/hed1-pg74,[Moon],1865-10-08,Moon No 57 (RBML 17),True,1,233.4,14.94,64.98,3174.0,0.502,0.766,37.27,,,,Transcribed from slide: 2S
+cul:1c59zw4000,10.7916/tde3-ct30,[Moon],1850,Moon No 63 (RBML 1),True,1,259.1,18.47,50.63,4074.0,0.702,,36.74,,,,
+cul:1g1jwstzh0,10.7916/v2t1-ab85,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,779.8,43.98,21.26,9703.0,0.634,,3.91,,,,
+cul:1jwstqjxxb,10.7916/yjsd-x391,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,344.6,25.04,36.05,5722.0,0.989,0.985,15.27,,,,Transcribed from slide: elongation / 1 S 1.01 focus
+cul:1jwstqjxxc,10.7916/yfrs-9w89,[Moon],1865-04-08,Moon No 57 (RBML 17),True,1,240.1,17.38,50.73,4066.0,0.542,0.961,32.96,,,,Transcribed from slide: 4 1/2 S hazy
+cul:1rn8pk0x08,10.7916/gaxy-v142,[Double Moon],1870-08-15,Moon No 69 (RBML 16),True,2,231.9,16.89,52.75,3910.0,0.684,0.788,17.88,44.96,2371.8,4.79,"Transcribed from slide: 22, 41, 20 / 22, 41, 00 / S time"
+cul:1rn8pk0x09,10.7916/0n68-h996,[Triple Moon],1874-05-21,Moon No 66 (RBML 20),True,3,229.9,16.82,53.94,3824.0,0.262,0.398,20.2,53.85,2904.5,179.88,"Transcribed from slide: 8, 58, M T"
+cul:1vhhmgqwcb,10.7916/ap2d-pk57,[Moon],1868-11-23,Moon No 63 (RBML 1),True,1,226.1,16.16,55.19,3737.0,0.55,0.668,35.27,,,,Transcribed from slide: 13 in / 2 S
+cul:2280gb5vkc,10.7916/ys2d-cg25,[Moon],1868-11-04,Moon No 63 (RBML 1),True,1,242.4,17.48,54.48,3786.0,0.263,0.839,43.3,,,,Transcribed from slide: 1:15 am 2.5 S
+cul:2547d7wv2f,10.7916/450h-fg58,[Moon],1873-12-31,Moon No 52 (RBML 18),True,1,237.7,17.02,55.19,3737.0,0.977,0.967,27.06,,,,"Transcribed from slide: 9, 25"
+cul:2547d7wv2g,10.7916/jagn-e994,[Moon],1862-02-13,Moon No 68 (RBML 28),True,1,317.2,30.18,31.07,6640.0,0.969,0.995,18.13,,,,Transcribed from slide: 7 S elongation / 7 m [illegible]
+cul:280gb5mtkr,10.7916/xz5g-x331,[Double Moon],1871-11-25,Moon No 52 (RBML 18),True,2,232.1,16.47,54.18,3807.0,0.995,0.991,15.98,33.76,1829.4,-178.51,"Transcribed from slide: 10, 22, Mean time"
+cul:280gb5mtks,10.7916/rgvr-y270,[Moon],1862-04-06,Moon No 68 (RBML 28),True,1,201.6,18.52,48.5,4253.0,0.435,0.46,59.31,,,,Transcribed from slide: 12 S / 8 3/4 ap.
+cul:280gb5mtkt,10.7916/0vnh-y447,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,399.7,34.8,25.86,7977.0,0.729,0.773,27.59,,,,Transcribed from slide: Std Time 8h 23m 20s / Att. therm 65[degree symbol] Mic. 7;2 Scale 97.0 / Plate Carbutt A. Exp.1.3S [written as 1 S[superscript].3]
+cul:2bvq83bt7m,10.7916/2d5d-1854,[Moon],1862-02-09,Moon No 68 (RBML 28),True,1,307.1,29.25,30.7,6719.0,0.712,0.791,19.76,,,,Transcribed from slide: 12 S / elongation 6 1/2 ap
+cul:2fqz612sn4,10.7916/8z6p-2h82,[Moon],1865-02-09,Moon No 66 (RBML 20),True,1,347.3,24.82,36.04,5724.0,0.999,0.995,12.4,,,,Transcribed from slide: 1 S / elongator
+cul:2fqz612sn5,10.7916/dmjx-s965,[Moon],1865-01,Moon No 66 (RBML 20),True,1,227.7,16.4,57.0,3618.0,0.584,,20.95,,,,Transcribed from slide: [illegible] 3 1/2 S
+cul:2jm63xsrzf,10.7916/q6ry-ep04,[Double Moon],1874-01-25,Moon No 51 (RBML 15),True,2,245.3,17.68,53.81,3833.0,0.54,0.618,19.83,36.26,1951.1,179.9,"Transcribed from slide: 7, 55"
+cul:2jm63xsrzh,10.7916/1kfc-yj59,[Moon],1865-10-10,Moon No 46 (RBML 24),True,1,251.3,17.97,52.36,3939.0,0.594,0.557,29.63,,,,Transcribed from slide: Am / 3 S
+cul:2ngf1vhrj8,10.7916/nq6y-6809,[Moon],1866-07-26,Moon No 63 (RBML 1),True,1,240.8,17.09,53.56,3851.0,0.545,0.995,31.87,,,,Transcribed from slide: 1 s
+cul:2rbnzs7r0g,10.7916/traz-1v13,[Moon],1868-11-24,Moon No 63 (RBML 1),True,1,252.2,17.75,50.62,4074.0,0.158,0.755,17.79,,,,Transcribed from slide: 13 in / 2 1/2 S
+cul:2rbnzs7r0j,10.7916/s8dv-zp83,[Moon],1859-03-09,Moon No 73 (RBML 09),True,1,307.5,19.82,47.67,4327.0,0.293,0.276,29.43,,,,Transcribed from slide: 35 S
+cul:2v6wwpzqhw,10.7916/055m-xq05,[Moon],1859-03-16,Moon Andromadae No 67 (RBML 11),True,1,306.2,19.54,50.19,4109.0,0.554,0.956,14.58,,,,Transcribed from slide: 15 S
+cul:34tmpg4p2v,10.7916/xq15-xc65,[Moon],1864-11-14,Moon No 51 (RBML 15),True,1,247.0,17.98,52.88,3901.0,0.675,0.976,20.28,,,,Transcribed from slide: open 1/2 Sec
+cul:34tmpg4p2w,10.7916/s0xk-dx20,[Moon],1865-02-04,Moon No 66 (RBML 20),True,1,243.2,17.61,52.93,3897.0,0.599,0.714,27.03,,,,Transcribed from slide: 9 in ap 3 1/2 S
+cul:34tmpg4p2x,10.7916/e53v-pv89,[Moon],1865-10-06,Moon No 46 (RBML 24),True,1,254.1,18.27,54.47,3787.0,0.737,0.93,23.21,,,,Transcribed from slide: 2 S
+cul:34tmpg4p2z,10.7916/r890-vh75,[Moon],1862-04-13,Moon No 68 (RBML 28),True,1,322.1,29.94,32.98,6254.0,0.98,0.994,11.56,,,,Transcribed from slide: 7 S / 8 1/2 ap elongation / elongation placed since last night / newer [never?] focus
+cul:37pvmcvnr6,10.7916/pa6k-k225,[Moon],1859-01-19,Moon No 73 (RBML 09),True,1,309.6,19.96,49.99,4126.0,1.0,0.981,24.37,,,,
+cul:3bk3j9kn3h,10.7916/w32r-mp72,[Moon],1862-04-10,Moon No 68 (RBML 28),True,1,213.2,19.64,48.36,4265.0,0.721,0.838,23.76,,,,Transcribed from slide: 4. S / 8 1/2 aperture
+cul:3bk3j9kn3j,10.7916/wtve-qr06,[Double Moon],1876-08-04,Solar Spectrum,True,2,229.4,16.24,54.75,3767.0,1.0,0.999,14.96,48.49,2654.6,0.96,"Transcribed from slide: 12, 05"
+cul:3j9kd51m68,10.7916/9rww-na82,[Moon],1859-04-18,Moon Andromadae No 67 (RBML 11),True,1,284.5,18.11,51.06,4039.0,0.98,0.964,35.72,,,,Transcribed from slide: 8 S
+cul:3n5tb2rkhj,10.7916/e5b8-0d30,[Moon],1859-07-14,Moon No 73 (RBML 09),True,1,309.2,20.24,43.65,4726.0,0.884,1.0,27.47,,,,Transcribed from slide: 8 [PM?]
+cul:3n5tb2rkhk,10.7916/gk7p-g077,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,235.2,16.87,53.51,3855.0,0.988,0.985,16.91,,,,Transcribed from slide: 1/2 S
+cul:3n5tb2rkhm,10.7916/6ptp-g116,[Moon],1865-10-08,Moon No 57 (RBML 17),True,1,255.4,18.74,51.83,3979.0,0.694,0.766,24.16,,,,Transcribed from slide: 2 S
+cul:3n5tb2rkhn,10.7916/2w81-rr22,[Double Moon],1874-03-26,Moon No 52 (RBML 18),True,2,233.5,17.08,52.92,3898.0,0.637,0.713,17.4,35.34,1870.2,178.77,"Transcribed from slide: 9, 10 M, T,"
+cul:3n5tb2rkhp,10.7916/aar0-z432,[Moon],1865-02-11,Moon No 66 (RBML 20),True,1,232.4,16.62,53.32,3868.0,0.981,0.98,21.05,,,,Transcribed from slide: 1/2 S
+cul:3r2280gk1p,10.7916/4e75-2k62,[Double Moon],1872-11-21,Moon No 62 (RBML 13),True,2,226.5,16.37,54.09,3814.0,0.62,0.607,18.09,30.74,1662.9,-0.5,"Transcribed from slide: 1[?], 54 6 [illegible] time"
+cul:3r2280gk1q,10.7916/vf9y-n196,[Moon],1850,Moon No 70 (RBML 33),True,1,232.8,16.71,55.95,3687.0,0.991,,18.1,,,,
+cul:3r2280gk1r,10.7916/x1rg-km81,[Moon],1865-11-07,Perseus,True,1,248.2,17.47,54.11,3812.0,0.531,0.716,28.46,,,,Transcribed from slide: full ap 4 sec
+cul:3tx95x6jpf,10.7916/4bpb-km65,[Moon],1859-03-16,Moon Andromadae No 67 (RBML 11),True,1,303.4,19.52,50.25,4105.0,0.821,0.956,16.69,,,,Transcribed from slide: 15 S
+cul:3xsj3txj65,10.7916/j28v-4597,[Moon],1859-03-10,Moon Andromadae No 67 (RBML 11),True,1,294.0,18.73,50.92,4051.0,0.224,0.379,55.72,,,,Transcribed from slide: 25 [S]
+cul:3xsj3txj66,10.7916/52j2-kf35,[Double Moon],1870-08-14,Moon No 69 (RBML 16),True,2,235.5,16.42,54.64,3775.0,0.298,0.861,25.62,34.74,1898.0,-0.21,"Transcribed from slide: 22, 19, 20 / 22, 19, 40 / S, time"
+cul:3xsj3txj67,10.7916/cmfw-2z67,[Moon],1865-02-02,Moon No 66 (RBML 20),True,1,250.9,17.94,53.17,3879.0,0.456,0.506,31.51,,,,Transcribed from slide: 2 S
+cul:41ns1rnhn5,10.7916/4p5g-nq72,[Moon],1865-02-06,Moon No 66 (RBML 20),True,1,354.1,25.17,36.3,5682.0,0.743,0.877,25.87,,,,Transcribed from slide: 3 1/2 S
+cul:4b8gthtgb0,10.7916/bx8x-8f92,[Double Moon],1872-01-17,Moon No 46 (RBML 24),True,2,233.9,16.8,54.02,3818.0,0.473,0.56,21.19,34.34,1854.9,179.5,"Transcribed from slide: 8, 17 M.T."
+cul:4b8gthtgb1,10.7916/tf1p-pp19,[Moon],1865-01-11,Moon No 70 (RBML 33),True,1,238.4,17.13,53.13,3882.0,0.999,0.998,23.59,,,,Transcribed from slide: 9 in ap 3/4 S
+cul:4f4qrfjft3,10.7916/4a92-js47,[Moon],1859-03-16,Moon Andromadae No 67 (RBML 11),True,1,295.4,18.83,52.09,3960.0,0.959,0.956,13.72,,,,Transcribed from slide: 15 S
+cul:4f4qrfjft4,10.7916/dn4y-1s27,[Double Moon],1872-10-20,Moon No 62 (RBML 13),True,2,234.6,16.69,54.27,3800.0,0.816,0.795,17.9,37.58,2039.4,179.39,"Transcribed from slide: 4, 21 M.T."
+cul:4f4qrfjft5,10.7916/ms4a-dw39,[Moon],1850,Moon No 68 (RBML 28),True,1,314.0,30.45,30.71,6718.0,0.984,,12.13,,,,
+cul:4j0zpc8f3f,10.7916/zbb0-ap42,[Moon],1863-12-19,Moon Castor No 34 (RBML 14),True,1,341.7,19.47,47.73,4322.0,0.648,0.767,15.79,,,,Transcribed from slide: Corrector / 10.S
+cul:4j0zpc8f3g,10.7916/9jnq-y855,[Moon],1870-05-14,Moon No 70 (RBML 33),True,1,259.8,18.67,53.45,3859.0,1.0,0.998,32.1,,,,"Transcribed from slide: 2 / 15, 11, 02 Sid Time"
+cul:4j0zpc8f3h,10.7916/bjyw-5033,[unidentified],1850,Perseus,True,1,601.8,43.99,21.25,9705.0,0.707,,16.21,,,,
+cul:4qrfj6qd66,10.7916/deng-xh93,[Moon],1864-12-12,Moon No 42 (RBML 4),True,1,269.9,15.49,60.64,3401.0,0.936,0.999,32.23,,,,Transcribed from slide: 1/2 S
+cul:4qrfj6qd67,10.7916/9g55-vj73,[Double Moon],1872-10-22,Moon No 62 (RBML 13),True,2,138.7,9.9,89.98,2292.0,0.712,0.62,24.44,39.93,3593.2,-6.53,"Transcribed from slide: 2, 46, [illegible] in, Alt [?] ? S, [illegible]"
+cul:4qrfj6qd68,10.7916/1bbs-2p72,[Moon],1876-04-06,Moon No 48 (RBML 19),True,1,238.4,16.85,55.46,3719.0,0.982,0.968,21.6,,,,"Transcribed from slide: 10, 30"
+cul:4tmpg4fcmd,10.7916/ejjc-gk09,[Double Moon],1870-08-07,Moon No 69 (RBML 16),True,2,243.1,17.27,55.33,3728.0,0.323,0.876,22.49,32.93,1822.1,0.02,"Transcribed from slide: 19, 51, 00 / 19, 50, 40"
+cul:4xgxd25c0m,10.7916/breh-4745,[Moon],1865-01-08,Moon No 51 (RBML 15),True,1,246.0,17.61,52.99,3892.0,0.833,0.913,31.66,,,,Transcribed from slide: 1 1/2 S / Hazy
+cul:4xgxd25c0n,10.7916/05dp-gp06,[Plate],1866-05-22,Star Plates Meas. Micron. Photos. No 59 (RBML 27),True,1,160.2,15.3,58.86,3504.0,0.697,0.666,99.86,,,,"Transcribed from slide: S / Plate No 9 / Measured June 9th 1866 / 8 / 9/ May 22, 1866 / 4 exposures of 3. m / 1st began at 12h, 58m ST / last began at 13, 8, 30 / Hill's collodion + old [illegible] / moon shining on objective about 5[degree symbol] from plate / [illegible] 21 [illegible] / Bar. 29.932 / Ther. 53[degree] / ex do. 47[deg]."
+cul:4xgxd25c0p,10.7916/aqtq-6k87,[Sun?],1850,Sun Moon No 9 (RBML 31),True,1,407.1,28.89,32.36,6374.0,0.666,,9.84,,,,
+cul:51c59zwbkx,10.7916/gevn-hf07,[Moon],1862-01-09,Moon No 68 (RBML 28),True,1,305.3,29.12,30.38,6790.0,0.562,0.698,27.12,,,,Transcribed from slide: 9 [illegible] elongation / 15 S hazy [?]
+cul:547d7wmbb5,10.7916/7fpj-h196,[Moon],1864-11-14,Moon No 51 (RBML 15),True,1,239.7,17.37,54.73,3769.0,0.428,0.976,19.41,,,,Transcribed from slide: 8 1/2 ap 3/4 sec
+cul:59zw3r2975,10.7916/v57f-z671,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,234.1,16.81,53.69,3842.0,0.999,0.985,23.79,,,,Transcribed from slide: 1/2 S
+cul:59zw3r2976,10.7916/fwc7-1h21,[Double Moon],1870-09-13,Moon No 69 (RBML 16),True,1,226.3,16.43,53.83,3832.0,0.651,0.841,14.32,,,,"Transcribed from slide: 5 / 4, 02, 20 / 4, 02, 00 / Sid time"
+cul:5dv41ns8n2,10.7916/jes8-0x18,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,236.3,17.27,52.26,3947.0,0.997,0.985,19.14,,,,Transcribed from slide: 1/2 S
+cul:5dv41ns8n3,10.7916/9rsh-vh38,[Moon],1862-01-09,Moon No 68 (RBML 28),True,1,303.2,29.02,30.48,6767.0,0.586,0.698,31.94,,,,Transcribed from slide: 8 1/2 elongation / 20 S
+cul:5dv41ns8n4,10.7916/gmft-1w35,[Double Moon],1870-10-13,Moon No 76 (RBML 32),True,2,299.0,23.9,37.0,5575.0,0.767,0.825,11.67,59.23,2191.4,179.74,Transcribed from slide: N [o3?]
+cul:5hqbzkh876,10.7916/35q5-9f34,[Moon],1866-10-28,Moon No 63 (RBML 1),True,1,255.3,18.27,53.02,3890.0,0.703,0.666,31.8,,,,Transcribed from slide: ap 5 1/2 S
+cul:5hqbzkh877,10.7916/rdaz-7x05,[Moon],1865-01-11,Moon No 51 (RBML 15),True,1,354.7,25.77,35.31,5841.0,0.989,0.998,9.19,,,,Transcribed from slide: elongator / 1 S
+cul:5hqbzkh878,10.7916/41cs-8f60,[Double Moon],1876-01-07,Moon No 48 (RBML 19),True,2,256.4,18.08,54.7,3771.0,0.794,0.855,17.43,41.19,2253.2,-179.81,"Transcribed from slide: 8, 35"
+cul:5hqbzkh879,10.7916/5c2z-8438,[Double Moon],1870-09-15,Moon No 46 (RBML 24),True,2,224.2,16.35,54.19,3807.0,0.69,0.683,23.55,29.28,1586.4,0.6,"Transcribed from slide: 2, 10, 45, / 2, 10, 25 / Sid time"
+cul:5mkkwh77qf,10.7916/gf8z-0t09,[Double Moon],1871-07-07,Moon No 52 (RBML 18),True,2,566.9,39.7,23.35,8832.0,0.347,0.646,2.91,36.03,841.5,150.22,"Transcribed from slide: 22, 47, 30 Sid time"
+cul:5qfttdz73w,10.7916/11fn-h324,[Double Moon],1876-02-05,Moon No 48 (RBML 19),True,2,253.9,18.21,53.96,3822.0,0.67,0.822,20.2,32.47,1752.0,-0.0,"Transcribed from slide: 9, 10 [date duplicated]"
+cul:5tb2rbp6nr,10.7916/r5qk-qy92,[Moon],1859-03-10,Moon No 73 (RBML 09),True,1,299.2,19.45,49.03,4207.0,0.217,0.379,66.82,,,,Transcribed from slide: 25 S
+cul:5tb2rbp6nt,10.7916/5dbw-mc10,[Moon],1876-01-11,Moon No 48 (RBML 19),True,1,252.4,18.16,54.42,3790.0,0.995,0.988,22.06,,,,"Transcribed from slide: 10 h [superscript], 20 m [superscript]"
+cul:612jm645pq,10.7916/q7h5-5417,[Double Moon],1872-04-14,Moon No 62 (RBML 13),True,1,665.7,47.62,18.61,11081.0,0.215,0.422,2.13,,,,"Transcribed from slide: 9, 30 M.T."
+cul:612jm645pr,10.7916/b3qf-mc70,[Moon],1865-02-09,Moon No 66 (RBML 20),True,1,346.2,24.87,35.96,5736.0,0.98,0.995,11.51,,,,Transcribed from slide: 1 S / elongator
+cul:63xsj3v57r,10.7916/w535-8f73,[Moon],1862-04-06,Moon No 68 (RBML 28),True,1,315.3,29.24,30.72,6715.0,0.286,0.46,19.07,,,,Transcribed from slide: 20 S / 11 1/4 ap elongator
+cul:6djh9w13rc,10.7916/rbkb-9k16,[Double Moon],1877-02-21,Moon No 48 (RBML 19),True,2,247.2,17.59,54.65,3774.0,0.508,0.602,18.08,30.0,1639.4,0.34,"Transcribed from slide: 9, 20"
+cul:6hdr7sr38d,10.7916/gcv2-0z49,[Double Moon],1870-08-14,Moon No 69 (RBML 16),True,2,230.5,16.58,54.1,3813.0,0.743,0.861,25.98,35.0,1893.4,-179.66,"Transcribed from slide: 22, 06, 20 / 22, 06, 40 / S. T. / 2"
+cul:6q573n627w,10.7916/kp3b-xf23,[Moon],1862-01-09,Moon No 68 (RBML 28),True,1,303.7,29.07,30.43,6778.0,0.565,0.698,33.17,,,,Transcribed from slide: 7 in ap elongation / 20 S
+cul:6q573n627z,10.7916/myqb-me86,[Double Moon],1876-06-01,Solar Spectrum,True,2,238.2,16.68,54.79,3765.0,0.668,0.783,16.87,34.38,1883.5,-90.24,"Transcribed from slide: 09, 05"
+cul:6wwpzgn18m,10.7916/ekcg-fz49,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,727.1,40.82,22.9,9005.0,0.575,,4.71,,,,
+cul:6wwpzgn18n,10.7916/4cfj-mq79,[Double Moon],1874-01-27,Moon No 52 (RBML 18),True,2,235.7,16.86,55.39,3724.0,0.816,0.81,24.86,43.31,2399.0,179.87,"Transcribed from slide: 9, 10 MT"
+cul:70rxwdc0s5,10.7916/41es-5h62,[Moon],1872-01-24,Moon No 62 (RBML 13),True,1,231.0,16.61,53.37,3865.0,0.989,0.996,17.37,,,,"Transcribed from slide: 8, 55, M.T."
+cul:70rxwdc0s8,10.7916/ygaz-2651,[Moon],1859-04-18,Moon No 76 (RBML 32),True,1,273.4,15.32,60.37,3417.0,0.968,0.964,38.79,,,,"Transcribed from slide: 6, S."
+cul:76hdr7sztz,10.7916/a9n3-h758,[Double Moon],1872-11-19,Moon No 62 (RBML 13),True,2,228.7,16.44,54.08,3814.0,0.746,0.78,19.83,34.44,1862.8,179.69,"Transcribed from slide: 5, 08, 00 M, T,"
+cul:76hdr7szv0,10.7916/rzjk-bg63,[Double Moon],1871-03-28,Moon No 52 (RBML 18),True,2,228.2,16.35,54.61,3777.0,0.451,0.483,20.05,27.57,1505.6,0.31,"Transcribed from slide: [the following is crossed out: 9, 12, 35 Sid Time] 8, 56, 15 / Sid time"
+cul:76hdr7szv1,10.7916/k9j3-j554,[Moon],1876-01-12,Moon No 48 (RBML 19),True,1,114.4,7.95,122.88,1679.0,0.418,0.951,193.89,,,,"Transcribed from slide: 10 h [superscript], 05 m [superscript]"
+cul:76hdr7szv3,10.7916/0j4s-1a82,[Double Moon],1870-04-21,Moon No 76 (RBML 32),True,2,285.5,21.56,43.29,4765.0,0.576,0.561,13.76,31.41,1359.6,-91.28,"Transcribed from slide: 18, 06 37 / 18, 07, 97"
+cul:79cnp5hz8z,10.7916/zgf4-mp15,[Moon],1864-11-06,Moon No 42 (RBML 4),True,1,315.6,17.57,54.87,3759.0,0.8,0.512,18.7,,,,Transcribed from slide: 4 1/2 sec / clouds
+cul:79cnp5hz90,10.7916/r8m4-a928,[Double Moon],1873-06-05,Moon No 62 (RBML 13),True,2,229.8,16.48,54.88,3758.0,0.674,0.761,20.26,37.64,2065.6,178.99,"Transcribed from slide: 10h, 13m, M.T."
+cul:7h44j0zx8z,10.7916/411v-m072,[Moon],1850,Moon No 42 (RBML 4),True,1,318.2,17.66,52.94,3896.0,0.931,,13.61,,,,
+cul:7pvmcvdw8j,10.7916/40tf-bx87,[Moon],1863-02-11,Moon No 66 (RBML 20),True,1,231.3,16.64,58.04,3554.0,0.984,0.427,22.25,,,,Transcribed from slide: 1/2 S / ap [illegible--is full?]
+cul:7sqv9s4vtk,10.7916/5n3b-kf44,[Moon],1868-11-24,Moon No 63 (RBML 1),True,1,229.3,16.3,55.12,3742.0,0.546,0.755,27.23,,,,Transcribed from slide: 13 in / 2 1/2 S
+cul:7sqv9s4vtm,10.7916/505t-qc53,[Moon],1865-01-18,Moon No 66 (RBML 20),True,1,229.0,16.65,53.38,3864.0,0.568,0.595,18.14,,,,Transcribed from slide: am / 3 1/2 S
+cul:7wm37pvv88,10.7916/jgdp-9b39,[Double Moon],1870-09-14,Moon No 69 (RBML 16),True,2,173.7,12.51,70.65,2920.0,0.738,0.767,17.53,35.39,2500.2,3.91,"Transcribed from slide: 2, 16, 30 / 2, 16, 30 / Sid time"
+cul:7wm37pvv89,10.7916/c58k-ky79,[Moon],1862-01-07,Moon No 68 (RBML 28),True,1,193.7,18.46,48.28,4272.0,0.449,0.514,65.63,,,,Transcribed from slide: 15 S / 7 in aperture
+cul:80gb5mkttb,10.7916/gm79-z822,[Moon],1868-11-24,Moon No 63 (RBML 1),True,1,226.5,16.09,55.84,3694.0,0.679,0.755,26.29,,,,Transcribed from slide: 13 in / 2 1/2 S
+cul:80gb5mkttc,10.7916/dhxk-ex31,[Moon],1865-02-09,Moon No 66 (RBML 20),True,1,347.0,24.61,36.35,5675.0,1.0,0.995,15.51,,,,Transcribed from slide: 1 S / elongator
+cul:80gb5mkttd,10.7916/16r3-4131,[Moon],1865-10-10,Moon No 46 (RBML 24),True,1,252.6,18.03,52.18,3953.0,0.611,0.557,30.12,,,,
+cul:80gb5mkttf,10.7916/bsdr-t822,[Moon],1865-10-10,Moon No 46 (RBML 24),True,1,252.4,18.08,52.04,3963.0,0.249,0.557,53.72,,,,
+cul:83bk3j9tfj,10.7916/2zeq-6g32,[Double Moon],1871-07-07,Moon No 52 (RBML 18),True,2,234.9,17.22,53.84,3831.0,0.57,0.646,16.45,36.43,1961.4,-179.59,
+cul:83bk3j9tfk,10.7916/gxj7-ce62,[Moon],1850,Moon No 68 (RBML 28),True,1,455.8,43.53,21.48,9603.0,0.238,,14.53,,,,Positive image
+cul:8931zcrs7w,10.7916/jfwy-2761,[Double Moon],1871-06-26,Moon No 46 (RBML 24),True,2,245.5,17.63,54.45,3788.0,0.519,0.626,15.82,39.45,2148.1,0.37,"Transcribed from slide: 15, 54, 30 / Sid time"
+cul:8931zcrs7z,10.7916/7281-z114,[Moon],1877-01-31,Solar Spectrum,True,1,252.3,18.36,53.43,3860.0,0.93,0.892,23.4,,,,"Transcribed from slide: 9 / 10, 05"
+cul:8cz8w9grw6,10.7916/vv5k-3w86,[Moon],1868-11-04,Moon No 63 (RBML 1),True,1,244.0,17.45,54.6,3777.0,0.745,0.826,14.14,,,,Transcribed from slide: 1 . 5 am 2.5 S 13 in
+cul:8cz8w9grw7,10.7916/1vc6-4y81,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,402.8,34.84,25.82,7988.0,0.731,0.773,24.98,,,,"Transcribed from slide: Std. Time 8h 2m 25s / Att. therm. 65[degree symbol] Mic. 7;2 Scale 98.5 / Plate, Carbutt A. Exp. 1.5S"
+cul:8pk0p2nqcg,10.7916/jpes-h316,[Moon],1865-02-04,Moon No 66 (RBML 20),True,1,246.5,17.93,51.99,3967.0,0.606,0.714,31.45,,,,Transcribed from slide: 9 in ap / cloudy 6 1/2 sec
+cul:8sf7m0cptk,10.7916/x76c-7182,[Moon],1864-11-16,Moon No 42 (RBML 4),True,1,310.0,17.39,53.22,3876.0,0.725,0.869,13.03,,,,Transcribed from slide: open 2 1/2 S / Hazy
+cul:8sf7m0cptm,10.7916/yt8e-f608,[untitled],1850,Moon Castor No 34 (RBML 14),True,1,531.6,30.03,31.13,6625.0,0.47,,8.61,,,,
+cul:8sf7m0cptn,10.7916/r7dn-1715,[Double Moon],1876-08-04,Solar Spectrum,True,2,229.1,16.03,55.47,3719.0,0.999,0.999,15.78,44.54,2470.5,0.27,"Transcribed from slide: 11, 55"
+cul:905qfttnsp,10.7916/ytvj-yk71,[Double Moon],1870-08-19,Moon No 69 (RBML 16),True,2,227.2,16.35,54.55,3781.0,0.454,0.426,16.09,27.76,1514.3,-179.54,"Transcribed from slide: 00, 53, 50 / 00, 53, 30"
+cul:95x69p8mqf,10.7916/e1fw-t635,[Moon],1864-12-04,Moon No 42 (RBML 4),True,1,325.6,18.14,53.27,3872.0,0.24,0.363,22.67,,,,Transcribed from slide: 6 S open
+cul:98sf7m0mbs,10.7916/6h3k-0c77,[Moon],1874-02-27,Moon No 69 (RBML 16),True,1,229.0,16.39,54.95,3754.0,0.811,0.909,39.81,,,,"Transcribed from slide: 7, 50 M.T."
+cul:9kd51c5jz4,10.7916/g0t8-a312,[Double Moon],1871-06-27,Moon No 52 (RBML 18),True,2,248.6,17.81,54.65,3775.0,0.651,0.733,17.16,30.07,1643.1,-179.82,"Transcribed from slide: 16, 40, 00 / Sid time"
+cul:9p8cz8wjfz,10.7916/qdpq-xf67,[Moon],1850,Moon No 42 (RBML 4),True,1,311.5,17.5,53.42,3861.0,0.921,,22.05,,,,
+cul:9p8cz8wjg0,10.7916/mvdc-f736,[Sun?],1850,Sun Moon No 9 (RBML 31),True,1,496.9,35.95,26.01,7930.0,0.322,,10.23,,,,
+cul:9s4mw6mhxc,10.7916/q2hj-vw85,[Double Moon],1871-07-07,Moon No 52 (RBML 18),True,2,245.7,17.13,54.12,3811.0,0.55,0.646,16.13,33.25,1799.6,0.76,"Transcribed from slide: Sid time 21 h [superscript], 48m [superscript], 00 / 2 [in the corner]"
+cul:9zw3r22h42,10.7916/egv1-4k70,[Double Moon],1870-09-11,Moon No 46 (RBML 24),True,2,226.6,16.33,54.61,3777.0,0.934,0.953,23.94,33.58,1833.7,178.17,"Transcribed from slide: 24, 01, 30 / 24, 01, 10 / S, Time"
+cul:b2rbnzsgcg,10.7916/0mzk-mj46,[Moon],1870-03-28,Moon No 56 (RBML 2),True,1,251.2,18.09,49.42,4174.0,0.279,0.081,23.53,,,,
+cul:b8gtht7ffk,10.7916/cx2c-rt86,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,726.2,40.21,23.25,8871.0,0.496,,4.68,,,,
+cul:b8gtht7ffm,10.7916/e8jb-sx39,[Sun?],1871-08,Sun Moon No 9 (RBML 31),True,1,498.7,35.28,26.5,7783.0,0.285,,16.24,,,,
+cul:b8gtht7ffn,10.7916/5zab-8r10,[unidentified],1850,Perseus,True,1,386.9,27.89,33.52,6153.0,0.217,,19.65,,,,
+cul:bg79cnpdhn,10.7916/5h5w-vs67,[Moon],1869-08,Moon No 56 (RBML 2),True,1,226.1,16.26,57.51,3586.0,0.461,,22.69,,,,
+cul:bg79cnpdhp,10.7916/jk6j-xr42,[Double Moon],1870-10-16,Moon No 46 (RBML 24),True,2,235.4,16.82,53.83,3832.0,0.336,0.566,25.78,34.7,1867.9,-0.4,"Transcribed from slide: 5, 58, 00 / 5, 57, 40 / Sid Time"
+cul:bk3j9kdcwq,10.7916/r92z-w238,[Moon],1850,Moon No 63 (RBML 1),True,1,251.9,18.05,51.81,3981.0,1.0,,32.13,,,,
+cul:bk3j9kdcwr,10.7916/rnsj-vw84,[Moon],1868-11-04,Moon No 63 (RBML 1),True,1,248.0,17.59,54.42,3790.0,0.756,0.765,26.68,,,,Transcribed from slide: [illegible--0.50 Apr makes no sense] / 2.5 S 13 in
+cul:bk3j9kdcwt,10.7916/62n1-kj65,[Plate],1850,Sun Moon No 9 (RBML 31),True,1,518.6,36.81,25.4,8120.0,0.505,,8.33,,,,
+cul:bnzs7h4cd2,10.7916/vw2n-b450,[Moon],1874-02-28,Moon No 69 (RBML 16),True,1,228.7,16.39,54.59,3778.0,0.933,0.957,37.42,,,,"Transcribed from slide: 7, 30 M. T."
+cul:bnzs7h4cd3,10.7916/tmdv-j896,[Moon],1865-02-04,Moon No 66 (RBML 20),True,1,248.9,17.74,52.53,3927.0,0.633,0.714,26.27,,,,Transcribed from slide: 3 1/2 S
+cul:bvq83bkbd5,10.7916/xcyp-rc40,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,655.1,37.54,24.91,8281.0,0.781,,4.56,,,,
+cul:bvq83bkbd6,10.7916/y3y0-8x19,[Moon],1863-10-03,Moon No 57 (RBML 17),True,1,116.1,8.36,106.69,1933.0,0.709,0.567,92.91,,,,Transcribed from slide: 1/2 S 9 3/4 ap
+cul:bvq83bkbd7,10.7916/bfxw-g141,[Double Moon],1850,Moon No 76 (RBML 32),True,2,300.1,22.14,42.24,4883.0,1.0,,16.39,57.14,2413.4,-1.22,
+cul:bzkh189b1f,10.7916/d8t7-0p42,[Moon],1864-12-12,Moon No 42 (RBML 4),True,1,321.2,17.92,52.41,3935.0,1.0,0.999,21.91,,,,Transcribed from slide: 8 in ap 1 S
+cul:bzkh189b1j,10.7916/fjse-nr59,[Double Moon],1876-11-05,Solar Spectrum,True,2,257.7,17.85,54.72,3769.0,0.701,0.784,15.89,34.91,1910.1,179.92,
+cul:c866t1g8hg,10.7916/2259-q170,[Double Moon],1873-05-06,Moon No 62 (RBML 13),True,2,227.5,17.11,51.93,3972.0,0.651,0.735,23.61,32.42,1683.6,-0.18,"Transcribed from slide: 9, 13, M.T."
+cul:c866t1g8hj,10.7916/a7v8-6685,[Moon],1877-02-27,Moon No 48 (RBML 19),True,1,255.9,18.37,53.94,3824.0,0.995,0.999,20.23,,,,Transcribed from slide: [date duplicated]
+cul:c866t1g8hk,10.7916/njkb-j229,[Moon],1870-02,Moon No 56 (RBML 2),True,1,252.3,18.01,51.9,3974.0,0.965,,24.88,,,,
+cul:cc2fqz6845,10.7916/tnwf-g235,[Double Moon],1872-11-19,Moon No 62 (RBML 13),True,2,230.1,16.53,53.8,3834.0,0.74,0.78,21.46,33.76,1816.1,-179.35,"Transcribed from slide: 4, 49, 00 M, T,"
+cul:cc2fqz6846,10.7916/szy6-pz73,[Double Moon],1877-02-21,Moon No 48 (RBML 19),True,2,247.3,18.14,53.01,3891.0,0.506,0.602,17.61,31.4,1664.6,-179.29,"Transcribed from slide: 9, 30"
+cul:crjdfn361z,10.7916/nf6g-t913,[Moon],1859-03-16,Moon Andromadae No 67 (RBML 11),True,1,305.0,19.45,50.42,4091.0,0.94,0.956,25.8,,,,Transcribed from slide: 15 S
+cul:crjdfn3620,10.7916/1dgz-q876,[Moon],1864-11-14,Moon No 51 (RBML 15),True,1,247.0,17.98,52.87,3901.0,0.886,0.976,30.65,,,,Transcribed from slide: open 1/2 sec
+cul:crjdfn3621,10.7916/cwv6-1p87,[Double Moon],1871-03-28,Moon No 46 (RBML 24),True,2,189.6,13.61,65.61,3144.0,0.409,0.483,27.52,27.64,1813.3,6.57,"Transcribed from slide: 8, 02, 15 Sid time"
+cul:cvdncjt5nr,10.7916/xt7m-ha33,[unidentified],1865-02-27,Perseus,True,1,205.1,14.67,67.8,3042.0,0.165,0.076,51.49,,,,Transcribed from slide: [illegible] 4m
+cul:d2547d84k8,10.7916/256j-5246,[Double Moon],1877-02-21,Moon No 48 (RBML 19),True,2,252.6,17.9,53.73,3839.0,0.502,0.602,16.92,28.94,1554.8,-179.98,"Transcribed from slide: 9, 10"
+cul:d2547d84k9,10.7916/5dth-6w18,[Moon],1870-03-18,Moon No 56 (RBML 2),True,1,252.5,18.1,55.16,3739.0,0.923,0.963,31.58,,,,
+cul:d51c5b042c,10.7916/p9b1-qr63,[Moon],1870-02-19,Moon No 56 (RBML 2),True,1,237.5,17.26,56.86,3627.0,0.87,0.79,47.0,,,,
+cul:d7wm37q3jt,10.7916/31m3-ht49,[Moon],1868-11-23,Moon No 63 (RBML 1),True,1,228.2,16.32,54.63,3775.0,0.571,0.668,31.27,,,,Transcribed from slide: 13 in / 2 S
+cul:d7wm37q3jv,10.7916/22t2-tj59,[Moon],1864-12-04,Moon No 42 (RBML 4),True,1,328.5,18.15,53.25,3873.0,0.25,0.363,22.93,,,,Transcribed from slide: 4 1/2 S open
+cul:dfn2z352q4,10.7916/bj5t-2y78,[Moon],1862-03-09,Moon No 68 (RBML 28),True,1,306.6,29.2,30.79,6700.0,0.526,0.631,18.73,,,,Transcribed from slide: 30 S
+cul:djh9w0w22b,10.7916/cv65-hh37,[Moon],1850,Moon No 42 (RBML 4),True,1,309.8,17.4,53.75,3837.0,0.959,,13.68,,,,
+cul:djh9w0w22d,10.7916/wt8k-bw86,[Moon],1862-01-09,Moon No 68 (RBML 28),True,1,304.1,28.91,30.6,6741.0,0.571,0.698,26.57,,,,Transcribed from slide: 8 1/2 ap elongator / 20 S
+cul:dncjsxm1kw,10.7916/87xg-v864,[Double Moon],1872-04-16,Moon No 62 (RBML 13),True,2,265.6,19.66,45.34,4549.0,0.532,0.611,15.68,40.4,1831.9,179.46,"Transcribed from slide: 8h, 07m M.T."
+cul:dncjsxm1kx,10.7916/8508-jd97,[Moon],1865-01-18,Moon No 66 (RBML 20),True,1,229.4,16.35,54.35,3795.0,0.616,0.595,22.82,,,,Transcribed from slide: am / 4 S
+cul:dr7sqvb14x,10.7916/5mws-6728,[Moon],1862-04-10,Moon No 68 (RBML 28),True,1,214.6,19.72,48.18,4281.0,0.681,0.838,38.88,,,,Transcribed from slide: 4. S. / 8 1/2 aperture
+cul:dv41ns20kn,10.7916/7qb6-y057,[Moon],1863-12-18,Moon Castor No 34 (RBML 14),True,1,348.5,19.83,47.38,4354.0,0.568,0.672,14.76,,,,Transcribed from slide: Corrector 15.S
+cul:dv41ns20kp,10.7916/w9c3-cq15,[Sun?],1859-02-16,Sun and eclipse No 6 (RBML 22),True,1,418.0,61.35,16.18,12746.0,1.0,0.999,13.94,,,,Transcribed from slide: 11 P M
+cul:dv41ns20kq,10.7916/1yx1-cx20,[Double Moon],1850,Moon No 46 (RBML 24),True,2,239.4,16.47,56.77,3633.0,0.534,,23.12,29.52,1675.9,-179.86,"Transcribed from slide: [illegible] 17, 12"
+cul:f4qrfj6z1s,10.7916/nmpc-cv09,[Moon],1862-03-22,Moon No 68 (RBML 28),True,1,316.5,29.18,32.9,6269.0,0.291,0.479,21.03,,,,Transcribed from slide: 18 S / 8 1/2 ap elongation
+cul:f7m0cfxxjr,10.7916/n182-h525,[Moon],1875-11-11,Moon No 48 (RBML 19),True,1,256.1,18.09,54.74,3768.0,0.924,0.975,21.55,,,,"Transcribed from slide: 8, 45"
+cul:fbg79cnx49,10.7916/beb6-qm79,[Moon],1876-04-06,Moon No 48 (RBML 19),True,1,239.1,17.31,53.98,3821.0,0.973,0.968,21.52,,,,"Transcribed from slide: 10, 08"
+cul:fbg79cnx4b,10.7916/4ta6-j889,[Moon],1876-01-11,Moon No 48 (RBML 19),True,1,254.7,18.08,54.67,3773.0,0.981,0.988,18.73,,,,"Transcribed from slide: 10 h [superscript], 05 m [superscript]"
+cul:ffbg79cwqc,10.7916/q506-7g06,[Double Moon],1870-08-13,Moon No 69 (RBML 16),True,2,231.1,16.63,54.42,3790.0,0.938,0.922,25.17,39.84,2168.4,179.67,"Transcribed from slide: 23, 59, 20 / 23, 59, 40 / S, T, / 4"
+cul:ffbg79cwqd,10.7916/qvdc-as92,[Moon],1865-03-11,Moon No 70 (RBML 33),True,1,231.8,16.69,52.89,3900.0,0.993,0.998,17.94,,,,Transcribed from slide: ?? S / 9 in ap
+cul:fj6q573w2g,10.7916/s47j-rq18,[Double Moon],1873-07-04,Moon No 52 (RBML 18),True,2,230.9,16.49,55.57,3712.0,0.436,0.705,21.64,41.06,2281.8,-6.61,"Transcribed from slide: 8, 35 M T / 8, 35 M T"
+cul:fqz612jv6w,10.7916/wwzc-f865,[Moon],1875-11-11,Moon No 48 (RBML 19),True,1,255.6,18.41,53.79,3834.0,0.957,0.975,42.92,,,,"Transcribed from slide: 8, 55 [date duplicated]"
+cul:g4f4qrfs2d,10.7916/4x2j-g882,[Moon],1865-10-10,Moon No 57 (RBML 17),True,1,252.2,18.01,52.26,3947.0,0.582,0.557,24.91,,,,Transcribed from slide: [illegible] 3 S
+cul:g4f4qrfs2f,10.7916/n5s3-wf11,[Moon],1865-02-09,Moon No 66 (RBML 20),True,1,346.9,24.81,36.05,5722.0,1.0,0.995,13.28,,,,Transcribed from slide: 1 S / elongator
+cul:gf1vhhmqkm,10.7916/xh3s-4b26,[Moon],1864-12-12,Moon No 42 (RBML 4),True,1,345.6,19.2,48.92,4216.0,0.268,0.999,15.86,,,,Transcribed from slide: 3 S
+cul:gf1vhhmqkp,10.7916/rden-np33,[Double Moon],1870-08-17,Moon No 69 (RBML 16),True,2,119.6,8.76,101.19,2038.0,0.638,0.615,56.54,35.56,3598.6,131.3,"Transcribed from slide: 23, 21, 50 / 23, 21, 30 / S time"
+cul:ghx3ffbq34,10.7916/kfey-ms51,[Double Moon],1872-12-10,Moon No 62 (RBML 13),True,2,237.1,17.24,54.05,3816.0,0.771,0.856,23.73,36.47,1971.0,-178.9,"Transcribed from slide: 7, 37 M. T."
+cul:gmsbcc2pg2,10.7916/0g6e-vx37,[Moon],1859-02-16,Moon No 73 (RBML 09),True,1,313.1,20.37,48.75,4231.0,1.0,0.998,21.73,,,,Transcribed from slide: 10 1/2 [PM?]
+cul:gmsbcc2pg3,10.7916/nmv2-8e91,[Moon],1862-04-14,Moon No 68 (RBML 28),True,1,320.5,29.89,33.24,6206.0,0.989,0.995,12.4,,,,Transcribed from slide: 8 S 7 m ap / elongation
+cul:gtht76hnr9,10.7916/5c3e-rs83,[Double Moon],1872-08-18,Moon No 62 (RBML 13),True,1,257.6,18.2,54.69,3771.0,0.999,0.997,26.02,,,,"Transcribed from slide: 0, 08"
+cul:gtht76hnrb,10.7916/0fhm-gh90,[Double Moon],1873-07-04,Moon No 48 (RBML 19),True,2,235.3,16.58,55.28,3731.0,0.622,0.705,18.5,32.59,1801.4,0.7,"Transcribed from slide: 8, 15 M.T."
+cul:gtht76hnrc,10.7916/4faa-a431,[Moon],1874-02-01,Moon No 46 (RBML 24),True,1,233.0,16.3,55.06,3746.0,0.982,0.994,34.45,,,,"Transcribed from slide: 10, 13"
+cul:gxd2547n77,10.7916/pnkx-kr07,[Moon],1859-07-10,Moon No 73 (RBML 09),True,1,299.1,22.71,39.77,5187.0,0.393,0.859,32.29,,,,
+cul:gxd2547n78,10.7916/zayy-5z74,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,715.0,41.16,22.71,9081.0,0.315,,5.25,,,,
+cul:gxd2547n79,10.7916/5b3q-fk10,[Moon],1865-10-06,Moon No 57 (RBML 17),True,1,201.5,14.46,68.81,2998.0,0.856,0.93,55.21,,,,Transcribed from slide: 1/2 S
+cul:h18931zmnv,10.7916/6fsa-s007,[Moon],1864-11-14,Moon No 51 (RBML 15),True,1,247.6,17.71,53.67,3843.0,0.959,0.976,20.64,,,,Transcribed from slide: open 1/2 Sec
+cul:h70rxwdkr1,10.7916/p0wz-5508,[Double Moon],1870-09-13,Moon No 69 (RBML 16),True,2,227.1,16.26,54.41,3791.0,0.772,0.841,24.04,35.34,1923.1,-0.62,"Transcribed from slide: 3, 19, 40 / 3, 19, 20 / Sid time"
+cul:h70rxwdkr2,10.7916/r051-4h12,[Double Moon],1874-01-24,Moon No 52 (RBML 18),True,2,245.8,17.72,54.21,3805.0,0.236,0.508,29.82,25.72,1394.0,172.14,"Transcribed from slide: 7 h [superscript] 40 m [superscript] M,T,"
+cul:h70rxwdkr4,10.7916/hsaj-k982,[Moon],1850,Sun Moon No 9 (RBML 31),True,1,430.2,30.53,30.62,6735.0,0.805,,7.91,,,,
+cul:h9w0vt4kc9,10.7916/k7py-py32,[Moon],1865-01-08,Moon No 51 (RBML 15),True,1,360.7,25.98,35.92,5742.0,0.771,0.913,10.42,,,,Transcribed from slide: 3 S Hazy / w out elongator
+cul:h9w0vt4kcb,10.7916/fxf7-6k67,[Double Moon],1876-01-07,Moon No 48 (RBML 19),True,2,253.3,18.17,54.43,3789.0,0.796,0.855,16.33,40.95,2229.1,-179.41,"Transcribed from slide: 8, 45"
+cul:hdr7sqvjwr,10.7916/0fg5-3f34,[Moon],1864-12-12,Moon No 42 (RBML 4),True,1,717.3,39.99,23.49,8783.0,0.501,0.999,3.88,,,,Transcribed from slide: 3 S
+cul:hdr7sqvjwt,10.7916/ga0x-xc62,[Double Moon],1874-03-26,Moon No 48 (RBML 19),True,2,231.1,16.7,54.13,3811.0,0.655,0.713,19.42,33.57,1817.1,0.32,"Transcribed from slide: 9, 58 M , T,"
+cul:hdr7sqvjwv,10.7916/22gz-eb68,[Moon],1865-02-06,Moon No 66 (RBML 20),True,1,349.2,24.72,36.96,5581.0,0.769,0.877,23.86,,,,Transcribed from slide: 3 1/2 sec / ap [illegible--same as the last one?]
+cul:hqbzkh1hbn,10.7916/bh3m-c769,[Moon],1868-10-30,Moon No 70 (RBML 33),True,1,237.9,16.77,54.86,3760.0,1.0,0.997,36.27,,,,Transcribed from slide: 10 in 3/4 S
+cul:ht76hdrgrk,10.7916/fd6w-p711,[Moon],1862-02-14,Moon No 68 (RBML 28),True,1,325.2,31.14,30.42,6780.0,0.996,0.997,14.08,,,,Transcribed from slide: 7 m [illegible] / 5 S
+cul:hx3ffbgg90,10.7916/pp74-9d19,[Double Moon],1876-01-04,Moon No 48 (RBML 19),True,2,245.1,17.44,54.65,3775.0,0.477,0.55,21.09,36.77,2009.6,-90.54,"Transcribed from slide: 07, 05"
+cul:hx3ffbgg91,10.7916/ydm1-9e56,[Moon],1861-12-20,Moon No 68 (RBML 28),True,1,312.2,29.84,30.85,6686.0,0.341,0.865,29.82,,,,Transcribed from slide: 10 S / elongator 8 1/2 in aperture
+cul:j0zpc86fx5,10.7916/nnhh-zq09,[Moon],1869-08,Moon No 56 (RBML 2),True,1,228.9,16.06,58.23,3542.0,0.521,,29.86,,,,
+cul:j6q573ndqr,10.7916/s9bd-jx57,[Moon],1859-07-18,Moon No 73 (RBML 09),True,1,304.2,19.71,44.97,4587.0,0.961,0.859,28.28,,,,Transcribed from slide: 2 [PM?]
+cul:jdfn2z3cqh,10.7916/bz25-f762,[Moon],1859-03-13,Moon Andromadae No 67 (RBML 11),True,1,294.7,18.86,51.79,3983.0,0.648,0.712,20.24,,,,Transcribed from slide: 35 S
+cul:jh9w0vtc8n,10.7916/js4h-m730,[Moon],1873-12-31,Moon No 52 (RBML 18),True,1,237.2,16.95,55.4,3723.0,0.911,0.967,30.69,,,,"Transcribed from slide: 9, 40"
+cul:jh9w0vtc8p,10.7916/b61p-0x48,[Double Moon],1874-01-25,Moon No 46 (RBML 24),True,2,241.2,17.81,53.45,3859.0,0.303,0.618,26.58,35.14,1877.9,179.99,"Transcribed from slide: 8, 12"
+cul:jsxksn0b0f,10.7916/tyra-am19,[Moon],1865-04-08,Moon No 57 (RBML 17),True,1,240.2,17.27,51.06,4040.0,0.548,0.961,30.66,,,,Transcribed from slide: 1 S hazy
+cul:jwstqjq98v,10.7916/8214-nd80,[Double Moon],1870-08-19,Moon No 69 (RBML 16),True,2,226.6,16.34,54.6,3778.0,0.269,0.426,19.26,25.59,1397.3,-179.01,"Transcribed from slide: S time / 1, 08, 20 / 1, 18, 00"
+cul:k3j9kd58bb,10.7916/kx5n-5152,[Moon],1862-01-07,Moon No 68 (RBML 28),True,1,303.3,28.99,30.75,6708.0,0.299,0.514,32.61,,,,Transcribed from slide: 18 S / 9.6.[?] aperture elongation
+cul:k98sf7m7j6,10.7916/md7h-hd11,[Moon],1858-12-22,Moon No 73 (RBML 09),True,1,302.1,19.58,50.71,4068.0,0.906,0.904,32.98,,,,
+cul:k98sf7m7j8,10.7916/8fhw-4x55,[Moon],1871-12-24,Moon No 52 (RBML 18),True,1,226.4,16.28,54.33,3797.0,0.964,0.972,39.01,,,,"Transcribed from slide: 8 h [superscript], 09 m [superscript]"
+cul:kd51c5b6xj,10.7916/mrqg-xs39,[Moon],1865-01-11,Moon No 51 (RBML 15),True,1,351.5,25.32,35.94,5739.0,1.0,0.998,11.66,,,,Transcribed from slide: elongation / 1 S
+cul:kh189326d1,10.7916/mwev-h866,[Double Moon],1870-10-14,Moon No 69 (RBML 16),True,2,226.5,16.28,54.58,3779.0,0.738,0.748,22.25,37.42,2042.3,-179.02,"Transcribed from slide: 2, 41, 30 / 2, 41, 10 / Sis time"
+cul:kh189326d2,10.7916/0pw7-4c48,[Double Moon],1870-09-14,Moon No 69 (RBML 16),True,2,228.3,16.66,53.04,3889.0,0.753,0.767,24.05,33.55,1779.5,0.09,"Transcribed from slide: 1, 56, 00 / 1, 55, 40 / Sid time"
+cul:kh189326d3,10.7916/24ef-x915,[Moon],1876-01-04,Moon No 48 (RBML 19),True,1,245.8,17.6,54.16,3808.0,0.469,0.55,29.23,,,,"Transcribed from slide: 7, 45 [date duplicated]"
+cul:kkwh70s5s3,10.7916/bvn2-he75,[Moon],1868-10-30,Moon No 70 (RBML 33),True,1,235.5,16.79,54.8,3764.0,1.0,0.997,38.49,,,,Transcribed from slide: 10 in / 3/4 S
+cul:ksn02v74vr,10.7916/j1ye-bm73,[Double Moon],1873-11-28,Moon No 52 (RBML 18),True,2,250.0,18.02,53.95,3824.0,0.595,0.696,22.36,30.51,1646.0,1.2,Transcribed from slide: 9 h [superscript] / M.T.
+cul:m0cfxpp3x4,10.7916/48yz-v580,[Moon],1859-01-17,Moon No 73 (RBML 09),True,1,304.5,19.59,51.19,4030.0,0.969,0.987,16.56,,,,
+cul:m0cfxpp3x5,10.7916/qsxf-7481,[Moon],1859-04-16,Moon Andromadae No 67 (RBML 11),True,1,294.6,18.78,50.32,4099.0,0.998,0.998,21.61,,,,Transcribed from slide: 7 S
+cul:m37pvmd39t,10.7916/0723-fv13,[Moon],1863-02-26,Moon Castor No 34 (RBML 14),True,1,328.2,18.69,47.37,4354.0,0.166,0.637,22.38,,,,"Transcribed from slide: 7 PM / 25,S,"
+cul:m63xsj42sd,10.7916/vjt0-6e43,[Moon],1864-11-13,Moon No 70 (RBML 33),True,1,252.2,18.16,52.94,3896.0,0.998,0.998,21.49,,,,Transcribed from slide: 9 in ap 1.S.
+cul:m905qfv29b,10.7916/64ss-9h36,[Moon],1850,Moon No 56 (RBML 2),True,1,772.9,55.38,16.88,12218.0,0.409,,6.28,,,,Positive image
+cul:mcvdnck1z2,10.7916/3xmd-ed95,[Moon],1864-11-19,Moon No 42 (RBML 4),True,1,309.2,17.03,52.51,3928.0,0.491,0.614,15.42,,,,Transcribed from slide: open 8 S / quite cloudy
+cul:mcvdnck1z5,10.7916/r71y-tt11,[Sun],1866-02-03,Perseus,True,1,249.1,18.0,49.76,4145.0,0.966,0.824,15.72,,,,"Transcribed from slide: Sun / 12, 12 / Ther 26 Bar 29.8"
+cul:mkkwh710x6,10.7916/nnnw-c724,[Double Moon],1872-11-21,Moon No 62 (RBML 13),True,2,226.8,16.38,54.05,3816.0,0.578,0.607,19.31,31.13,1682.4,-179.66,"Transcribed from slide: 2, 08 M.T."
+cul:msbcc2fzzh,10.7916/t98v-s831,[Double Moon],1872-09-22,Moon No 62 (RBML 13),True,2,234.0,16.77,54.09,3813.0,0.624,0.64,18.16,32.07,1734.8,0.85,"Transcribed from slide: 2, 58, am M, T,"
+cul:msbcc2fzzj,10.7916/8d6z-3p98,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,235.3,17.02,53.03,3890.0,0.995,0.985,20.44,,,,Transcribed from slide: 1/2 S
+cul:mw6m905zg9,10.7916/rwgv-hp59,[Moon],1864-11-10,Moon No 63 (RBML 1),True,1,252.6,18.32,53.44,3860.0,0.82,0.908,30.0,,,,Transcribed from slide: full ap 3 S / [illegible] Col
+cul:n2z34tmxjk,10.7916/f24m-t646,[Double Moon],1870-10-16,Moon No 76 (RBML 32),True,2,266.6,20.5,44.16,4670.0,0.604,0.566,16.42,42.66,1884.2,178.98,"Transcribed from slide: 6, 50, 30 Sid time"
+cul:n5tb2rbwwg,10.7916/fqw3-5f81,[Moon],1862-01-09,Moon No 68 (RBML 28),True,1,303.2,28.93,30.59,6744.0,0.519,0.698,28.7,,,,Transcribed from slide: 8 1/2 ap elongation / 15 S [illegible] hazy
+cul:n5tb2rbwwh,10.7916/5ck0-g275,[Double Moon],1870-05-14,Moon No 70 (RBML 33),True,2,254.1,18.24,54.7,3771.0,1.0,0.998,17.69,40.38,2208.7,179.2,"Transcribed from slide: Sid Time / 15, 47, 32 / 15, 47, 00"
+cul:n8pk0p2wh7,10.7916/r4x0-eq32,[Moon],1861-12-20,Moon No 68 (RBML 28),True,1,312.6,29.91,30.78,6700.0,0.733,0.865,20.59,,,,Transcribed from slide: 10 S / Elongation 8 1/2 in ap
+cul:n8pk0p2wh8,10.7916/484y-xm56,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,395.0,34.42,26.14,7890.0,0.662,0.773,28.2,,,,Transcribed from slide: n + O 17. Plate 3/4 sec. / 8-55-20 Eastern time. / Therm. 65. Mic 7.2 Scale 9.0
+cul:ncjsxksvv8,10.7916/6tj4-ck42,[Moon],1865-09-03,Moon No 57 (RBML 17),True,1,253.8,18.28,53.52,3854.0,0.981,0.967,25.83,,,,Transcribed from slide: 2 S
+cul:ncjsxksvv9,10.7916/vewg-2t16,[Double Moon],1871-12-21,Moon No 52 (RBML 18),True,2,230.1,16.6,54.14,3810.0,0.715,0.805,22.07,32.16,1740.8,179.36,"Transcribed from slide: 8 h [superscript], 03 m [superscript] mean time"
+cul:ncjsxksvvb,10.7916/qsep-mv21,[Double Moon],1871-05-29,Moon No 52 (RBML 18),True,2,245.9,17.8,54.25,3802.0,0.703,0.765,16.4,38.25,2075.1,-90.04,"Transcribed from slide: [date is written twice, once with year written just as '71]"
+cul:ngf1vhhv8m,10.7916/6zxa-es43,[Moon],1865-02-04,Moon No 66 (RBML 20),True,1,361.0,25.8,36.13,5710.0,0.593,0.714,10.95,,,,Transcribed from slide: elongator 4 1/2 S / ap [illegible]
+cul:np5hqbztbm,10.7916/bhxj-zb58,[Triple Moon],1872-09-21,Moon No 62 (RBML 13),True,3,193.4,14.04,65.43,3152.0,0.52,0.733,14.91,36.58,2393.7,-5.92,"Transcribed from slide: 2h, 38m am M.T."
+cul:np5hqbztbn,10.7916/7g6m-de11,[Moon],1863-12-18,Moon Castor No 34 (RBML 14),True,1,229.6,12.85,73.1,2822.0,0.693,0.672,25.01,,,,Transcribed from slide: Corrector 15.S
+cul:ns1rn8pstg,10.7916/3q7h-z170,[Moon],1850,Moon No 68 (RBML 28),True,1,458.3,43.69,21.4,9637.0,0.205,,13.27,,,,Positive image
+cul:nvx0k6dsn4,10.7916/y8h0-0e40,[Moon],1870-03-16,Moon No 70 (RBML 33),True,1,256.7,18.27,54.45,3788.0,1.0,0.995,23.38,,,,
+cul:p2ngf1vrg0,10.7916/1k2d-d687,[Double Moon],1870-09-11,Moon No 69 (RBML 16),True,2,227.3,16.21,55.02,3749.0,0.941,0.953,23.18,38.16,2099.3,-179.93,"Transcribed from slide: 23, 17, 10 / 23, 16, 50 / Sid time / 2"
+cul:p5hqbzkr2m,10.7916/c7zr-vv07,[Moon],1871-08-29,Moon No 70 (RBML 33),True,1,245.3,17.49,54.74,3768.0,0.997,0.998,23.57,,,,"Transcribed from slide: 3 / 12, 12 mean time"
+cul:p8cz8w9qnp,10.7916/5ea6-vs75,[Moon],1862-12-04,Moon No 63 (RBML 1),True,1,245.1,17.83,49.73,4147.0,1.0,0.987,38.55,,,,"Transcribed from slide: 5 1/2 ap 5, S"
+cul:p8cz8w9qnq,10.7916/kp5x-dr82,[Double Moon],1870-04-09,Moon No 46 (RBML 24),True,2,145.1,10.51,89.46,2306.0,0.459,0.596,76.2,21.41,1915.4,114.22,"Transcribed from slide: S. Time / 10, 16, 57 / 10, 16, 37 / 10 [under first moon] / 9 [under next]"
+cul:pc866t1q0c,10.7916/ycds-5r42,[Moon],1859-04-16,Moon Andromadae No 67 (RBML 11),True,1,293.6,18.81,50.23,4106.0,1.0,0.998,31.88,,,,Transcribed from slide: 7 S
+cul:pg4f4qrpjp,10.7916/r71m-2715,[Moon],1859-03-09,Moon No 73 (RBML 09),True,1,292.9,18.98,49.79,4143.0,0.217,0.276,22.74,,,,Transcribed from slide: 30 S
+cul:pk0p2ngp1h,10.7916/c5z7-rw75,[Moon],1859-03-18,Moon Andromadae No 67 (RBML 11),True,1,302.7,19.33,50.04,4122.0,1.0,0.999,20.89,,,,Transcribed from slide: 8 S
+cul:pnvx0k6nhs,10.7916/e967-ye71,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,403.2,35.28,25.5,8087.0,0.658,0.773,25.37,,,,Transcribed from slide: Carbrett A plate 2 Sec. / mean time 7h - 51m - 15s / Therm 65[degree symbol] / mic[?] 7.2 / Scale 120.4
+cul:pnvx0k6nht,10.7916/e3qh-rv14,[Double Moon],1876-06-01,Solar Spectrum,True,2,237.0,16.59,55.07,3745.0,0.686,0.783,24.94,30.5,1679.8,-179.84,"Transcribed from slide: 9, 18"
+cul:pvmcvdnmj4,10.7916/ekm4-w203,[Double Moon],1872-10-20,Moon No 62 (RBML 13),True,2,234.3,16.93,53.5,3855.0,0.766,0.795,21.29,35.63,1906.1,-1.03,"Transcribed from slide: 4, 43, M.T."
+cul:pvmcvdnmj5,10.7916/ajr4-q893,[Moon],1865-10-08,Moon No 56 (RBML 2),True,1,253.1,18.18,53.42,3861.0,0.713,0.766,25.13,,,,Transcribed from slide: 2 S
+cul:pvmcvdnmj6,10.7916/3qzf-0c74,[Double Moon],1877-06-26,Solar Spectrum,True,2,255.6,18.06,49.3,4184.0,0.884,0.98,16.61,42.4,2090.1,-0.59,
+cul:pzgmsbcm3h,10.7916/4rp9-jb84,[Double Moon],1874-03-28,Moon No 48 (RBML 19),True,2,227.4,16.25,54.72,3770.0,0.803,0.869,28.58,36.4,1991.7,-0.02,"Transcribed from slide: 8, 55 M.T."
+cul:q573n5tjzs,10.7916/vb3f-8712,[Moon],1850,Moon No 51 (RBML 15),True,1,350.2,25.29,36.98,5578.0,0.992,,10.17,,,,
+cul:q573n5tjzt,10.7916/zbcs-de50,[Double Moon],1870-10-14,Moon No 69 (RBML 16),True,2,223.9,16.15,55.02,3749.0,0.732,0.748,23.42,36.85,2027.1,0.52,"Transcribed from slide: 2, 55, 30 / 2, 55, 10 / Sid time"
+cul:q83bk3jjs7,10.7916/gy4n-g946,[Moon],1876-02-16,Moon No 56 (RBML 2),True,1,248.5,17.76,50.15,4113.0,0.992,0.51,26.68,,,,
+cul:qfttdz0hfv,10.7916/nnyq-vk38,[Double Moon],1870-08-20,Moon No 69 (RBML 16),True,2,203.2,14.6,61.6,3349.0,0.305,0.332,23.31,35.08,2160.6,11.24,"Transcribed from slide: S times / 1, 23, 40 / 1, 23, 24"
+cul:qjq2bvqh0f,10.7916/m2z5-tn39,[Moon],1850,Moon No 42 (RBML 4),True,1,310.4,17.41,53.7,3841.0,0.96,,15.11,,,,
+cul:qjq2bvqh0g,10.7916/z7kj-nw48,[Double Moon],1872-11-19,Moon No 62 (RBML 13),True,2,227.8,16.42,54.14,3810.0,0.72,0.78,17.91,33.98,1839.4,0.2,"Transcribed from slide: 4, 59, 00 M.T,"
+cul:qjq2bvqh0k,10.7916/xn68-th61,[Plate],1850,Sun Moon No 9 (RBML 31),True,1,228.0,16.35,57.17,3608.0,0.927,,72.8,,,,
+cul:qnk98sfgk4,10.7916/hgzj-zn93,[Moon],1866-11,Moon No 63 (RBML 1),True,1,249.8,17.9,52.24,3949.0,0.324,,37.43,,,,
+cul:qnk98sfgk6,10.7916/brn3-3b59,[Double Moon],1872-04-16,Moon No 52 (RBML 18),True,2,230.2,16.58,53.76,3837.0,0.553,0.611,18.54,34.54,1856.7,179.44,"Transcribed from slide: 8, 21 M, T,"
+cul:qnk98sfgk8,10.7916/7pma-t588,[Moon],1862-03-08,Moon No 68 (RBML 28),True,1,313.5,29.12,30.62,6736.0,0.333,0.536,20.13,,,,Transcribed from slide: 30 S. / elongator 8 1/2 ap
+cul:qnk98sfgk9,10.7916/3a2r-7b10,[Sun?],1850,Sun Moon No 9 (RBML 31),True,1,405.9,28.81,32.45,6356.0,0.678,,11.61,,,,
+cul:qrfj6q5g6h,10.7916/2pj3-ah62,[Moon],1864-11-23,Moon No 70 (RBML 33),True,1,250.0,18.09,49.17,4195.0,0.464,0.247,13.22,,,,Transcribed from slide: 9 in ap 6 sec / cloudy
+cul:qz612jmf5z,10.7916/49rw-2h66,[Moon],1864-11-14,Moon No 51 (RBML 15),True,1,249.8,17.84,53.28,3871.0,0.964,0.976,26.51,,,,Transcribed from slide: 8 1/2 / 1 sec
+cul:qz612jmf60,10.7916/v6bm-v928,[Double Moon],1871-03-28,Moon No 46 (RBML 24),True,2,227.3,16.33,54.68,3772.0,0.447,0.483,18.28,27.19,1487.0,-0.61,"Transcribed from slide: 8, 42, 30 Sid time / 4 [in corner]"
+cul:r2280gbdp6,10.7916/2se0-9d95,[Double Moon],1874-03-28,Moon No 69 (RBML 16),True,2,229.3,16.4,54.22,3804.0,0.762,0.869,25.15,34.96,1895.7,-0.53,"Transcribed from slide: 10, 30 M, T,"
+cul:r2280gbdp7,10.7916/smkq-bp43,[Moon],1861-12-18,Moon No 68 (RBML 28),True,1,307.6,29.86,30.33,6801.0,0.972,0.97,35.45,,,,Transcribed from slide: 9.S. quite hazy / 8 1/2 ap. elongation
+cul:r4xgxd2d8q,10.7916/rtsy-9056,[Moon],1864-11-16,Moon No 42 (RBML 4),True,1,313.2,17.71,52.26,3947.0,0.728,0.869,21.67,,,,Transcribed from slide: 3 1/2 secs / Hazy
+cul:r4xgxd2d8s,10.7916/brsm-ax93,[Moon],1869-08,Moon No 56 (RBML 2),True,1,226.9,16.26,57.51,3587.0,0.537,,25.03,,,,
+cul:r4xgxd2d8t,10.7916/xzez-q612,[Moon],1865-02-02,Moon No 66 (RBML 20),True,1,252.5,18.06,52.81,3905.0,0.453,0.506,31.67,,,,
+cul:r4xgxd2d8w,10.7916/kf9d-gv03,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,396.0,34.25,26.27,7852.0,0.659,0.773,25.3,,,,Transcribed from slide: n + O 17 plate 3/4 sec. / 10-2-30 Eastern time / Thermo-61 Mic 8.1 Scale 99.5
+cul:rbnzs7hc7j,10.7916/9fkz-c942,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,543.1,31.09,30.07,6859.0,0.857,,11.59,,,,
+cul:rbnzs7hc7k,10.7916/neg6-8357,[Double Moon],1870-08-07,Moon No 69 (RBML 16),True,2,241.8,17.43,54.82,3762.0,0.8,0.876,24.01,35.59,1951.0,178.93,"Transcribed from slide: 19, 28, 00 / 9, 27, 41 / Sid time"
+cul:rfj6q57bk7,10.7916/0ept-9226,[Moon],1868-11-23,Moon No 63 (RBML 1),True,1,225.2,16.08,55.44,3720.0,0.548,0.668,29.63,,,,Transcribed from slide: 1 S [?] [illegible] / 3s
+cul:rjdfn2zb7h,10.7916/rjhx-hj78,[Moon],1865-10-06,Moon No 57 (RBML 17),True,1,261.0,18.75,53.07,3887.0,0.785,0.93,35.17,,,,Transcribed from slide: 1 S 9 3/4 ap
+cul:rjdfn2zb7m,10.7916/985c-g581,[Moon],1862-01-07,Moon No 68 (RBML 28),True,1,302.6,28.75,31.01,6652.0,0.27,0.514,28.08,,,,Transcribed from slide: 15 S / 8 1/2 ap. elongation
+cul:rn8pk0p9qz,10.7916/jqwq-9y19,[Moon],1862-04-12,Moon No 68 (RBML 28),True,1,315.7,29.15,33.53,6151.0,0.955,0.965,18.96,,,,Transcribed from slide: 12 S / 8 1/2 ap
+cul:rr4xgxd979,10.7916/3sa7-st86,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,389.9,22.37,41.79,4936.0,0.22,,19.83,,,,
+cul:rv15dv48k4,10.7916/1ewn-jf69,[Moon],1862-03-09,Moon No 68 (RBML 28),True,1,325.0,29.52,30.45,6774.0,0.56,0.631,17.08,,,,
+cul:rv15dv48k6,10.7916/wxxy-1j83,[Double Moon],1876-11-05,Solar Spectrum,True,2,249.8,17.17,56.89,3626.0,0.704,0.784,18.08,34.04,1936.5,177.68,
+cul:s7h44j16qn,10.7916/yekn-f769,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,642.1,34.07,27.44,7516.0,0.274,,7.77,,,,
+cul:s7h44j16qp,10.7916/xf67-w578,[Double Moon],1870-09-19,Moon No 46 (RBML 24),True,2,234.9,16.7,55.13,3741.0,0.192,0.302,30.47,27.74,1529.6,-0.83,"Transcribed from slide: 2, 48, 15 / 2, 47, 55 / S.T. / Sid time"
+cul:sbcc2fr642,10.7916/7qmk-vr11,[Moon],1859-04-16,Moon Andromadae No 67 (RBML 11),True,1,293.7,18.73,50.45,4089.0,1.0,0.998,26.97,,,,Transcribed from slide: 7 S
+cul:sf7m0cg5kd,10.7916/dx2n-qb36,[Moon],1871-12-02,Moon No 52 (RBML 18),True,1,231.0,16.55,53.94,3824.0,0.634,0.708,28.27,,,,"Transcribed from slide: 14 h [superscript], 20 m [superscript] mean time"
+cul:sn02v6x4q0,10.7916/hc5q-d421,[Moon],1865-04-04,Moon No 57 (RBML 17),True,1,235.3,17.16,52.29,3945.0,0.514,0.699,21.17,,,,"Transcribed from slide: 34, 5?? illegible]"
+cul:sn02v6x4q1,10.7916/b9tc-hd22,[Moon],1870-02,Moon No 56 (RBML 2),True,1,237.2,17.2,54.35,3795.0,0.888,,22.14,,,,
+cul:sn02v6x4q2,10.7916/wx9w-a069,[Moon],1850,Moon No 68 (RBML 28),True,1,415.3,39.53,23.66,8720.0,0.915,,14.24,,,,Positive image
+cul:sxksn033dg,10.7916/keps-xm74,[Moon],1859-04-16,Moon Andromadae No 67 (RBML 11),True,1,296.6,18.86,50.09,4118.0,0.986,0.998,16.17,,,,Transcribed from slide: 7 S
+cul:t1g1jwt2p7,10.7916/3qd4-0y54,[Moon],1862-03-09,Moon No 68 (RBML 28),True,1,307.0,29.72,30.25,6819.0,0.54,0.631,30.57,,,,
+cul:t4b8gtj2cs,10.7916/7xrv-d724,[Moon],1864-12-12,Moon No 51 (RBML 15),True,1,364.5,26.17,35.9,5746.0,0.194,0.999,23.21,,,,Transcribed from slide: elongation / 1.5 S
+cul:t4b8gtj2ct,10.7916/1dk0-cx45,[Double Moon],1870-10-15,Moon No 76 (RBML 32),True,1,277.7,20.56,43.58,4733.0,0.317,0.661,26.16,,,,"Transcribed from slide: 5, 44, 30 Sid time"
+cul:t76hdr81rw,10.7916/1mfc-6b38,[Moon],1876-01-12,Moon No 48 (RBML 19),True,1,252.7,17.77,55.01,3750.0,0.905,0.951,24.04,,,,"Transcribed from slide: 10, 20"
+cul:t76hdr81rx,10.7916/7evq-1r71,[Double Moon],1876-02-05,Moon No 48 (RBML 19),True,2,251.0,18.24,53.89,3828.0,0.681,0.822,19.63,36.95,1991.0,-179.79,"Transcribed from slide: 8, 55"
+cul:tb2rbp018j,10.7916/96py-hb42,[Moon],1865-04-04,Moon No 66 (RBML 20),True,1,207.2,15.01,59.75,3452.0,0.231,0.699,32.63,,,,Transcribed from slide: 3 1/2 S
+cul:tht76hf09b,10.7916/e020-a882,[Moon],1864-12-12,Moon No 42 (RBML 4),True,1,318.3,18.21,51.58,3999.0,0.997,0.999,14.77,,,,"Transcribed from slide: , 8 i ap 1 S"
+cul:tht76hf09c,10.7916/9av0-sj43,[Moon],1865-02-11,Moon No 66 (RBML 20),True,1,230.0,16.38,54.11,3812.0,1.0,0.98,29.36,,,,Transcribed from slide: 1/2 S
+cul:ttdz08kxn2,10.7916/f544-1734,[Moon],1859-03-18,Moon Andromadae No 67 (RBML 11),True,1,301.0,19.27,50.19,4110.0,0.993,0.999,16.51,,,,Transcribed from slide: 8 S
+cul:tx95x69x5x,10.7916/7tv7-q795,[Moon],1871-12-24,Moon No 52 (RBML 18),True,1,223.3,16.14,54.78,3765.0,0.964,0.972,42.79,,,,"Transcribed from slide: 8, 21,"
+cul:v15dv41wwv,10.7916/s9ce-xp78,[Moon],1859-07-16,Moon No 73 (RBML 09),True,1,309.7,20.09,43.9,4698.0,0.991,0.962,14.71,,,,
+cul:v15dv41wwx,10.7916/zckx-ee54,[Moon],1874-01-31,Moon No 46 (RBML 24),True,1,234.5,16.8,53.79,3835.0,1.0,0.997,43.65,,,,"Transcribed from slide: 10, 05"
+cul:v15dv41wwz,10.7916/s3k8-qb11,[fabric?],1850,Perseus,True,1,396.5,28.99,32.26,6395.0,0.175,,16.1,,,,
+cul:v41ns1rw3n,10.7916/yq8z-a231,[Double Moon],1874-03-29,Moon No 46 (RBML 24),True,2,227.4,16.77,52.78,3908.0,0.884,0.927,22.76,44.79,2364.3,179.99,"Transcribed from slide: 9, 55 M.T."
+cul:v6wwpzgvn0,10.7916/k8bm-vd29,[Moon],1865-07-15,Moon No 57 (RBML 17),True,1,255.6,18.59,52.17,3954.0,0.487,0.541,31.82,,,,Transcribed from slide: 3 am / 5 S
+cul:v6wwpzgvn1,10.7916/2gw0-hn27,[Double Moon],1870-05-12,Moon No 46 (RBML 24),True,2,253.4,18.12,54.95,3753.0,0.859,0.929,24.39,36.06,1981.9,179.03,"Transcribed from slide: 12, 12, 17 / 12, 12, 07 / Sid time / 3 [in bottom right corner]"
+cul:v9s4mw6v9p,10.7916/gqje-fz55,[Moon],1859-03-15,Moon Andromadae No 67 (RBML 11),True,1,304.8,19.5,50.38,4094.0,0.89,0.895,26.56,,,,Transcribed from slide: 8 S
+cul:vdncjsxtv5,10.7916/cb27-r813,[Moon],1892-04-06,Photographs by J. T Monelle 1892 (RBML 29),True,1,396.7,34.77,25.88,7970.0,0.695,0.773,19.71,,,,Transcribed from slide: n + O 17 plate 3/4 sec / - 8-56-30 Eastern time / Therm. 65. Mic. 7.2 Scale 99.5
+cul:vmcvdncsnf,10.7916/mxv5-ny81,[Sun?],1850,Sun Moon No 9 (RBML 31),True,1,404.0,28.58,32.72,6304.0,0.545,,10.1,,,,
+cul:vmcvdncsng,10.7916/mw5a-8q49,[Plate],1850,Sun Moon No 9 (RBML 31),True,1,144.9,10.58,88.41,2333.0,0.453,,34.13,,,,
+cul:vq83bk3s9s,10.7916/ypf4-3726,[Plate],1850,Sun Moon No 9 (RBML 31),True,1,465.1,34.03,27.47,7508.0,0.803,,17.0,,,,
+cul:vt4b8gtrqj,10.7916/whtb-eh30,[Moon],1871-11-27,Moon No 46 (RBML 24),True,1,224.9,16.05,55.15,3740.0,1.0,0.991,22.06,,,,"Transcribed from slide: 10, 08,"
+cul:vx0k6djr95,10.7916/1eyp-2238,[Moon],1850,Moon No 51 (RBML 15),True,1,354.2,25.67,36.43,5662.0,0.991,,9.88,,,,
+cul:vx0k6djr97,10.7916/1j1b-hv25,[Double Moon],1877-01-23,Solar Spectrum,True,2,248.6,17.54,54.32,3797.0,0.554,0.652,17.9,35.12,1907.5,-0.23,
+cul:w3r2280qb6,10.7916/kh07-sy65,[Double Moon],1871-11-02,Moon No 52 (RBML 18),True,2,227.9,16.5,53.6,3848.0,0.649,0.724,17.69,29.99,1607.3,-179.33,"Transcribed from slide: 13, 05, mean time"
+cul:w6m905qpnr,10.7916/mtpr-1x68,[Moon],1850,Moon No 42 (RBML 4),True,1,316.4,17.64,53.0,3892.0,0.923,,14.27,,,,
+cul:w6m905qpns,10.7916/eagf-k977,[Moon],1850,Moon No 42 (RBML 4),True,1,313.2,17.35,53.88,3828.0,0.934,,13.69,,,,
+cul:w9ghx3fp9d,10.7916/mecw-1j02,[Moon],1864-12-04,Moon No 42 (RBML 4),True,1,328.1,18.28,52.86,3902.0,0.23,0.363,21.29,,,,Transcribed from slide: 6 S open
+cul:wdbrv15nvw,10.7916/z7qj-yp97,[Moon],1870-03-18,Moon No 56 (RBML 2),True,1,255.5,18.12,55.09,3744.0,0.934,0.963,39.15,,,,
+cul:wdbrv15nvx,10.7916/66xw-km22,[Moon],1865-11-07,Perseus,True,1,119.8,8.63,109.55,1883.0,0.504,0.716,97.04,,,,"Transcribed from slide: full ap, 5 sec"
+cul:wh70rxwngg,10.7916/ft57-7b91,[Moon],1858-12-16,Moon No 73 (RBML 09),True,1,297.4,19.16,50.39,4093.0,0.648,0.836,24.53,,,,
+cul:wh70rxwngh,10.7916/4gd7-sa76,[Moon],1858-11-29,Moon No 73 (RBML 09),True,1,298.6,19.22,48.26,4274.0,0.75,0.257,24.26,,,,Transcribed from slide: 20 S
+cul:wh70rxwngj,10.7916/4yvr-ak15,[Moon],1863-12-18,Moon Castor No 34 (RBML 14),True,1,357.1,20.37,46.12,4472.0,0.6,0.672,14.58,,,,Transcribed from slide: Corrector 15.S
+cul:wm37pvmmvq,10.7916/3p0g-a824,[Moon],1864-11-19,Moon No 42 (RBML 4),True,1,308.9,17.04,52.49,3930.0,0.526,0.614,13.66,,,,Transcribed from slide: open 6 1/2 secs / Hazy
+cul:wm37pvmmvr,10.7916/0aj1-ey70,[Moon],1862-04-12,Moon No 68 (RBML 28),True,1,343.4,32.0,30.54,6753.0,0.873,0.965,10.41,,,,Transcribed from slide: 12. S. 7 m ap/ elongator
+cul:wpzgmsbmhm,10.7916/gn6m-5z13,[Moon],1850,Moon No 51 (RBML 15),True,1,354.2,25.76,36.3,5682.0,0.991,,9.94,,,,
+cul:wpzgmsbmhn,10.7916/wxkb-ty88,[Moon],1865-10-10,Moon No 57 (RBML 17),True,1,251.8,18.19,51.75,3986.0,0.603,0.557,20.05,,,,
+cul:wpzgmsbmhq,10.7916/rejh-yn18,[Moon],1862-04-06,Moon No 68 (RBML 28),True,1,314.7,29.18,30.78,6701.0,0.256,0.46,24.73,,,,Transcribed from slide: 22. S. / 8 1/2 ap elongator
+cul:x0k6djhjpr,10.7916/vbp1-6k67,[Moon],1850,Moon No 51 (RBML 15),True,1,244.2,17.62,53.07,3887.0,0.8,,21.43,,,,
+cul:x3ffbg7j64,10.7916/tayx-dk56,[Moon],1865-01-12,Moon No 51 (RBML 15),True,1,343.6,25.21,35.81,5760.0,0.882,0.985,14.05,,,,Transcribed from slide: elongator / 1 S. 1.01 focus
+cul:x3ffbg7j65,10.7916/9sg7-x916,[Plate],1850,Sun Moon No 9 (RBML 31),True,1,573.7,40.14,23.3,8854.0,0.196,,6.9,,,,
+cul:x69p8czhw8,10.7916/sw4g-g585,[Double Moon],1871-12-21,Moon No 52 (RBML 18),True,2,230.7,16.56,54.26,3801.0,0.783,0.805,19.52,32.84,1781.7,-179.83,"Transcribed from slide: 7, 53, mean time"
+cul:xd2547dh04,10.7916/xvxr-d581,[Double Moon],1874-03-29,Moon No 69 (RBML 16),True,2,227.3,16.35,54.13,3811.0,0.892,0.927,13.88,46.14,2497.4,179.14,"Transcribed from slide: 9, 30 M.T."
+cul:xd2547dh05,10.7916/h354-h561,[Double Moon],1870-04-08,Moon No 46 (RBML 24),True,2,237.7,17.03,54.33,3796.0,0.443,0.491,17.1,37.33,2028.3,89.67,"Transcribed from slide: Sid Time / 9, 14, 12 / 9, 13, 57 / Bar 30, 14 [??] / [illegible] 54 [degree symbol?] / 4 [corner number added later?]"
+cul:xd2547dh06,10.7916/vy95-7v98,[Double Moon],1800-01-16,Moon No 76 (RBML 32),True,2,283.7,21.34,44.95,4589.0,0.692,0.636,15.39,39.27,1765.1,0.09,"Transcribed from slide: 16, 28, 00"
+cul:xgxd254g9f,10.7916/vrn6-mq38,[Moon],1864-12-04,Moon No 42 (RBML 4),True,1,327.1,18.35,52.65,3917.0,0.239,0.363,24.17,,,,Transcribed from slide: 6 S open
+cul:xksn02vftt,10.7916/d3xr-yk04,[Moon],1865-11-06,Perseus,True,1,264.0,19.21,50.01,4124.0,0.899,0.81,25.12,,,,Transcribed from slide: full ap
+cul:xpnvx0kfgd,10.7916/wspw-8g17,[Moon],1876-04-06,Moon No 48 (RBML 19),True,1,237.9,17.03,54.86,3760.0,0.981,0.968,26.3,,,,"Transcribed from slide: 10, 20"
+cul:xsj3tx9f0h,10.7916/73nq-et49,[Moon],1859-07-13,Moon No 73 (RBML 09),True,1,307.6,19.79,44.8,4604.0,0.705,0.991,27.41,,,,Transcribed from slide: 10 1/2 [PM?]
+cul:xwdbrv1dd4,10.7916/7nw7-ev73,[Moon],1850,Moon Castor No 34 (RBML 14),True,1,587.0,33.74,27.71,7444.0,0.53,,6.9,,,,
+cul:xwdbrv1dd5,10.7916/5agv-0027,[Double Moon],1877-02-21,Moon No 48 (RBML 19),True,2,247.0,18.15,52.97,3894.0,0.512,0.602,16.72,30.47,1614.1,0.6,"Transcribed from slide: 9, 00"
+cul:xwdbrv1dd7,10.7916/x9d9-1034,[fabric?],1850,Perseus,True,1,497.7,36.45,25.65,8040.0,0.117,,16.09,,,,
+cul:zcrjdfn9tj,10.7916/8rgs-1n55,[Moon],1863-04-26,Moon No 52 (RBML 18),True,1,293.3,20.91,42.88,4810.0,0.521,0.589,30.1,,,,Transcribed from slide: corrector / all open 10 S
+cul:zcrjdfn9tk,10.7916/m58x-ch91,[Double Moon],1870-09-16,Moon No 76 (RBML 32),True,2,248.0,18.66,47.71,4323.0,0.625,0.592,18.26,35.55,1696.5,-179.08,"Transcribed from slide: 1, 38, 30 / 1, 38, 10 [or 16] / Sid time"
+cul:zkh18938wt,10.7916/wqb5-hp72,[Moon],1850,Moon No 42 (RBML 4),True,1,313.1,17.44,53.61,3848.0,0.964,,14.87,,,,
+cul:zkh18938wv,10.7916/aktm-3z24,[Moon],1859-03-10,Moon No 73 (RBML 09),True,1,298.4,19.19,49.72,4148.0,0.232,0.379,31.9,,,,Transcribed from slide: 25 S
+cul:zkh18938ww,10.7916/adeg-k047,[Moon],1872-01-24,Moon No 62 (RBML 13),True,1,236.7,16.56,53.55,3852.0,1.0,0.996,40.43,,,,"Transcribed from slide: 10, 29 M, T,"
+cul:zkh18938wx,10.7916/veep-2c76,[Moon],1865-02-04,Moon No 66 (RBML 20),True,1,241.8,17.54,53.15,3881.0,0.629,0.714,43.23,,,,Transcribed from slide: 3 1/2 sec
+cul:zpc866t8g1,10.7916/56dq-k313,[Moon],1859-03-12,Moon Andromadae No 67 (RBML 11),True,1,304.2,19.41,49.98,4127.0,0.555,0.602,36.16,,,,Transcribed from slide: 35 S
+cul:zpc866t8g2,10.7916/f2r2-t471,[Moon],1862-02-09,Moon No 68 (RBML 28),True,1,308.0,29.21,30.74,6710.0,0.712,0.791,19.28,,,,Transcribed from slide: 12 S / elongation 8 1/2 [illegible]
+cul:zw3r2287kb,10.7916/r6g1-5d26,[Moon],1876-01-11,Moon No 48 (RBML 19),True,1,251.6,17.82,55.48,3718.0,1.0,0.988,30.89,,,,"Transcribed from slide: 9, 40"
+cul:zw3r2287kc,10.7916/fxna-gt88,[Moon],1862-03-12,Moon No 68 (RBML 28),True,1,312.8,28.96,32.24,6398.0,0.316,0.882,23.64,,,,Transcribed from slide: 25 S / 8 1/2ap elongation
+cul:zw3r2287kd,10.7916/97xh-0n36,[Moon],1865-01-11,Moon No 70 (RBML 33),True,1,238.5,17.34,52.47,3931.0,0.988,0.998,14.52,,,,Transcribed from slide: 9 in ap 1 S

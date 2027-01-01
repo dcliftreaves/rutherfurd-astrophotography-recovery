@@ -1,0 +1,5918 @@
+{
+  "cygni_61_parallax_and_orbit_campaign_1871_1874": {
+    "total_61_cygni_plates": 20,
+    "wcs_solved_plates": 10,
+    "parallax_61_cygni_A": {
+      "parallax_mas": 576.5,
+      "parallax_err_indep_mas": 145.6,
+      "parallax_err_mas": 145.6,
+      "gaia_dr3_truth_mas": 286.0,
+      "post_fit_rms_arcsec": 0.37,
+      "n_measurements": 10,
+      "beta": [
+        2.8593,
+        -3.1944,
+        -0.1568,
+        0.0764,
+        0.5765
+      ]
+    },
+    "parallax_61_cygni_B": {
+      "parallax_mas": 267.7,
+      "parallax_err_indep_mas": 122.9,
+      "parallax_err_mas": 122.9,
+      "gaia_dr3_truth_mas": 286.0,
+      "post_fit_rms_arcsec": 0.304,
+      "n_measurements": 10,
+      "beta": [
+        -2.6849,
+        3.4743,
+        0.0276,
+        -0.0261,
+        0.2677
+      ]
+    },
+    "parallax_plate_barycenter_AB_mean": {
+      "parallax_mas": 421.6,
+      "parallax_err_indep_mas": 119.2,
+      "parallax_err_mas": 119.2,
+      "gaia_dr3_truth_mas": 286.0,
+      "post_fit_rms_arcsec": 0.305,
+      "n_measurements": 10,
+      "beta": [
+        0.0857,
+        0.1399,
+        -0.0624,
+        0.0253,
+        0.4216
+      ]
+    },
+    "parallax_joint_AB": {
+      "parallax_mas": 421.6,
+      "parallax_err_indep_mas": 97.9,
+      "parallax_err_mas": 123.9,
+      "gaia_dr3_truth_mas": 286.0,
+      "post_fit_rms_arcsec": 0.342,
+      "n_measurements": 20,
+      "beta": [
+        2.7955,
+        -3.2054,
+        -0.0681,
+        0.1106,
+        -2.6241,
+        3.4852,
+        -0.0566,
+        -0.0601,
+        0.4216
+      ],
+      "intra_plate_AB_residual_corr_r": 0.601,
+      "parallax_err_block_cov_mas": 123.9
+    },
+    "systematic_note_A_vs_B": "Bright primary 61 Cygni A (V=5.20 vs B V=6.03) exhibits classic photographic magnitude-equation / hour-angle atmospheric dispersion bias toward larger apparent E-W parallax; fainter 61 Cygni B and plate-barycenter solutions have realistic block-covariance uncertainties enclosing Gaia DR3 truth (286.0 mas).",
+    "binary_orbit_1873_to_2016": {
+      "space_motion_model": "Exact 3D ICRS Cartesian propagation with Gaia DR3 RVS radial velocities (v_r,A=-65.74, v_r,B=-64.35 km/s)",
+      "mean_rutherfurd_epoch": 1873.9,
+      "n_plates_both_AB_resolved": 10,
+      "measured_1873_separation_arcsec": 19.244,
+      "measured_1873_separation_scatter_arcsec": 0.179,
+      "measured_1873_position_angle_deg": 114.61,
+      "gaia_dr3_2016_separation_arcsec": 31.593,
+      "gaia_dr3_2016_position_angle_deg": 152.58,
+      "orbital_pa_rotation_1873_to_2016_deg": 37.97,
+      "keplerian_143yr_reflex_vector_A_arcsec": [
+        2.796,
+        -3.205
+      ],
+      "keplerian_143yr_reflex_vector_B_arcsec": [
+        -2.624,
+        3.485
+      ],
+      "keplerian_143yr_reflex_curvature_A_arcsec": 4.253,
+      "keplerian_143yr_reflex_curvature_B_arcsec": 4.363,
+      "reflex_opposition_angle_AB_deg": 175.88,
+      "newtonian_180_opposition_deviation_deg": 4.12,
+      "dynamical_mass_ratio_MB_over_MA": 0.975
+    },
+    "per_plate_astrometry": [
+      {
+        "plate_no": 1,
+        "id": "cul:9ghx3ffkfm",
+        "scan_resolution": "6004x6094",
+        "date_verified": "1871-11-09",
+        "date_catalog_orig": "November 9, 1871",
+        "epoch_yr": 1871.8593,
+        "parallax_factor_ra": -0.9462,
+        "parallax_factor_dec": -0.2085,
+        "verified_double_exp_stars": 18,
+        "matched_bg_comparison_stars": 9,
+        "bg_wcs_rms_arcsec": 0.406,
+        "internal_double_exp_sigma_arcsec": 0.48,
+        "plate_scale_arcsec_per_mm": 53.596,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.194,
+        "offset_A_vs_3d2016_eta_arcsec": -3.97,
+        "offset_B_vs_3d2016_xi_arcsec": -3.059,
+        "offset_B_vs_3d2016_eta_arcsec": 3.081,
+        "binary_sep_AB_arcsec": 19.221,
+        "binary_pa_AB_deg": 113.25
+      },
+      {
+        "plate_no": 2,
+        "id": "cul:h70rxwdkr5",
+        "scan_resolution": "3024x3083",
+        "date_verified": "1871-11-12",
+        "date_catalog_orig": "Nov 12, 1871",
+        "epoch_yr": 1871.8675,
+        "parallax_factor_ra": -0.9414,
+        "parallax_factor_dec": -0.2501,
+        "verified_double_exp_stars": 18,
+        "matched_bg_comparison_stars": 9,
+        "bg_wcs_rms_arcsec": 0.307,
+        "internal_double_exp_sigma_arcsec": 1.21,
+        "plate_scale_arcsec_per_mm": 53.99,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 3.233,
+        "offset_A_vs_3d2016_eta_arcsec": -3.115,
+        "offset_B_vs_3d2016_xi_arcsec": -2.735,
+        "offset_B_vs_3d2016_eta_arcsec": 3.779,
+        "binary_sep_AB_arcsec": 18.631,
+        "binary_pa_AB_deg": 114.56
+      },
+      {
+        "plate_no": 3,
+        "id": "cul:mpg4f4r0fj",
+        "scan_resolution": "3062x3021",
+        "date_verified": "1871-11-12",
+        "date_catalog_orig": "Nov 12, 1871",
+        "epoch_yr": 1871.8675,
+        "parallax_factor_ra": -0.9414,
+        "parallax_factor_dec": -0.2505,
+        "verified_double_exp_stars": 19,
+        "matched_bg_comparison_stars": 10,
+        "bg_wcs_rms_arcsec": 0.414,
+        "internal_double_exp_sigma_arcsec": 0.98,
+        "plate_scale_arcsec_per_mm": 53.913,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 1.654,
+        "offset_A_vs_3d2016_eta_arcsec": -3.386,
+        "offset_B_vs_3d2016_xi_arcsec": -3.493,
+        "offset_B_vs_3d2016_eta_arcsec": 3.51,
+        "binary_sep_AB_arcsec": 19.38,
+        "binary_pa_AB_deg": 113.55
+      },
+      {
+        "plate_no": 10,
+        "id": "cul:cjsxksn6x3",
+        "scan_resolution": "3090x3045",
+        "date_verified": "1873-11-20",
+        "date_catalog_orig": "Nov 20. 1873",
+        "epoch_yr": 1873.8905,
+        "parallax_factor_ra": -0.9142,
+        "parallax_factor_dec": -0.3637,
+        "verified_double_exp_stars": 33,
+        "matched_bg_comparison_stars": 7,
+        "bg_wcs_rms_arcsec": 0.386,
+        "internal_double_exp_sigma_arcsec": 1.28,
+        "plate_scale_arcsec_per_mm": 54.309,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.066,
+        "offset_A_vs_3d2016_eta_arcsec": -3.237,
+        "offset_B_vs_3d2016_xi_arcsec": -3.144,
+        "offset_B_vs_3d2016_eta_arcsec": 3.719,
+        "binary_sep_AB_arcsec": 19.267,
+        "binary_pa_AB_deg": 114.11
+      },
+      {
+        "plate_no": 11,
+        "id": "cul:fn2z34tvkt",
+        "scan_resolution": "3086x3060",
+        "date_verified": "1873-11-22",
+        "date_catalog_orig": "Nov 22, 1870",
+        "epoch_yr": 1873.896,
+        "parallax_factor_ra": -0.9049,
+        "parallax_factor_dec": -0.3894,
+        "verified_double_exp_stars": 26,
+        "matched_bg_comparison_stars": 8,
+        "bg_wcs_rms_arcsec": 0.288,
+        "internal_double_exp_sigma_arcsec": 0.498,
+        "plate_scale_arcsec_per_mm": 54.581,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.193,
+        "offset_A_vs_3d2016_eta_arcsec": -3.342,
+        "offset_B_vs_3d2016_xi_arcsec": -2.743,
+        "offset_B_vs_3d2016_eta_arcsec": 3.03,
+        "binary_sep_AB_arcsec": 19.759,
+        "binary_pa_AB_deg": 115.33
+      },
+      {
+        "plate_no": 12,
+        "id": "cul:c2fqz619fk",
+        "scan_resolution": "6050x6102",
+        "date_verified": "1873-11-22",
+        "date_catalog_orig": "Nov 22. 1873",
+        "epoch_yr": 1873.896,
+        "parallax_factor_ra": -0.9047,
+        "parallax_factor_dec": -0.3897,
+        "verified_double_exp_stars": 30,
+        "matched_bg_comparison_stars": 5,
+        "bg_wcs_rms_arcsec": 0.111,
+        "internal_double_exp_sigma_arcsec": 1.346,
+        "plate_scale_arcsec_per_mm": 53.912,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.396,
+        "offset_A_vs_3d2016_eta_arcsec": -3.507,
+        "offset_B_vs_3d2016_xi_arcsec": -2.884,
+        "offset_B_vs_3d2016_eta_arcsec": 3.281,
+        "binary_sep_AB_arcsec": 19.272,
+        "binary_pa_AB_deg": 114.65
+      },
+      {
+        "plate_no": 13,
+        "id": "cul:41ns1rnhn7",
+        "scan_resolution": "3053x3097",
+        "date_verified": "1873-11-22",
+        "date_catalog_orig": "Nov 22, 1873",
+        "epoch_yr": 1873.8961,
+        "parallax_factor_ra": -0.9046,
+        "parallax_factor_dec": -0.39,
+        "verified_double_exp_stars": 24,
+        "matched_bg_comparison_stars": 8,
+        "bg_wcs_rms_arcsec": 0.343,
+        "internal_double_exp_sigma_arcsec": 1.08,
+        "plate_scale_arcsec_per_mm": 54.406,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.456,
+        "offset_A_vs_3d2016_eta_arcsec": -3.766,
+        "offset_B_vs_3d2016_xi_arcsec": -2.598,
+        "offset_B_vs_3d2016_eta_arcsec": 2.907,
+        "binary_sep_AB_arcsec": 19.526,
+        "binary_pa_AB_deg": 114.68
+      },
+      {
+        "plate_no": 15,
+        "id": "cul:sj3tx96520",
+        "scan_resolution": "3015x3054",
+        "date_verified": "1874-06-01",
+        "date_catalog_orig": "June 1, 1874",
+        "epoch_yr": 1874.4169,
+        "parallax_factor_ra": 0.8692,
+        "parallax_factor_dec": 0.5212,
+        "verified_double_exp_stars": 12,
+        "matched_bg_comparison_stars": 5,
+        "bg_wcs_rms_arcsec": 0.164,
+        "internal_double_exp_sigma_arcsec": 0.493,
+        "plate_scale_arcsec_per_mm": 53.801,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 3.282,
+        "offset_A_vs_3d2016_eta_arcsec": -2.627,
+        "offset_B_vs_3d2016_xi_arcsec": -2.515,
+        "offset_B_vs_3d2016_eta_arcsec": 3.504,
+        "binary_sep_AB_arcsec": 19.089,
+        "binary_pa_AB_deg": 117.26
+      },
+      {
+        "plate_no": 16,
+        "id": "cul:gmsbcc2pg4",
+        "scan_resolution": "3001x3047",
+        "date_verified": "1874-06-02",
+        "date_catalog_orig": "June 2, 1874",
+        "epoch_yr": 1874.4195,
+        "parallax_factor_ra": 0.8624,
+        "parallax_factor_dec": 0.5318,
+        "verified_double_exp_stars": 20,
+        "matched_bg_comparison_stars": 10,
+        "bg_wcs_rms_arcsec": 0.332,
+        "internal_double_exp_sigma_arcsec": 1.034,
+        "plate_scale_arcsec_per_mm": 53.506,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 2.569,
+        "offset_A_vs_3d2016_eta_arcsec": -2.824,
+        "offset_B_vs_3d2016_xi_arcsec": -2.665,
+        "offset_B_vs_3d2016_eta_arcsec": 4.271,
+        "binary_sep_AB_arcsec": 19.181,
+        "binary_pa_AB_deg": 113.93
+      },
+      {
+        "plate_no": 18,
+        "id": "cul:gmsbcc2pg5",
+        "scan_resolution": "3056x3047",
+        "date_verified": "1874-06-13",
+        "date_catalog_orig": "June 13, 1874",
+        "epoch_yr": 1874.4496,
+        "parallax_factor_ra": 0.7671,
+        "parallax_factor_dec": 0.6449,
+        "verified_double_exp_stars": 26,
+        "matched_bg_comparison_stars": 7,
+        "bg_wcs_rms_arcsec": 0.39,
+        "internal_double_exp_sigma_arcsec": 1.267,
+        "plate_scale_arcsec_per_mm": 54.268,
+        "detected_61_cyg_A": true,
+        "detected_61_cyg_B": true,
+        "offset_A_vs_3d2016_xi_arcsec": 3.529,
+        "offset_A_vs_3d2016_eta_arcsec": -2.922,
+        "offset_B_vs_3d2016_xi_arcsec": -2.287,
+        "offset_B_vs_3d2016_eta_arcsec": 3.903,
+        "binary_sep_AB_arcsec": 18.764,
+        "binary_pa_AB_deg": 115.41
+      }
+    ],
+    "raw_parallax_series_A": [
+      {
+        "epoch": 1871.8593,
+        "Pa": -0.9462,
+        "Pd": -0.2085,
+        "dxi": 2.194,
+        "deta": -3.97,
+        "rms": 0.406,
+        "no": 1
+      },
+      {
+        "epoch": 1871.8675,
+        "Pa": -0.9414,
+        "Pd": -0.2501,
+        "dxi": 3.233,
+        "deta": -3.115,
+        "rms": 0.307,
+        "no": 2
+      },
+      {
+        "epoch": 1871.8675,
+        "Pa": -0.9414,
+        "Pd": -0.2505,
+        "dxi": 1.654,
+        "deta": -3.386,
+        "rms": 0.414,
+        "no": 3
+      },
+      {
+        "epoch": 1873.8905,
+        "Pa": -0.9142,
+        "Pd": -0.3637,
+        "dxi": 2.066,
+        "deta": -3.237,
+        "rms": 0.386,
+        "no": 10
+      },
+      {
+        "epoch": 1873.896,
+        "Pa": -0.9049,
+        "Pd": -0.3894,
+        "dxi": 2.193,
+        "deta": -3.342,
+        "rms": 0.288,
+        "no": 11
+      },
+      {
+        "epoch": 1873.896,
+        "Pa": -0.9047,
+        "Pd": -0.3897,
+        "dxi": 2.396,
+        "deta": -3.507,
+        "rms": 0.111,
+        "no": 12
+      },
+      {
+        "epoch": 1873.8961,
+        "Pa": -0.9046,
+        "Pd": -0.39,
+        "dxi": 2.456,
+        "deta": -3.766,
+        "rms": 0.343,
+        "no": 13
+      },
+      {
+        "epoch": 1874.4169,
+        "Pa": 0.8692,
+        "Pd": 0.5212,
+        "dxi": 3.282,
+        "deta": -2.627,
+        "rms": 0.164,
+        "no": 15
+      },
+      {
+        "epoch": 1874.4195,
+        "Pa": 0.8624,
+        "Pd": 0.5318,
+        "dxi": 2.569,
+        "deta": -2.824,
+        "rms": 0.332,
+        "no": 16
+      },
+      {
+        "epoch": 1874.4496,
+        "Pa": 0.7671,
+        "Pd": 0.6449,
+        "dxi": 3.529,
+        "deta": -2.922,
+        "rms": 0.39,
+        "no": 18
+      }
+    ],
+    "raw_parallax_series_B": [
+      {
+        "epoch": 1871.8593,
+        "Pa": -0.9462,
+        "Pd": -0.2084,
+        "dxi": -3.059,
+        "deta": 3.081,
+        "rms": 0.406,
+        "no": 1
+      },
+      {
+        "epoch": 1871.8675,
+        "Pa": -0.9414,
+        "Pd": -0.2501,
+        "dxi": -2.735,
+        "deta": 3.779,
+        "rms": 0.307,
+        "no": 2
+      },
+      {
+        "epoch": 1871.8675,
+        "Pa": -0.9414,
+        "Pd": -0.2504,
+        "dxi": -3.493,
+        "deta": 3.51,
+        "rms": 0.414,
+        "no": 3
+      },
+      {
+        "epoch": 1873.8905,
+        "Pa": -0.9142,
+        "Pd": -0.3637,
+        "dxi": -3.144,
+        "deta": 3.719,
+        "rms": 0.386,
+        "no": 10
+      },
+      {
+        "epoch": 1873.896,
+        "Pa": -0.9049,
+        "Pd": -0.3894,
+        "dxi": -2.743,
+        "deta": 3.03,
+        "rms": 0.288,
+        "no": 11
+      },
+      {
+        "epoch": 1873.896,
+        "Pa": -0.9048,
+        "Pd": -0.3897,
+        "dxi": -2.884,
+        "deta": 3.281,
+        "rms": 0.111,
+        "no": 12
+      },
+      {
+        "epoch": 1873.8961,
+        "Pa": -0.9047,
+        "Pd": -0.3899,
+        "dxi": -2.598,
+        "deta": 2.907,
+        "rms": 0.343,
+        "no": 13
+      },
+      {
+        "epoch": 1874.4169,
+        "Pa": 0.8692,
+        "Pd": 0.5212,
+        "dxi": -2.515,
+        "deta": 3.504,
+        "rms": 0.164,
+        "no": 15
+      },
+      {
+        "epoch": 1874.4195,
+        "Pa": 0.8624,
+        "Pd": 0.5317,
+        "dxi": -2.665,
+        "deta": 4.271,
+        "rms": 0.332,
+        "no": 16
+      },
+      {
+        "epoch": 1874.4496,
+        "Pa": 0.7672,
+        "Pd": 0.6448,
+        "dxi": -2.287,
+        "deta": 3.903,
+        "rms": 0.39,
+        "no": 18
+      }
+    ]
+  },
+  "pleiades_m45_multiplate_stack_1865_1900": {
+    "cluster_slug": "pleiades_m45",
+    "stacking_metric_definition": "Internal differential TAN-WCS centroid repeatability across multi-plate cluster stack (mas); proper-motion baseline uses dated plates only",
+    "candidate_plates": 36,
+    "blind_wcs_solved_plates": 25,
+    "median_single_plate_wcs_rms_arcsec": 0.531,
+    "multi_plate_stacked_stars_n_ge_4": 26,
+    "median_internal_differential_stack_precision_mas": 136.0,
+    "median_stacked_position_error_mas": 136.0,
+    "median_150yr_proper_motion_error_mas_yr": 1.08,
+    "solved_plates": [
+      {
+        "id": "cul:31zcrjdpnt",
+        "date": "Nov 15, 1865",
+        "epoch_yr": 1865.874,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 11,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.59,
+        "plate_scale_arcsec_per_mm": 51.75
+      },
+      {
+        "id": "cul:4xgxd25c0q",
+        "date": "Nov 15, 1865",
+        "epoch_yr": 1865.874,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 26,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.564,
+        "plate_scale_arcsec_per_mm": 52.17
+      },
+      {
+        "id": "cul:5tb2rbp6nv",
+        "date": "March 6, 1866",
+        "epoch_yr": 1866.178,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 7,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.646,
+        "plate_scale_arcsec_per_mm": 52.03
+      },
+      {
+        "id": "cul:69p8cz94b7",
+        "date": "March 6, 1866",
+        "epoch_yr": 1866.178,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 10,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.507,
+        "plate_scale_arcsec_per_mm": 52.05
+      },
+      {
+        "id": "cul:7h44j0zx92",
+        "date": "undated (circa 1850s-1870s)",
+        "epoch_yr": 1850.164,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 6,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 1.335,
+        "plate_scale_arcsec_per_mm": 49.25
+      },
+      {
+        "id": "cul:b2rbnzsgck",
+        "date": "March 10, 1866",
+        "epoch_yr": 1866.189,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 20,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.353,
+        "plate_scale_arcsec_per_mm": 52.1
+      },
+      {
+        "id": "cul:brv15dvc1h",
+        "date": "Nov 16, 1865",
+        "epoch_yr": 1865.877,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 26,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.515,
+        "plate_scale_arcsec_per_mm": 52.1
+      },
+      {
+        "id": "cul:bzkh189b1h",
+        "date": "Feb 21, 1866",
+        "epoch_yr": 1866.143,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 23,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.506,
+        "plate_scale_arcsec_per_mm": 51.55
+      },
+      {
+        "id": "cul:d7wm37q3jw",
+        "date": "Feb 7, 1867",
+        "epoch_yr": 1867.104,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 23,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.436,
+        "plate_scale_arcsec_per_mm": 51.93
+      },
+      {
+        "id": "cul:dv41ns20ks",
+        "date": "Nov 15, 1865",
+        "epoch_yr": 1865.874,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 26,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.466,
+        "plate_scale_arcsec_per_mm": 51.46
+      },
+      {
+        "id": "cul:j9kd51cd78",
+        "date": "Feb 21, 1866",
+        "epoch_yr": 1866.143,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 12,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.362,
+        "plate_scale_arcsec_per_mm": 52.02
+      },
+      {
+        "id": "cul:jdfn2z3cqj",
+        "date": "Nov 15, 1865",
+        "epoch_yr": 1865.874,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 25,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.582,
+        "plate_scale_arcsec_per_mm": 52.34
+      },
+      {
+        "id": "cul:mkkwh710x7",
+        "date": "[Feb?] 27, 1867",
+        "epoch_yr": 1867.158,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 14,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.483,
+        "plate_scale_arcsec_per_mm": 51.93
+      },
+      {
+        "id": "cul:msbcc2fzzm",
+        "date": "Nov 16, 1865",
+        "epoch_yr": 1865.877,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 11,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.682,
+        "plate_scale_arcsec_per_mm": 52.64
+      },
+      {
+        "id": "cul:n8pk0p2whb",
+        "date": "Nov 16, 1865",
+        "epoch_yr": 1865.877,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 19,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.531,
+        "plate_scale_arcsec_per_mm": 52.06
+      },
+      {
+        "id": "cul:n8pk0p2whc",
+        "date": "Nov 15, 1865",
+        "epoch_yr": 1865.874,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 23,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.517,
+        "plate_scale_arcsec_per_mm": 51.82
+      },
+      {
+        "id": "cul:nvx0k6dsn5",
+        "date": "Jan 26, 1867",
+        "epoch_yr": 1867.071,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 18,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.613,
+        "plate_scale_arcsec_per_mm": 51.99
+      },
+      {
+        "id": "cul:qbzkh18j3t",
+        "date": "Feb 7, 1867",
+        "epoch_yr": 1867.104,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 23,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.574,
+        "plate_scale_arcsec_per_mm": 51.97
+      },
+      {
+        "id": "cul:r4xgxd2d8x",
+        "date": "Feb 21, 1866",
+        "epoch_yr": 1866.143,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 10,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.347,
+        "plate_scale_arcsec_per_mm": 52.05
+      },
+      {
+        "id": "cul:rbnzs7hc7m",
+        "date": "Jan 23, 1867",
+        "epoch_yr": 1867.063,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 10,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.709,
+        "plate_scale_arcsec_per_mm": 51.73
+      },
+      {
+        "id": "cul:rfj6q57bkb",
+        "date": "Jan 31, 1866",
+        "epoch_yr": 1866.085,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 21,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.544,
+        "plate_scale_arcsec_per_mm": 52.3
+      },
+      {
+        "id": "cul:v6wwpzgvn2",
+        "date": "Feb 21, 1866",
+        "epoch_yr": 1866.143,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 17,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.467,
+        "plate_scale_arcsec_per_mm": 51.61
+      },
+      {
+        "id": "cul:vq83bk3s9t",
+        "date": "Jan 31, 1866",
+        "epoch_yr": 1866.085,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 18,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.434,
+        "plate_scale_arcsec_per_mm": 51.75
+      },
+      {
+        "id": "cul:xksn02vftv",
+        "date": "Jan 31, 1866",
+        "epoch_yr": 1866.085,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 17,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.58,
+        "plate_scale_arcsec_per_mm": 51.34
+      },
+      {
+        "id": "cul:xsj3tx9f0m",
+        "date": "Feb 7, 1867",
+        "epoch_yr": 1867.104,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 16,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.56,
+        "plate_scale_arcsec_per_mm": 52.45
+      }
+    ],
+    "top_stacked_stars": [
+      {
+        "source_id": "66529975427235712",
+        "gmag": 5.2,
+        "n_plates": 23,
+        "internal_differential_residual_arcsec": 0.057,
+        "stacked_residual_arcsec": 0.057,
+        "empirical_150yr_pmra_mas_yr": 20.13,
+        "empirical_150yr_pmdec_mas_yr": -48.48,
+        "gaia_dr3_pmra_mas_yr": 19.5,
+        "gaia_dr3_pmdec_mas_yr": -47.65,
+        "pm_error_mas_yr": 1.04
+      },
+      {
+        "source_id": "66798496781121792",
+        "gmag": 5.75,
+        "n_plates": 23,
+        "internal_differential_residual_arcsec": 0.116,
+        "stacked_residual_arcsec": 0.116,
+        "empirical_150yr_pmra_mas_yr": 18.83,
+        "empirical_150yr_pmdec_mas_yr": -46.12,
+        "gaia_dr3_pmra_mas_yr": 20.33,
+        "gaia_dr3_pmdec_mas_yr": -46.02,
+        "pm_error_mas_yr": 1.51
+      },
+      {
+        "source_id": "65287458566524928",
+        "gmag": 5.44,
+        "n_plates": 22,
+        "internal_differential_residual_arcsec": 0.092,
+        "stacked_residual_arcsec": 0.092,
+        "empirical_150yr_pmra_mas_yr": 18.89,
+        "empirical_150yr_pmdec_mas_yr": -44.81,
+        "gaia_dr3_pmra_mas_yr": 19.85,
+        "gaia_dr3_pmdec_mas_yr": -44.97,
+        "pm_error_mas_yr": 0.97
+      },
+      {
+        "source_id": "66526127137440128",
+        "gmag": 3.62,
+        "n_plates": 21,
+        "internal_differential_residual_arcsec": 0.103,
+        "stacked_residual_arcsec": 0.103,
+        "empirical_150yr_pmra_mas_yr": 19.54,
+        "empirical_150yr_pmdec_mas_yr": -47.05,
+        "gaia_dr3_pmra_mas_yr": 19.08,
+        "gaia_dr3_pmdec_mas_yr": -46.19,
+        "pm_error_mas_yr": 0.97
+      },
+      {
+        "source_id": "66453490649681280",
+        "gmag": 6.16,
+        "n_plates": 21,
+        "internal_differential_residual_arcsec": 0.064,
+        "stacked_residual_arcsec": 0.064,
+        "empirical_150yr_pmra_mas_yr": 17.93,
+        "empirical_150yr_pmdec_mas_yr": -45.12,
+        "gaia_dr3_pmra_mas_yr": 17.87,
+        "gaia_dr3_pmdec_mas_yr": -45.57,
+        "pm_error_mas_yr": 0.46
+      },
+      {
+        "source_id": "66715105696289024",
+        "gmag": 6.3,
+        "n_plates": 21,
+        "internal_differential_residual_arcsec": 0.121,
+        "stacked_residual_arcsec": 0.121,
+        "empirical_150yr_pmra_mas_yr": 19.67,
+        "empirical_150yr_pmdec_mas_yr": -45.51,
+        "gaia_dr3_pmra_mas_yr": 20.34,
+        "gaia_dr3_pmdec_mas_yr": -45.08,
+        "pm_error_mas_yr": 0.8
+      },
+      {
+        "source_id": "66745617143891968",
+        "gmag": 6.6,
+        "n_plates": 21,
+        "internal_differential_residual_arcsec": 0.163,
+        "stacked_residual_arcsec": 0.163,
+        "empirical_150yr_pmra_mas_yr": 19.58,
+        "empirical_150yr_pmdec_mas_yr": -45.27,
+        "gaia_dr3_pmra_mas_yr": 18.57,
+        "gaia_dr3_pmdec_mas_yr": -45.35,
+        "pm_error_mas_yr": 1.01
+      },
+      {
+        "source_id": "65271996684817280",
+        "gmag": 3.7,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.295,
+        "stacked_residual_arcsec": 0.295,
+        "empirical_150yr_pmra_mas_yr": 22.04,
+        "empirical_150yr_pmdec_mas_yr": -45.57,
+        "gaia_dr3_pmra_mas_yr": 20.54,
+        "gaia_dr3_pmdec_mas_yr": -46.08,
+        "pm_error_mas_yr": 1.58
+      },
+      {
+        "source_id": "65283232316451328",
+        "gmag": 3.86,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.187,
+        "stacked_residual_arcsec": 0.187,
+        "empirical_150yr_pmra_mas_yr": 19.35,
+        "empirical_150yr_pmdec_mas_yr": -46.31,
+        "gaia_dr3_pmra_mas_yr": 19.52,
+        "gaia_dr3_pmdec_mas_yr": -45.53,
+        "pm_error_mas_yr": 0.8
+      },
+      {
+        "source_id": "65296907494549120",
+        "gmag": 4.26,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.512,
+        "stacked_residual_arcsec": 0.512,
+        "empirical_150yr_pmra_mas_yr": 20.7,
+        "empirical_150yr_pmdec_mas_yr": -46.57,
+        "gaia_dr3_pmra_mas_yr": 16.29,
+        "gaia_dr3_pmdec_mas_yr": -47.21,
+        "pm_error_mas_yr": 4.46
+      },
+      {
+        "source_id": "66786505232432512",
+        "gmag": 6.43,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.135,
+        "stacked_residual_arcsec": 0.135,
+        "empirical_150yr_pmra_mas_yr": 18.97,
+        "empirical_150yr_pmdec_mas_yr": -44.35,
+        "gaia_dr3_pmra_mas_yr": 19.58,
+        "gaia_dr3_pmdec_mas_yr": -44.88,
+        "pm_error_mas_yr": 0.81
+      },
+      {
+        "source_id": "66789872486779520",
+        "gmag": 6.8,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.533,
+        "stacked_residual_arcsec": 0.533,
+        "empirical_150yr_pmra_mas_yr": 18.6,
+        "empirical_150yr_pmdec_mas_yr": -46.18,
+        "gaia_dr3_pmra_mas_yr": 22.27,
+        "gaia_dr3_pmdec_mas_yr": -47.52,
+        "pm_error_mas_yr": 3.9
+      },
+      {
+        "source_id": "66729880383767168",
+        "gmag": 6.82,
+        "n_plates": 19,
+        "internal_differential_residual_arcsec": 0.061,
+        "stacked_residual_arcsec": 0.061,
+        "empirical_150yr_pmra_mas_yr": 18.27,
+        "empirical_150yr_pmdec_mas_yr": -46.86,
+        "gaia_dr3_pmra_mas_yr": 18.55,
+        "gaia_dr3_pmdec_mas_yr": -46.92,
+        "pm_error_mas_yr": 0.29
+      },
+      {
+        "source_id": "66507469798631808",
+        "gmag": 6.81,
+        "n_plates": 18,
+        "internal_differential_residual_arcsec": 0.138,
+        "stacked_residual_arcsec": 0.138,
+        "empirical_150yr_pmra_mas_yr": 19.31,
+        "empirical_150yr_pmdec_mas_yr": -46.46,
+        "gaia_dr3_pmra_mas_yr": 18.38,
+        "gaia_dr3_pmdec_mas_yr": -45.87,
+        "pm_error_mas_yr": 1.1
+      },
+      {
+        "source_id": "66504755379545728",
+        "gmag": 6.39,
+        "n_plates": 17,
+        "internal_differential_residual_arcsec": 0.108,
+        "stacked_residual_arcsec": 0.108,
+        "empirical_150yr_pmra_mas_yr": 48.47,
+        "empirical_150yr_pmdec_mas_yr": -59.09,
+        "gaia_dr3_pmra_mas_yr": 48.08,
+        "gaia_dr3_pmdec_mas_yr": -57.9,
+        "pm_error_mas_yr": 1.25
+      },
+      {
+        "source_id": "65017627244152064",
+        "gmag": 7.0,
+        "n_plates": 17,
+        "internal_differential_residual_arcsec": 0.119,
+        "stacked_residual_arcsec": 0.119,
+        "empirical_150yr_pmra_mas_yr": 18.04,
+        "empirical_150yr_pmdec_mas_yr": -45.33,
+        "gaia_dr3_pmra_mas_yr": 19.1,
+        "gaia_dr3_pmdec_mas_yr": -45.52,
+        "pm_error_mas_yr": 1.07
+      },
+      {
+        "source_id": "66725379258016768",
+        "gmag": 6.94,
+        "n_plates": 14,
+        "internal_differential_residual_arcsec": 0.245,
+        "stacked_residual_arcsec": 0.245,
+        "empirical_150yr_pmra_mas_yr": 20.76,
+        "empirical_150yr_pmdec_mas_yr": -44.25,
+        "gaia_dr3_pmra_mas_yr": 19.61,
+        "gaia_dr3_pmdec_mas_yr": -45.36,
+        "pm_error_mas_yr": 1.59
+      },
+      {
+        "source_id": "65205373152172032",
+        "gmag": 4.17,
+        "n_plates": 13,
+        "internal_differential_residual_arcsec": 0.585,
+        "stacked_residual_arcsec": 0.585,
+        "empirical_150yr_pmra_mas_yr": 17.3,
+        "empirical_150yr_pmdec_mas_yr": -48.22,
+        "gaia_dr3_pmra_mas_yr": 13.08,
+        "gaia_dr3_pmdec_mas_yr": -48.4,
+        "pm_error_mas_yr": 4.23
+      },
+      {
+        "source_id": "65282716922610944",
+        "gmag": 7.25,
+        "n_plates": 13,
+        "internal_differential_residual_arcsec": 0.413,
+        "stacked_residual_arcsec": 0.413,
+        "empirical_150yr_pmra_mas_yr": 18.6,
+        "empirical_150yr_pmdec_mas_yr": -42.34,
+        "gaia_dr3_pmra_mas_yr": 21.07,
+        "gaia_dr3_pmdec_mas_yr": -40.38,
+        "pm_error_mas_yr": 3.15
+      },
+      {
+        "source_id": "65207709611941376",
+        "gmag": 7.29,
+        "n_plates": 13,
+        "internal_differential_residual_arcsec": 0.131,
+        "stacked_residual_arcsec": 0.131,
+        "empirical_150yr_pmra_mas_yr": 19.22,
+        "empirical_150yr_pmdec_mas_yr": -43.4,
+        "gaia_dr3_pmra_mas_yr": 20.05,
+        "gaia_dr3_pmdec_mas_yr": -44.13,
+        "pm_error_mas_yr": 1.11
+      },
+      {
+        "source_id": "64940906245415808",
+        "gmag": 5.43,
+        "n_plates": 10,
+        "internal_differential_residual_arcsec": 0.371,
+        "stacked_residual_arcsec": 0.371,
+        "empirical_150yr_pmra_mas_yr": 18.06,
+        "empirical_150yr_pmdec_mas_yr": -45.69,
+        "gaia_dr3_pmra_mas_yr": 19.7,
+        "gaia_dr3_pmdec_mas_yr": -47.11,
+        "pm_error_mas_yr": 2.17
+      },
+      {
+        "source_id": "65010690873940480",
+        "gmag": 6.87,
+        "n_plates": 10,
+        "internal_differential_residual_arcsec": 0.116,
+        "stacked_residual_arcsec": 0.116,
+        "empirical_150yr_pmra_mas_yr": -34.93,
+        "empirical_150yr_pmdec_mas_yr": -26.87,
+        "gaia_dr3_pmra_mas_yr": -34.23,
+        "gaia_dr3_pmdec_mas_yr": -26.46,
+        "pm_error_mas_yr": 0.81
+      },
+      {
+        "source_id": "65231486552803328",
+        "gmag": 7.35,
+        "n_plates": 10,
+        "internal_differential_residual_arcsec": 0.186,
+        "stacked_residual_arcsec": 0.186,
+        "empirical_150yr_pmra_mas_yr": 18.83,
+        "empirical_150yr_pmdec_mas_yr": -44.19,
+        "gaia_dr3_pmra_mas_yr": 20.45,
+        "gaia_dr3_pmdec_mas_yr": -44.65,
+        "pm_error_mas_yr": 1.68
+      },
+      {
+        "source_id": "66746441777612416",
+        "gmag": 7.53,
+        "n_plates": 10,
+        "internal_differential_residual_arcsec": 0.163,
+        "stacked_residual_arcsec": 0.163,
+        "empirical_150yr_pmra_mas_yr": 20.84,
+        "empirical_150yr_pmdec_mas_yr": -43.39,
+        "gaia_dr3_pmra_mas_yr": 19.74,
+        "gaia_dr3_pmdec_mas_yr": -44.08,
+        "pm_error_mas_yr": 1.31
+      },
+      {
+        "source_id": "66558249192653952",
+        "gmag": 7.55,
+        "n_plates": 6,
+        "internal_differential_residual_arcsec": 0.102,
+        "stacked_residual_arcsec": 0.102,
+        "empirical_150yr_pmra_mas_yr": 20.2,
+        "empirical_150yr_pmdec_mas_yr": -45.12,
+        "gaia_dr3_pmra_mas_yr": 19.51,
+        "gaia_dr3_pmdec_mas_yr": -44.6,
+        "pm_error_mas_yr": 0.87
+      }
+    ]
+  },
+  "praesepe_m44_multiplate_stack": {
+    "cluster_slug": "praesepe_m44",
+    "stacking_metric_definition": "Internal differential TAN-WCS centroid repeatability across multi-plate cluster stack (mas); proper-motion baseline uses dated plates only",
+    "candidate_plates": 11,
+    "blind_wcs_solved_plates": 2,
+    "median_single_plate_wcs_rms_arcsec": 0.297,
+    "multi_plate_stacked_stars_n_ge_4": 0,
+    "median_internal_differential_stack_precision_mas": null,
+    "median_stacked_position_error_mas": null,
+    "median_150yr_proper_motion_error_mas_yr": null,
+    "solved_plates": [
+      {
+        "id": "cul:n8pk0p2wh9",
+        "date": "Feb 4, 1865",
+        "epoch_yr": 1865.097,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 11,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.34,
+        "plate_scale_arcsec_per_mm": 53.6
+      },
+      {
+        "id": "cul:rv15dv48k5",
+        "date": "Feb 7, 1867",
+        "epoch_yr": 1867.104,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 8,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 0.255,
+        "plate_scale_arcsec_per_mm": 52.05
+      }
+    ],
+    "top_stacked_stars": []
+  },
+  "castor_binary_series": {
+    "cluster_slug": "castor_alpha_gem",
+    "stacking_metric_definition": "Internal differential TAN-WCS centroid repeatability across multi-plate cluster stack (mas); proper-motion baseline uses dated plates only",
+    "candidate_plates": 12,
+    "blind_wcs_solved_plates": 1,
+    "median_single_plate_wcs_rms_arcsec": 1.5,
+    "multi_plate_stacked_stars_n_ge_4": 0,
+    "median_internal_differential_stack_precision_mas": null,
+    "median_stacked_position_error_mas": null,
+    "median_150yr_proper_motion_error_mas_yr": null,
+    "solved_plates": [
+      {
+        "id": "cul:5qfttdz73z",
+        "date": "April 3, 1867",
+        "epoch_yr": 1867.254,
+        "has_exact_epoch": true,
+        "matched_gaia_stars": 5,
+        "is_double_exposure": true,
+        "wcs_rms_arcsec": 1.5,
+        "plate_scale_arcsec_per_mm": 33.88
+      }
+    ],
+    "top_stacked_stars": []
+  },
+  "posthumous_1926_messier3_mount_wilson_discovery": {
+    "total_rbml10_1926_plates": 73,
+    "blind_wcs_solved_count": 73,
+    "blind_wcs_solve_rate_pct": 100.0,
+    "identified_target": "Messier 3 (NGC 5272) in Canes Venatici (RA=205.5484\u00b0, Dec=+28.3773\u00b0)",
+    "historical_attribution": "Jan Schilt (1894-1982) June-July 1926 Mount Wilson 60-inch f/5 Newtonian Reflector Campaign (including Schilt's hand-inked comparison finder chart SS 219 / cul:mpg4f4r0fg)",
+    "median_wcs_rms_arcsec": 0.37,
+    "median_plate_scale_arcsec_per_mm": 27.15,
+    "median_derived_focal_length_m": 7.6,
+    "mount_wilson_60in_newtonian_truth_m": 7.6,
+    "horizontal_branch_photometry_null_control": {
+      "calibration_band": "Matched-magnitude constant Horizontal-Branch / Subgiant neighbors (14.6 <= G <= 16.3, >3.2-sigma local detection)",
+      "n_gaia_rr_lyrae_tested_n_ge_10": 68,
+      "n_constant_control_stars_tested_n_ge_10": 88,
+      "median_rr_lyrae_iqr_sigma_mag": 0.297,
+      "median_constant_control_iqr_sigma_mag": 0.089,
+      "mann_whitney_u_one_sided_pvalue": 2.547e-18,
+      "ensemble_null_beaten_at_p_lt_0_01": true,
+      "verified_individual_3sigma_rr_lyrae_count": 50,
+      "scientific_interpretation": "Matched-magnitude constant-star null test yields Mann-Whitney p = 2.55e-18 (50 individual RR Lyrae >= 3.0-sigma above constant-star noise floor \u03c3_const = 0.089 mag). Short 2-5 min 1926 exposures place G~15.6 Horizontal-Branch stars near the 8-bit IIIF scan toe limit, so null-controlled reporting strictly separates genuine >=3-sigma variability from plate-to-plate H-D toe scatter.",
+      "rr_lyrae_sample_metrics": [
+        {
+          "gaia_source_id": "1454783660280230272",
+          "gaia_mean_gmag": 15.59,
+          "catalog_gmag": 15.579,
+          "radius_from_m3_center_arcsec": 257.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.798,
+          "measured_1926_amplitude_92_8_mag": 1.411,
+          "excess_variability_sigma_vs_constants": 15.11
+        },
+        {
+          "gaia_source_id": "1454780159886684160",
+          "gaia_mean_gmag": 15.72,
+          "catalog_gmag": 15.753,
+          "radius_from_m3_center_arcsec": 321.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.69,
+          "measured_1926_amplitude_92_8_mag": 1.361,
+          "excess_variability_sigma_vs_constants": 12.81
+        },
+        {
+          "gaia_source_id": "1454782427629378432",
+          "gaia_mean_gmag": 15.93,
+          "catalog_gmag": 15.648,
+          "radius_from_m3_center_arcsec": 356.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.655,
+          "measured_1926_amplitude_92_8_mag": 1.345,
+          "excess_variability_sigma_vs_constants": 12.06
+        },
+        {
+          "gaia_source_id": "1454785382566795520",
+          "gaia_mean_gmag": 15.954,
+          "catalog_gmag": 15.636,
+          "radius_from_m3_center_arcsec": 243.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.62,
+          "measured_1926_amplitude_92_8_mag": 1.283,
+          "excess_variability_sigma_vs_constants": 11.32
+        },
+        {
+          "gaia_source_id": "1454785554365481856",
+          "gaia_mean_gmag": 15.698,
+          "catalog_gmag": 15.611,
+          "radius_from_m3_center_arcsec": 275.7,
+          "n_1926_epochs": 72,
+          "robust_sigma_iqr_mag": 0.586,
+          "measured_1926_amplitude_92_8_mag": 1.128,
+          "excess_variability_sigma_vs_constants": 10.59
+        },
+        {
+          "gaia_source_id": "1454874649164577024",
+          "gaia_mean_gmag": 15.567,
+          "catalog_gmag": 15.816,
+          "radius_from_m3_center_arcsec": 443.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.547,
+          "measured_1926_amplitude_92_8_mag": 1.702,
+          "excess_variability_sigma_vs_constants": 9.76
+        },
+        {
+          "gaia_source_id": "1454780778361970432",
+          "gaia_mean_gmag": 15.797,
+          "catalog_gmag": 15.628,
+          "radius_from_m3_center_arcsec": 230.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.518,
+          "measured_1926_amplitude_92_8_mag": 1.012,
+          "excess_variability_sigma_vs_constants": 9.14
+        },
+        {
+          "gaia_source_id": "1454781328118042240",
+          "gaia_mean_gmag": 15.683,
+          "catalog_gmag": 15.613,
+          "radius_from_m3_center_arcsec": 168.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.512,
+          "measured_1926_amplitude_92_8_mag": 1.149,
+          "excess_variability_sigma_vs_constants": 9.01
+        },
+        {
+          "gaia_source_id": "1454780984520453760",
+          "gaia_mean_gmag": 15.768,
+          "catalog_gmag": 15.658,
+          "radius_from_m3_center_arcsec": 207.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.5,
+          "measured_1926_amplitude_92_8_mag": 1.367,
+          "excess_variability_sigma_vs_constants": 8.76
+        },
+        {
+          "gaia_source_id": "1454878600534477440",
+          "gaia_mean_gmag": 15.348,
+          "catalog_gmag": 15.807,
+          "radius_from_m3_center_arcsec": 177.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.49,
+          "measured_1926_amplitude_92_8_mag": 1.297,
+          "excess_variability_sigma_vs_constants": 8.54
+        },
+        {
+          "gaia_source_id": "1454785451286622208",
+          "gaia_mean_gmag": 15.546,
+          "catalog_gmag": 15.647,
+          "radius_from_m3_center_arcsec": 174.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.477,
+          "measured_1926_amplitude_92_8_mag": 1.137,
+          "excess_variability_sigma_vs_constants": 8.27
+        },
+        {
+          "gaia_source_id": "1454875263345217152",
+          "gaia_mean_gmag": 15.635,
+          "catalog_gmag": 15.721,
+          "radius_from_m3_center_arcsec": 153.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.468,
+          "measured_1926_amplitude_92_8_mag": 1.26,
+          "excess_variability_sigma_vs_constants": 8.07
+        },
+        {
+          "gaia_source_id": "1454875439438546176",
+          "gaia_mean_gmag": 15.654,
+          "catalog_gmag": 15.668,
+          "radius_from_m3_center_arcsec": 346.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.466,
+          "measured_1926_amplitude_92_8_mag": 1.24,
+          "excess_variability_sigma_vs_constants": 8.03
+        },
+        {
+          "gaia_source_id": "1454879081570859648",
+          "gaia_mean_gmag": 15.377,
+          "catalog_gmag": 15.455,
+          "radius_from_m3_center_arcsec": 353.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.454,
+          "measured_1926_amplitude_92_8_mag": 0.939,
+          "excess_variability_sigma_vs_constants": 7.78
+        },
+        {
+          "gaia_source_id": "1454785416926868736",
+          "gaia_mean_gmag": 15.411,
+          "catalog_gmag": 15.648,
+          "radius_from_m3_center_arcsec": 183.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.447,
+          "measured_1926_amplitude_92_8_mag": 1.053,
+          "excess_variability_sigma_vs_constants": 7.63
+        },
+        {
+          "gaia_source_id": "1454779472691876224",
+          "gaia_mean_gmag": 15.587,
+          "catalog_gmag": 15.61,
+          "radius_from_m3_center_arcsec": 458.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.446,
+          "measured_1926_amplitude_92_8_mag": 0.903,
+          "excess_variability_sigma_vs_constants": 7.61
+        },
+        {
+          "gaia_source_id": "1454780808421946752",
+          "gaia_mean_gmag": 15.52,
+          "catalog_gmag": 15.649,
+          "radius_from_m3_center_arcsec": 250.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.44,
+          "measured_1926_amplitude_92_8_mag": 0.916,
+          "excess_variability_sigma_vs_constants": 7.48
+        },
+        {
+          "gaia_source_id": "1454781225038814848",
+          "gaia_mean_gmag": 15.769,
+          "catalog_gmag": 15.457,
+          "radius_from_m3_center_arcsec": 164.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.43,
+          "measured_1926_amplitude_92_8_mag": 1.017,
+          "excess_variability_sigma_vs_constants": 7.26
+        },
+        {
+          "gaia_source_id": "1454797545914198400",
+          "gaia_mean_gmag": 15.484,
+          "catalog_gmag": 15.67,
+          "radius_from_m3_center_arcsec": 384.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.428,
+          "measured_1926_amplitude_92_8_mag": 1.35,
+          "excess_variability_sigma_vs_constants": 7.22
+        },
+        {
+          "gaia_source_id": "1454780950160671104",
+          "gaia_mean_gmag": 15.687,
+          "catalog_gmag": 15.616,
+          "radius_from_m3_center_arcsec": 224.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.42,
+          "measured_1926_amplitude_92_8_mag": 1.05,
+          "excess_variability_sigma_vs_constants": 7.05
+        },
+        {
+          "gaia_source_id": "1454785554365479424",
+          "gaia_mean_gmag": 15.605,
+          "catalog_gmag": 15.702,
+          "radius_from_m3_center_arcsec": 296.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.411,
+          "measured_1926_amplitude_92_8_mag": 1.112,
+          "excess_variability_sigma_vs_constants": 6.86
+        },
+        {
+          "gaia_source_id": "1454875164557887232",
+          "gaia_mean_gmag": 15.404,
+          "catalog_gmag": 15.657,
+          "radius_from_m3_center_arcsec": 173.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.405,
+          "measured_1926_amplitude_92_8_mag": 1.162,
+          "excess_variability_sigma_vs_constants": 6.73
+        },
+        {
+          "gaia_source_id": "1454875198920304256",
+          "gaia_mean_gmag": 15.571,
+          "catalog_gmag": 15.683,
+          "radius_from_m3_center_arcsec": 188.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.398,
+          "measured_1926_amplitude_92_8_mag": 1.155,
+          "excess_variability_sigma_vs_constants": 6.58
+        },
+        {
+          "gaia_source_id": "1454879283434612480",
+          "gaia_mean_gmag": 15.4,
+          "catalog_gmag": 15.644,
+          "radius_from_m3_center_arcsec": 179.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.391,
+          "measured_1926_amplitude_92_8_mag": 0.946,
+          "excess_variability_sigma_vs_constants": 6.43
+        },
+        {
+          "gaia_source_id": "1454780881441179392",
+          "gaia_mean_gmag": 15.824,
+          "catalog_gmag": 15.696,
+          "radius_from_m3_center_arcsec": 306.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.381,
+          "measured_1926_amplitude_92_8_mag": 0.957,
+          "excess_variability_sigma_vs_constants": 6.22
+        },
+        {
+          "gaia_source_id": "1454878325656578432",
+          "gaia_mean_gmag": 15.409,
+          "catalog_gmag": 15.622,
+          "radius_from_m3_center_arcsec": 208.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.371,
+          "measured_1926_amplitude_92_8_mag": 0.895,
+          "excess_variability_sigma_vs_constants": 6.01
+        },
+        {
+          "gaia_source_id": "1454782187111195776",
+          "gaia_mean_gmag": 15.512,
+          "catalog_gmag": 15.445,
+          "radius_from_m3_center_arcsec": 431.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.353,
+          "measured_1926_amplitude_92_8_mag": 0.77,
+          "excess_variability_sigma_vs_constants": 5.62
+        },
+        {
+          "gaia_source_id": "1454784141319356544",
+          "gaia_mean_gmag": 15.575,
+          "catalog_gmag": 15.547,
+          "radius_from_m3_center_arcsec": 183.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.343,
+          "measured_1926_amplitude_92_8_mag": 1.059,
+          "excess_variability_sigma_vs_constants": 5.41
+        },
+        {
+          "gaia_source_id": "1454879700046136320",
+          "gaia_mean_gmag": 15.475,
+          "catalog_gmag": 15.641,
+          "radius_from_m3_center_arcsec": 347.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.341,
+          "measured_1926_amplitude_92_8_mag": 0.809,
+          "excess_variability_sigma_vs_constants": 5.37
+        },
+        {
+          "gaia_source_id": "1454785416926872960",
+          "gaia_mean_gmag": 15.553,
+          "catalog_gmag": 15.59,
+          "radius_from_m3_center_arcsec": 162.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.338,
+          "measured_1926_amplitude_92_8_mag": 0.735,
+          "excess_variability_sigma_vs_constants": 5.3
+        },
+        {
+          "gaia_source_id": "1454779335252915712",
+          "gaia_mean_gmag": 15.734,
+          "catalog_gmag": 15.543,
+          "radius_from_m3_center_arcsec": 472.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.323,
+          "measured_1926_amplitude_92_8_mag": 0.705,
+          "excess_variability_sigma_vs_constants": 4.98
+        },
+        {
+          "gaia_source_id": "1454875267639775232",
+          "gaia_mean_gmag": 15.498,
+          "catalog_gmag": 15.629,
+          "radius_from_m3_center_arcsec": 158.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.319,
+          "measured_1926_amplitude_92_8_mag": 0.973,
+          "excess_variability_sigma_vs_constants": 4.9
+        },
+        {
+          "gaia_source_id": "1454780709642466816",
+          "gaia_mean_gmag": 15.808,
+          "catalog_gmag": 15.734,
+          "radius_from_m3_center_arcsec": 284.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.302,
+          "measured_1926_amplitude_92_8_mag": 0.756,
+          "excess_variability_sigma_vs_constants": 4.53
+        },
+        {
+          "gaia_source_id": "1454891416716749312",
+          "gaia_mean_gmag": 15.6,
+          "catalog_gmag": 15.606,
+          "radius_from_m3_center_arcsec": 389.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.298,
+          "measured_1926_amplitude_92_8_mag": 0.638,
+          "excess_variability_sigma_vs_constants": 4.45
+        },
+        {
+          "gaia_source_id": "1454781323820909184",
+          "gaia_mean_gmag": 15.475,
+          "catalog_gmag": 15.453,
+          "radius_from_m3_center_arcsec": 159.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.297,
+          "measured_1926_amplitude_92_8_mag": 0.602,
+          "excess_variability_sigma_vs_constants": 4.43
+        },
+        {
+          "gaia_source_id": "1454879940564325120",
+          "gaia_mean_gmag": 15.742,
+          "catalog_gmag": 15.55,
+          "radius_from_m3_center_arcsec": 430.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.297,
+          "measured_1926_amplitude_92_8_mag": 0.798,
+          "excess_variability_sigma_vs_constants": 4.43
+        },
+        {
+          "gaia_source_id": "1454873858890471296",
+          "gaia_mean_gmag": 15.554,
+          "catalog_gmag": 15.618,
+          "radius_from_m3_center_arcsec": 424.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.297,
+          "measured_1926_amplitude_92_8_mag": 0.569,
+          "excess_variability_sigma_vs_constants": 4.43
+        },
+        {
+          "gaia_source_id": "1454780709642463744",
+          "gaia_mean_gmag": 15.814,
+          "catalog_gmag": 15.652,
+          "radius_from_m3_center_arcsec": 295.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.291,
+          "measured_1926_amplitude_92_8_mag": 1.201,
+          "excess_variability_sigma_vs_constants": 4.3
+        },
+        {
+          "gaia_source_id": "1454877432303426304",
+          "gaia_mean_gmag": 15.987,
+          "catalog_gmag": 15.611,
+          "radius_from_m3_center_arcsec": 505.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.283,
+          "measured_1926_amplitude_92_8_mag": 1.336,
+          "excess_variability_sigma_vs_constants": 4.13
+        },
+        {
+          "gaia_source_id": "1454780366045066880",
+          "gaia_mean_gmag": 15.913,
+          "catalog_gmag": 15.815,
+          "radius_from_m3_center_arcsec": 405.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.279,
+          "measured_1926_amplitude_92_8_mag": 1.049,
+          "excess_variability_sigma_vs_constants": 4.04
+        },
+        {
+          "gaia_source_id": "1454875405078826240",
+          "gaia_mean_gmag": 15.75,
+          "catalog_gmag": 15.677,
+          "radius_from_m3_center_arcsec": 274.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.274,
+          "measured_1926_amplitude_92_8_mag": 1.305,
+          "excess_variability_sigma_vs_constants": 3.94
+        },
+        {
+          "gaia_source_id": "1454879528247455488",
+          "gaia_mean_gmag": 15.791,
+          "catalog_gmag": 15.674,
+          "radius_from_m3_center_arcsec": 355.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.272,
+          "measured_1926_amplitude_92_8_mag": 1.061,
+          "excess_variability_sigma_vs_constants": 3.89
+        },
+        {
+          "gaia_source_id": "1454783767659195776",
+          "gaia_mean_gmag": 15.638,
+          "catalog_gmag": 15.633,
+          "radius_from_m3_center_arcsec": 233.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.263,
+          "measured_1926_amplitude_92_8_mag": 0.513,
+          "excess_variability_sigma_vs_constants": 3.7
+        },
+        {
+          "gaia_source_id": "1454891382357007616",
+          "gaia_mean_gmag": 15.922,
+          "catalog_gmag": 15.721,
+          "radius_from_m3_center_arcsec": 387.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.257,
+          "measured_1926_amplitude_92_8_mag": 1.019,
+          "excess_variability_sigma_vs_constants": 3.57
+        },
+        {
+          "gaia_source_id": "1454875920474927872",
+          "gaia_mean_gmag": 15.493,
+          "catalog_gmag": 15.479,
+          "radius_from_m3_center_arcsec": 381.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.255,
+          "measured_1926_amplitude_92_8_mag": 0.595,
+          "excess_variability_sigma_vs_constants": 3.53
+        },
+        {
+          "gaia_source_id": "1454796927433681152",
+          "gaia_mean_gmag": 15.956,
+          "catalog_gmag": 15.737,
+          "radius_from_m3_center_arcsec": 458.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.253,
+          "measured_1926_amplitude_92_8_mag": 1.316,
+          "excess_variability_sigma_vs_constants": 3.49
+        },
+        {
+          "gaia_source_id": "1454878493160635136",
+          "gaia_mean_gmag": 15.322,
+          "catalog_gmag": 15.626,
+          "radius_from_m3_center_arcsec": 169.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.249,
+          "measured_1926_amplitude_92_8_mag": 0.622,
+          "excess_variability_sigma_vs_constants": 3.4
+        },
+        {
+          "gaia_source_id": "1454785588725228416",
+          "gaia_mean_gmag": 15.658,
+          "catalog_gmag": 15.613,
+          "radius_from_m3_center_arcsec": 291.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.245,
+          "measured_1926_amplitude_92_8_mag": 0.612,
+          "excess_variability_sigma_vs_constants": 3.32
+        },
+        {
+          "gaia_source_id": "1454878497455262592",
+          "gaia_mean_gmag": 15.688,
+          "catalog_gmag": 15.664,
+          "radius_from_m3_center_arcsec": 180.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.243,
+          "measured_1926_amplitude_92_8_mag": 0.63,
+          "excess_variability_sigma_vs_constants": 3.27
+        },
+        {
+          "gaia_source_id": "1454780847081444736",
+          "gaia_mean_gmag": 15.529,
+          "catalog_gmag": 15.465,
+          "radius_from_m3_center_arcsec": 208.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.234,
+          "measured_1926_amplitude_92_8_mag": 0.498,
+          "excess_variability_sigma_vs_constants": 3.08
+        },
+        {
+          "gaia_source_id": "1454874954107576448",
+          "gaia_mean_gmag": 15.497,
+          "catalog_gmag": 15.579,
+          "radius_from_m3_center_arcsec": 206.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.225,
+          "measured_1926_amplitude_92_8_mag": 0.477,
+          "excess_variability_sigma_vs_constants": 2.89
+        },
+        {
+          "gaia_source_id": "1454878394376064512",
+          "gaia_mean_gmag": 15.399,
+          "catalog_gmag": 15.638,
+          "radius_from_m3_center_arcsec": 219.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.221,
+          "measured_1926_amplitude_92_8_mag": 0.821,
+          "excess_variability_sigma_vs_constants": 2.81
+        },
+        {
+          "gaia_source_id": "1454879528247454336",
+          "gaia_mean_gmag": 15.883,
+          "catalog_gmag": 15.612,
+          "radius_from_m3_center_arcsec": 347.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.216,
+          "measured_1926_amplitude_92_8_mag": 0.753,
+          "excess_variability_sigma_vs_constants": 2.7
+        },
+        {
+          "gaia_source_id": "1454782015312791040",
+          "gaia_mean_gmag": 15.798,
+          "catalog_gmag": 15.596,
+          "radius_from_m3_center_arcsec": 507.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.208,
+          "measured_1926_amplitude_92_8_mag": 0.873,
+          "excess_variability_sigma_vs_constants": 2.53
+        },
+        {
+          "gaia_source_id": "1454797408475231232",
+          "gaia_mean_gmag": 15.596,
+          "catalog_gmag": 15.588,
+          "radius_from_m3_center_arcsec": 379.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.199,
+          "measured_1926_amplitude_92_8_mag": 0.517,
+          "excess_variability_sigma_vs_constants": 2.34
+        },
+        {
+          "gaia_source_id": "1454875095841104512",
+          "gaia_mean_gmag": 15.708,
+          "catalog_gmag": 15.622,
+          "radius_from_m3_center_arcsec": 260.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.193,
+          "measured_1926_amplitude_92_8_mag": 0.917,
+          "excess_variability_sigma_vs_constants": 2.21
+        },
+        {
+          "gaia_source_id": "1454781053240023680",
+          "gaia_mean_gmag": 15.382,
+          "catalog_gmag": 15.596,
+          "radius_from_m3_center_arcsec": 225.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.187,
+          "measured_1926_amplitude_92_8_mag": 0.598,
+          "excess_variability_sigma_vs_constants": 2.08
+        },
+        {
+          "gaia_source_id": "1454878566174734208",
+          "gaia_mean_gmag": 15.604,
+          "catalog_gmag": 15.585,
+          "radius_from_m3_center_arcsec": 180.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.184,
+          "measured_1926_amplitude_92_8_mag": 0.488,
+          "excess_variability_sigma_vs_constants": 2.02
+        },
+        {
+          "gaia_source_id": "1454873858890469760",
+          "gaia_mean_gmag": 15.846,
+          "catalog_gmag": 15.64,
+          "radius_from_m3_center_arcsec": 426.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.178,
+          "measured_1926_amplitude_92_8_mag": 0.687,
+          "excess_variability_sigma_vs_constants": 1.89
+        },
+        {
+          "gaia_source_id": "1454784008177368704",
+          "gaia_mean_gmag": 15.971,
+          "catalog_gmag": 15.625,
+          "radius_from_m3_center_arcsec": 273.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.168,
+          "measured_1926_amplitude_92_8_mag": 1.199,
+          "excess_variability_sigma_vs_constants": 1.67
+        },
+        {
+          "gaia_source_id": "1454880455960404224",
+          "gaia_mean_gmag": 16.007,
+          "catalog_gmag": 15.657,
+          "radius_from_m3_center_arcsec": 492.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.164,
+          "measured_1926_amplitude_92_8_mag": 0.624,
+          "excess_variability_sigma_vs_constants": 1.59
+        },
+        {
+          "gaia_source_id": "1454874717884070400",
+          "gaia_mean_gmag": 15.684,
+          "catalog_gmag": 15.551,
+          "radius_from_m3_center_arcsec": 442.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.159,
+          "measured_1926_amplitude_92_8_mag": 0.502,
+          "excess_variability_sigma_vs_constants": 1.48
+        },
+        {
+          "gaia_source_id": "1454783664575041920",
+          "gaia_mean_gmag": 15.812,
+          "catalog_gmag": 15.837,
+          "radius_from_m3_center_arcsec": 283.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.156,
+          "measured_1926_amplitude_92_8_mag": 0.459,
+          "excess_variability_sigma_vs_constants": 1.42
+        },
+        {
+          "gaia_source_id": "1454784764091470976",
+          "gaia_mean_gmag": 15.985,
+          "catalog_gmag": 15.719,
+          "radius_from_m3_center_arcsec": 315.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.154,
+          "measured_1926_amplitude_92_8_mag": 0.732,
+          "excess_variability_sigma_vs_constants": 1.38
+        },
+        {
+          "gaia_source_id": "1454879219009819136",
+          "gaia_mean_gmag": 16.016,
+          "catalog_gmag": 15.63,
+          "radius_from_m3_center_arcsec": 412.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.136,
+          "measured_1926_amplitude_92_8_mag": 0.431,
+          "excess_variability_sigma_vs_constants": 0.99
+        },
+        {
+          "gaia_source_id": "1454879837485103360",
+          "gaia_mean_gmag": 15.854,
+          "catalog_gmag": 15.624,
+          "radius_from_m3_center_arcsec": 352.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.131,
+          "measured_1926_amplitude_92_8_mag": 0.617,
+          "excess_variability_sigma_vs_constants": 0.89
+        },
+        {
+          "gaia_source_id": "1454780537843773568",
+          "gaia_mean_gmag": 15.39,
+          "catalog_gmag": 15.547,
+          "radius_from_m3_center_arcsec": 309.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.126,
+          "measured_1926_amplitude_92_8_mag": 0.373,
+          "excess_variability_sigma_vs_constants": 0.78
+        },
+        {
+          "gaia_source_id": "1454796961798608000",
+          "gaia_mean_gmag": 15.581,
+          "catalog_gmag": 15.431,
+          "radius_from_m3_center_arcsec": 392.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.073,
+          "measured_1926_amplitude_92_8_mag": 0.23,
+          "excess_variability_sigma_vs_constants": -0.35
+        }
+      ],
+      "constant_control_sample_metrics": [
+        {
+          "gaia_source_id": "M3_CONST_HB_225",
+          "gaia_mean_gmag": 15.327,
+          "catalog_gmag": 15.335,
+          "radius_from_m3_center_arcsec": 169.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.093,
+          "measured_1926_amplitude_92_8_mag": 0.243
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_229",
+          "gaia_mean_gmag": 15.315,
+          "catalog_gmag": 15.315,
+          "radius_from_m3_center_arcsec": 348.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.062,
+          "measured_1926_amplitude_92_8_mag": 0.18
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_236",
+          "gaia_mean_gmag": 15.39,
+          "catalog_gmag": 15.343,
+          "radius_from_m3_center_arcsec": 309.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.122,
+          "measured_1926_amplitude_92_8_mag": 0.374
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_239",
+          "gaia_mean_gmag": 15.497,
+          "catalog_gmag": 15.349,
+          "radius_from_m3_center_arcsec": 206.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.225,
+          "measured_1926_amplitude_92_8_mag": 0.477
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_241",
+          "gaia_mean_gmag": 15.348,
+          "catalog_gmag": 15.357,
+          "radius_from_m3_center_arcsec": 236.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.061,
+          "measured_1926_amplitude_92_8_mag": 0.169
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_245",
+          "gaia_mean_gmag": 15.474,
+          "catalog_gmag": 15.293,
+          "radius_from_m3_center_arcsec": 413.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.116,
+          "measured_1926_amplitude_92_8_mag": 0.317
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_253",
+          "gaia_mean_gmag": 15.334,
+          "catalog_gmag": 15.256,
+          "radius_from_m3_center_arcsec": 175.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.084,
+          "measured_1926_amplitude_92_8_mag": 0.215
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_254",
+          "gaia_mean_gmag": 15.911,
+          "catalog_gmag": 15.361,
+          "radius_from_m3_center_arcsec": 405.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.265,
+          "measured_1926_amplitude_92_8_mag": 1.065
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_256",
+          "gaia_mean_gmag": 15.749,
+          "catalog_gmag": 15.279,
+          "radius_from_m3_center_arcsec": 207.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.495,
+          "measured_1926_amplitude_92_8_mag": 1.337
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_258",
+          "gaia_mean_gmag": 15.385,
+          "catalog_gmag": 15.394,
+          "radius_from_m3_center_arcsec": 218.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.05,
+          "measured_1926_amplitude_92_8_mag": 0.179
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_260",
+          "gaia_mean_gmag": 15.423,
+          "catalog_gmag": 15.398,
+          "radius_from_m3_center_arcsec": 210.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.062,
+          "measured_1926_amplitude_92_8_mag": 0.183
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_261",
+          "gaia_mean_gmag": 15.413,
+          "catalog_gmag": 15.345,
+          "radius_from_m3_center_arcsec": 284.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.082,
+          "measured_1926_amplitude_92_8_mag": 0.235
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_264",
+          "gaia_mean_gmag": 15.434,
+          "catalog_gmag": 15.459,
+          "radius_from_m3_center_arcsec": 424.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.093,
+          "measured_1926_amplitude_92_8_mag": 0.229
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_265",
+          "gaia_mean_gmag": 15.631,
+          "catalog_gmag": 15.337,
+          "radius_from_m3_center_arcsec": 233.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.264,
+          "measured_1926_amplitude_92_8_mag": 0.53
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_269",
+          "gaia_mean_gmag": 15.376,
+          "catalog_gmag": 15.276,
+          "radius_from_m3_center_arcsec": 153.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.067,
+          "measured_1926_amplitude_92_8_mag": 0.18
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_270",
+          "gaia_mean_gmag": 15.366,
+          "catalog_gmag": 15.356,
+          "radius_from_m3_center_arcsec": 200.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.055,
+          "measured_1926_amplitude_92_8_mag": 0.159
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_274",
+          "gaia_mean_gmag": 15.49,
+          "catalog_gmag": 15.322,
+          "radius_from_m3_center_arcsec": 331.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.085,
+          "measured_1926_amplitude_92_8_mag": 0.236
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_275",
+          "gaia_mean_gmag": 15.554,
+          "catalog_gmag": 15.504,
+          "radius_from_m3_center_arcsec": 424.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.297,
+          "measured_1926_amplitude_92_8_mag": 0.574
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_280",
+          "gaia_mean_gmag": 15.602,
+          "catalog_gmag": 15.435,
+          "radius_from_m3_center_arcsec": 379.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.188,
+          "measured_1926_amplitude_92_8_mag": 0.513
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_281",
+          "gaia_mean_gmag": 15.369,
+          "catalog_gmag": 15.357,
+          "radius_from_m3_center_arcsec": 389.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.084,
+          "measured_1926_amplitude_92_8_mag": 0.267
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_283",
+          "gaia_mean_gmag": 15.439,
+          "catalog_gmag": 15.417,
+          "radius_from_m3_center_arcsec": 245.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.073,
+          "measured_1926_amplitude_92_8_mag": 0.188
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_284",
+          "gaia_mean_gmag": 15.382,
+          "catalog_gmag": 15.399,
+          "radius_from_m3_center_arcsec": 225.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.187,
+          "measured_1926_amplitude_92_8_mag": 0.598
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_289",
+          "gaia_mean_gmag": 15.447,
+          "catalog_gmag": 15.427,
+          "radius_from_m3_center_arcsec": 212.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.068,
+          "measured_1926_amplitude_92_8_mag": 0.235
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_290",
+          "gaia_mean_gmag": 15.355,
+          "catalog_gmag": 15.324,
+          "radius_from_m3_center_arcsec": 160.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.243,
+          "measured_1926_amplitude_92_8_mag": 0.559
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_296",
+          "gaia_mean_gmag": 15.425,
+          "catalog_gmag": 15.324,
+          "radius_from_m3_center_arcsec": 188.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.082,
+          "measured_1926_amplitude_92_8_mag": 0.194
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_300",
+          "gaia_mean_gmag": 15.483,
+          "catalog_gmag": 15.527,
+          "radius_from_m3_center_arcsec": 468.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.086,
+          "measured_1926_amplitude_92_8_mag": 0.247
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_302",
+          "gaia_mean_gmag": 15.406,
+          "catalog_gmag": 15.534,
+          "radius_from_m3_center_arcsec": 291.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.068,
+          "measured_1926_amplitude_92_8_mag": 0.208
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_304",
+          "gaia_mean_gmag": 15.42,
+          "catalog_gmag": 15.553,
+          "radius_from_m3_center_arcsec": 248.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.079,
+          "measured_1926_amplitude_92_8_mag": 0.277
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_306",
+          "gaia_mean_gmag": 15.477,
+          "catalog_gmag": 15.463,
+          "radius_from_m3_center_arcsec": 169.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.058,
+          "measured_1926_amplitude_92_8_mag": 0.226
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_307",
+          "gaia_mean_gmag": 15.48,
+          "catalog_gmag": 15.48,
+          "radius_from_m3_center_arcsec": 488.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.094,
+          "measured_1926_amplitude_92_8_mag": 0.269
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_310",
+          "gaia_mean_gmag": 15.435,
+          "catalog_gmag": 15.446,
+          "radius_from_m3_center_arcsec": 181.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.082,
+          "measured_1926_amplitude_92_8_mag": 0.228
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_314",
+          "gaia_mean_gmag": 15.479,
+          "catalog_gmag": 15.527,
+          "radius_from_m3_center_arcsec": 329.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.082,
+          "measured_1926_amplitude_92_8_mag": 0.211
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_315",
+          "gaia_mean_gmag": 15.486,
+          "catalog_gmag": 15.584,
+          "radius_from_m3_center_arcsec": 452.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.09,
+          "measured_1926_amplitude_92_8_mag": 0.285
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_316",
+          "gaia_mean_gmag": 15.55,
+          "catalog_gmag": 15.491,
+          "radius_from_m3_center_arcsec": 304.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.087,
+          "measured_1926_amplitude_92_8_mag": 0.244
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_320",
+          "gaia_mean_gmag": 15.612,
+          "catalog_gmag": 15.492,
+          "radius_from_m3_center_arcsec": 282.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.095,
+          "measured_1926_amplitude_92_8_mag": 0.279
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_321",
+          "gaia_mean_gmag": 15.424,
+          "catalog_gmag": 15.497,
+          "radius_from_m3_center_arcsec": 368.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.085,
+          "measured_1926_amplitude_92_8_mag": 0.244
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_322",
+          "gaia_mean_gmag": 15.514,
+          "catalog_gmag": 15.624,
+          "radius_from_m3_center_arcsec": 336.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.085,
+          "measured_1926_amplitude_92_8_mag": 0.288
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_323",
+          "gaia_mean_gmag": 15.4,
+          "catalog_gmag": 15.282,
+          "radius_from_m3_center_arcsec": 179.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.391,
+          "measured_1926_amplitude_92_8_mag": 0.943
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_324",
+          "gaia_mean_gmag": 15.565,
+          "catalog_gmag": 15.676,
+          "radius_from_m3_center_arcsec": 323.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.09,
+          "measured_1926_amplitude_92_8_mag": 0.195
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_326",
+          "gaia_mean_gmag": 15.437,
+          "catalog_gmag": 15.565,
+          "radius_from_m3_center_arcsec": 255.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.064,
+          "measured_1926_amplitude_92_8_mag": 0.177
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_330",
+          "gaia_mean_gmag": 15.388,
+          "catalog_gmag": 15.47,
+          "radius_from_m3_center_arcsec": 345.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.079,
+          "measured_1926_amplitude_92_8_mag": 0.259
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_332",
+          "gaia_mean_gmag": 15.534,
+          "catalog_gmag": 15.685,
+          "radius_from_m3_center_arcsec": 464.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.068,
+          "measured_1926_amplitude_92_8_mag": 0.265
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_333",
+          "gaia_mean_gmag": 15.493,
+          "catalog_gmag": 15.443,
+          "radius_from_m3_center_arcsec": 302.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.07,
+          "measured_1926_amplitude_92_8_mag": 0.211
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_334",
+          "gaia_mean_gmag": 15.577,
+          "catalog_gmag": 15.66,
+          "radius_from_m3_center_arcsec": 392.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.071,
+          "measured_1926_amplitude_92_8_mag": 0.218
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_335",
+          "gaia_mean_gmag": 15.403,
+          "catalog_gmag": 15.436,
+          "radius_from_m3_center_arcsec": 327.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.052,
+          "measured_1926_amplitude_92_8_mag": 0.208
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_337",
+          "gaia_mean_gmag": 15.455,
+          "catalog_gmag": 15.538,
+          "radius_from_m3_center_arcsec": 503.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.102,
+          "measured_1926_amplitude_92_8_mag": 0.256
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_339",
+          "gaia_mean_gmag": 15.658,
+          "catalog_gmag": 15.412,
+          "radius_from_m3_center_arcsec": 291.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.245,
+          "measured_1926_amplitude_92_8_mag": 0.612
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_340",
+          "gaia_mean_gmag": 15.846,
+          "catalog_gmag": 15.564,
+          "radius_from_m3_center_arcsec": 426.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.19,
+          "measured_1926_amplitude_92_8_mag": 0.695
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_341",
+          "gaia_mean_gmag": 15.463,
+          "catalog_gmag": 15.395,
+          "radius_from_m3_center_arcsec": 166.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.066,
+          "measured_1926_amplitude_92_8_mag": 0.28
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_342",
+          "gaia_mean_gmag": 15.445,
+          "catalog_gmag": 15.447,
+          "radius_from_m3_center_arcsec": 419.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.066,
+          "measured_1926_amplitude_92_8_mag": 0.206
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_345",
+          "gaia_mean_gmag": 15.691,
+          "catalog_gmag": 15.684,
+          "radius_from_m3_center_arcsec": 441.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.153,
+          "measured_1926_amplitude_92_8_mag": 0.511
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_347",
+          "gaia_mean_gmag": 15.531,
+          "catalog_gmag": 15.517,
+          "radius_from_m3_center_arcsec": 357.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.094,
+          "measured_1926_amplitude_92_8_mag": 0.287
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_348",
+          "gaia_mean_gmag": 15.602,
+          "catalog_gmag": 15.662,
+          "radius_from_m3_center_arcsec": 357.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.085,
+          "measured_1926_amplitude_92_8_mag": 0.298
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_349",
+          "gaia_mean_gmag": 15.45,
+          "catalog_gmag": 15.626,
+          "radius_from_m3_center_arcsec": 474.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.094,
+          "measured_1926_amplitude_92_8_mag": 0.272
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_351",
+          "gaia_mean_gmag": 15.662,
+          "catalog_gmag": 15.718,
+          "radius_from_m3_center_arcsec": 209.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.087,
+          "measured_1926_amplitude_92_8_mag": 0.224
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_353",
+          "gaia_mean_gmag": 15.671,
+          "catalog_gmag": 15.694,
+          "radius_from_m3_center_arcsec": 388.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.103,
+          "measured_1926_amplitude_92_8_mag": 0.334
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_354",
+          "gaia_mean_gmag": 15.532,
+          "catalog_gmag": 15.68,
+          "radius_from_m3_center_arcsec": 261.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.089,
+          "measured_1926_amplitude_92_8_mag": 0.263
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_358",
+          "gaia_mean_gmag": 15.652,
+          "catalog_gmag": 15.596,
+          "radius_from_m3_center_arcsec": 236.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.058,
+          "measured_1926_amplitude_92_8_mag": 0.248
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_359",
+          "gaia_mean_gmag": 15.449,
+          "catalog_gmag": 15.526,
+          "radius_from_m3_center_arcsec": 159.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.295,
+          "measured_1926_amplitude_92_8_mag": 0.598
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_360",
+          "gaia_mean_gmag": 15.522,
+          "catalog_gmag": 15.692,
+          "radius_from_m3_center_arcsec": 312.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.06,
+          "measured_1926_amplitude_92_8_mag": 0.204
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_361",
+          "gaia_mean_gmag": 15.58,
+          "catalog_gmag": 15.609,
+          "radius_from_m3_center_arcsec": 188.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.091,
+          "measured_1926_amplitude_92_8_mag": 0.264
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_362",
+          "gaia_mean_gmag": 15.633,
+          "catalog_gmag": 15.684,
+          "radius_from_m3_center_arcsec": 402.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.141,
+          "measured_1926_amplitude_92_8_mag": 0.525
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_364",
+          "gaia_mean_gmag": 15.431,
+          "catalog_gmag": 15.51,
+          "radius_from_m3_center_arcsec": 274.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.081,
+          "measured_1926_amplitude_92_8_mag": 0.292
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_365",
+          "gaia_mean_gmag": 15.603,
+          "catalog_gmag": 15.687,
+          "radius_from_m3_center_arcsec": 266.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.113,
+          "measured_1926_amplitude_92_8_mag": 0.361
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_366",
+          "gaia_mean_gmag": 15.481,
+          "catalog_gmag": 15.438,
+          "radius_from_m3_center_arcsec": 181.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.099,
+          "measured_1926_amplitude_92_8_mag": 0.265
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_368",
+          "gaia_mean_gmag": 15.808,
+          "catalog_gmag": 15.702,
+          "radius_from_m3_center_arcsec": 284.5,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.308,
+          "measured_1926_amplitude_92_8_mag": 0.781
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_370",
+          "gaia_mean_gmag": 15.6,
+          "catalog_gmag": 15.643,
+          "radius_from_m3_center_arcsec": 389.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.283,
+          "measured_1926_amplitude_92_8_mag": 0.637
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_377",
+          "gaia_mean_gmag": 15.619,
+          "catalog_gmag": 15.654,
+          "radius_from_m3_center_arcsec": 252.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.067,
+          "measured_1926_amplitude_92_8_mag": 0.244
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_379",
+          "gaia_mean_gmag": 15.655,
+          "catalog_gmag": 15.779,
+          "radius_from_m3_center_arcsec": 246.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.089,
+          "measured_1926_amplitude_92_8_mag": 0.252
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_380",
+          "gaia_mean_gmag": 15.683,
+          "catalog_gmag": 15.59,
+          "radius_from_m3_center_arcsec": 168.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.512,
+          "measured_1926_amplitude_92_8_mag": 1.151
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_382",
+          "gaia_mean_gmag": 15.714,
+          "catalog_gmag": 15.647,
+          "radius_from_m3_center_arcsec": 202.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.062,
+          "measured_1926_amplitude_92_8_mag": 0.266
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_385",
+          "gaia_mean_gmag": 15.482,
+          "catalog_gmag": 15.655,
+          "radius_from_m3_center_arcsec": 469.8,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.1,
+          "measured_1926_amplitude_92_8_mag": 0.283
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_388",
+          "gaia_mean_gmag": 15.621,
+          "catalog_gmag": 15.587,
+          "radius_from_m3_center_arcsec": 263.3,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.079,
+          "measured_1926_amplitude_92_8_mag": 0.251
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_390",
+          "gaia_mean_gmag": 15.537,
+          "catalog_gmag": 15.697,
+          "radius_from_m3_center_arcsec": 261.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.084,
+          "measured_1926_amplitude_92_8_mag": 0.291
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_391",
+          "gaia_mean_gmag": 15.546,
+          "catalog_gmag": 15.546,
+          "radius_from_m3_center_arcsec": 174.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.468,
+          "measured_1926_amplitude_92_8_mag": 1.165
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_392",
+          "gaia_mean_gmag": 15.49,
+          "catalog_gmag": 15.554,
+          "radius_from_m3_center_arcsec": 356.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.078,
+          "measured_1926_amplitude_92_8_mag": 0.255
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_393",
+          "gaia_mean_gmag": 15.682,
+          "catalog_gmag": 15.687,
+          "radius_from_m3_center_arcsec": 203.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.082,
+          "measured_1926_amplitude_92_8_mag": 0.271
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_396",
+          "gaia_mean_gmag": 15.627,
+          "catalog_gmag": 15.635,
+          "radius_from_m3_center_arcsec": 330.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.108,
+          "measured_1926_amplitude_92_8_mag": 0.344
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_398",
+          "gaia_mean_gmag": 15.384,
+          "catalog_gmag": 15.496,
+          "radius_from_m3_center_arcsec": 193.0,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.115,
+          "measured_1926_amplitude_92_8_mag": 0.335
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_401",
+          "gaia_mean_gmag": 15.985,
+          "catalog_gmag": 15.596,
+          "radius_from_m3_center_arcsec": 315.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.153,
+          "measured_1926_amplitude_92_8_mag": 0.685
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_403",
+          "gaia_mean_gmag": 15.683,
+          "catalog_gmag": 15.874,
+          "radius_from_m3_center_arcsec": 273.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.128,
+          "measured_1926_amplitude_92_8_mag": 0.297
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_406",
+          "gaia_mean_gmag": 15.538,
+          "catalog_gmag": 15.713,
+          "radius_from_m3_center_arcsec": 208.7,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.222,
+          "measured_1926_amplitude_92_8_mag": 0.498
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_410",
+          "gaia_mean_gmag": 15.674,
+          "catalog_gmag": 15.712,
+          "radius_from_m3_center_arcsec": 269.6,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.111,
+          "measured_1926_amplitude_92_8_mag": 0.294
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_411",
+          "gaia_mean_gmag": 15.497,
+          "catalog_gmag": 15.544,
+          "radius_from_m3_center_arcsec": 180.9,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.064,
+          "measured_1926_amplitude_92_8_mag": 0.206
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_412",
+          "gaia_mean_gmag": 15.574,
+          "catalog_gmag": 15.684,
+          "radius_from_m3_center_arcsec": 207.4,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.099,
+          "measured_1926_amplitude_92_8_mag": 0.29
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_413",
+          "gaia_mean_gmag": 15.686,
+          "catalog_gmag": 15.824,
+          "radius_from_m3_center_arcsec": 218.1,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.099,
+          "measured_1926_amplitude_92_8_mag": 0.265
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_415",
+          "gaia_mean_gmag": 15.753,
+          "catalog_gmag": 15.811,
+          "radius_from_m3_center_arcsec": 385.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.125,
+          "measured_1926_amplitude_92_8_mag": 0.406
+        },
+        {
+          "gaia_source_id": "M3_CONST_HB_416",
+          "gaia_mean_gmag": 15.69,
+          "catalog_gmag": 15.798,
+          "radius_from_m3_center_arcsec": 231.2,
+          "n_1926_epochs": 73,
+          "robust_sigma_iqr_mag": 0.107,
+          "measured_1926_amplitude_92_8_mag": 0.261
+        }
+      ]
+    },
+    "verified_3sigma_rr_lyrae_lightcurves": [
+      {
+        "gaia_source_id": "1454783660280230272",
+        "gaia_mean_gmag": 15.59,
+        "catalog_gmag": 15.579,
+        "radius_from_m3_center_arcsec": 257.1,
+        "n_1926_epochs": 73,
+        "robust_sigma_iqr_mag": 0.798,
+        "measured_1926_amplitude_92_8_mag": 1.411,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 15.921
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 16.118
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 15.754
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 15.366
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 15.022
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 14.744
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 14.461
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 14.306
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 14.345
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 14.375
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 14.421
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 14.439
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 14.568
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 14.706
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 14.758
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 14.955
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 14.924
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 15.034
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 15.094
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 15.219
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 15.261
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 15.67
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 15.668
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 15.759
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 15.819
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 15.667
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 15.675
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 15.792
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 15.829
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 16.214
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 15.924
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 16.016
+          },
+          {
+            "ss_no": 236,
+            "date": "1926",
+            "B_phot_mag": 15.951
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 15.59
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.802
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.964
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 15.884
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 15.892
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.923
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.855
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 15.751
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 15.746
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.78
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 15.398
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.072
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.839
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.698
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.677
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.6
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.653
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.723
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.832
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.876
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.779
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.967
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.076
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.959
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.808
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.788
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.744
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.86
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.923
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 15.95
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 16.016
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.935
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.896
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.893
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.613
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 14.954
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 14.59
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 14.646
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 14.738
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 14.795
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 15.11
+      },
+      {
+        "gaia_source_id": "1454780159886684160",
+        "gaia_mean_gmag": 15.72,
+        "catalog_gmag": 15.753,
+        "radius_from_m3_center_arcsec": 321.6,
+        "n_1926_epochs": 73,
+        "robust_sigma_iqr_mag": 0.69,
+        "measured_1926_amplitude_92_8_mag": 1.361,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 16.001
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 16.334
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 16.203
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 16.21
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 16.126
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 16.237
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 16.214
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 16.03
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 16.105
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 16.017
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 16.345
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 16.516
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 16.237
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 16.389
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 16.22
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 15.941
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 15.7
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 15.295
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 15.097
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 14.533
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 14.565
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 15.099
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 15.18
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 15.223
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 15.23
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 15.388
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 15.347
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 15.563
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 15.72
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 15.693
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 15.594
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 15.859
+          },
+          {
+            "ss_no": 236,
+            "date": "1926",
+            "B_phot_mag": 15.832
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 15.618
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.726
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 16.014
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 16.119
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 16.051
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.932
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.873
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 15.954
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 15.884
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 16.063
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 15.315
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.031
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.857
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.776
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.709
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.794
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.867
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.897
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.005
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.871
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.178
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.947
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.995
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.959
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.913
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.993
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.939
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.881
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.116
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 15.998
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 16.047
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.785
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.54
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.26
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.086
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 14.865
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 14.93
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 14.992
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 14.936
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 15.08
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 12.81
+      },
+      {
+        "gaia_source_id": "1454782427629378432",
+        "gaia_mean_gmag": 15.93,
+        "catalog_gmag": 15.648,
+        "radius_from_m3_center_arcsec": 356.5,
+        "n_1926_epochs": 73,
+        "robust_sigma_iqr_mag": 0.655,
+        "measured_1926_amplitude_92_8_mag": 1.345,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 15.658
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 15.978
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 16.052
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 16.209
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 16.28
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 16.15
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 16.02
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 16.231
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 16.095
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 16.215
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 16.168
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 16.264
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 16.073
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 16.097
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 16.187
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 16.123
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 16.159
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 16.083
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 16.043
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 16.075
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 15.93
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 16.188
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 16.073
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 16.347
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 15.648
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 16.226
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 16.389
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 16.297
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 16.504
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 16.256
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 16.09
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 16.232
+          },
+          {
+            "ss_no": 236,
+            "date": "1926",
+            "B_phot_mag": 16.042
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 14.934
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.785
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.911
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 15.017
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 15.182
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.242
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.58
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 15.912
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 16.068
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 16.028
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 14.913
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.93
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.896
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.956
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.0
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.016
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.1
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.208
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.213
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.273
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.214
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.421
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.411
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.863
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.856
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.89
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.822
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.921
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.86
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 15.935
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 15.911
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.018
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.023
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.826
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.033
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 15.75
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 15.054
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 14.843
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 14.752
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 14.886
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 12.06
+      },
+      {
+        "gaia_source_id": "1454785382566795520",
+        "gaia_mean_gmag": 15.954,
+        "catalog_gmag": 15.636,
+        "radius_from_m3_center_arcsec": 243.6,
+        "n_1926_epochs": 73,
+        "robust_sigma_iqr_mag": 0.62,
+        "measured_1926_amplitude_92_8_mag": 1.283,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 15.965
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 16.203
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 15.986
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 16.112
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 16.228
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 16.0
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 16.119
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 16.174
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 16.327
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 16.437
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 16.285
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 16.413
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 16.14
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 15.984
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 16.077
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 16.079
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 16.139
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 16.0
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 16.053
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 16.111
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 16.075
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 16.291
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 16.308
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 16.114
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 15.981
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 15.977
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 16.144
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 16.291
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 16.048
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 16.056
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 15.954
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 15.601
+          },
+          {
+            "ss_no": 236,
+            "date": "1926",
+            "B_phot_mag": 14.052
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 15.027
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.863
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.958
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 14.95
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 15.06
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.013
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.202
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 15.429
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 15.59
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.679
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 14.922
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.022
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.031
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.099
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.085
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.141
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.25
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.219
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.33
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.357
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.459
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.448
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.35
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.989
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.862
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.897
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.847
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.818
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.855
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 16.002
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 16.117
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.086
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.924
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.017
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.023
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 15.794
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 15.267
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 15.216
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.082
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 14.974
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 11.32
+      },
+      {
+        "gaia_source_id": "1454785554365481856",
+        "gaia_mean_gmag": 15.698,
+        "catalog_gmag": 15.611,
+        "radius_from_m3_center_arcsec": 275.7,
+        "n_1926_epochs": 72,
+        "robust_sigma_iqr_mag": 0.586,
+        "measured_1926_amplitude_92_8_mag": 1.128,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 15.974
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 16.244
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 16.148
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 15.939
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 16.029
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 16.029
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 16.097
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 16.203
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 16.356
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 16.268
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 16.182
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 16.757
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 16.547
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 16.227
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 16.103
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 16.151
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 16.12
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 16.153
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 16.105
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 16.117
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 15.968
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 15.125
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 15.154
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 14.931
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 14.891
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 15.122
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 14.945
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 14.987
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 15.021
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 15.143
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 15.177
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 15.294
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 15.286
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.181
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.166
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 15.198
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 15.106
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.033
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.13
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 15.143
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 15.257
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.252
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 15.151
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.353
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.252
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.281
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.335
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.357
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.369
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.461
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.53
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.643
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.534
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.629
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.73
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.935
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.958
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.783
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.779
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.892
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.934
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 15.991
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 15.839
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.823
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.926
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.028
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.065
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 15.9
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 15.791
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 15.666
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.498
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 15.589
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 10.59
+      },
+      {
+        "gaia_source_id": "1454874649164577024",
+        "gaia_mean_gmag": 15.567,
+        "catalog_gmag": 15.816,
+        "radius_from_m3_center_arcsec": 443.9,
+        "n_1926_epochs": 73,
+        "robust_sigma_iqr_mag": 0.547,
+        "measured_1926_amplitude_92_8_mag": 1.702,
+        "epochs": [
+          {
+            "ss_no": 203,
+            "date": "May 11, 1926",
+            "B_phot_mag": 14.73
+          },
+          {
+            "ss_no": 204,
+            "date": "1926",
+            "B_phot_mag": 14.821
+          },
+          {
+            "ss_no": 205,
+            "date": "1926",
+            "B_phot_mag": 14.779
+          },
+          {
+            "ss_no": 206,
+            "date": "1926",
+            "B_phot_mag": 14.885
+          },
+          {
+            "ss_no": 207,
+            "date": "1926",
+            "B_phot_mag": 15.017
+          },
+          {
+            "ss_no": 208,
+            "date": "1926",
+            "B_phot_mag": 15.078
+          },
+          {
+            "ss_no": 209,
+            "date": "1926",
+            "B_phot_mag": 15.059
+          },
+          {
+            "ss_no": 210,
+            "date": "1926",
+            "B_phot_mag": 15.151
+          },
+          {
+            "ss_no": 211,
+            "date": "1926",
+            "B_phot_mag": 15.278
+          },
+          {
+            "ss_no": 212,
+            "date": "1926",
+            "B_phot_mag": 15.349
+          },
+          {
+            "ss_no": 213,
+            "date": "1926",
+            "B_phot_mag": 15.066
+          },
+          {
+            "ss_no": 214,
+            "date": "1926",
+            "B_phot_mag": 15.321
+          },
+          {
+            "ss_no": 215,
+            "date": "1926",
+            "B_phot_mag": 15.488
+          },
+          {
+            "ss_no": 216,
+            "date": "1926",
+            "B_phot_mag": 15.66
+          },
+          {
+            "ss_no": 217,
+            "date": "1926",
+            "B_phot_mag": 15.82
+          },
+          {
+            "ss_no": 218,
+            "date": "1926",
+            "B_phot_mag": 15.64
+          },
+          {
+            "ss_no": 219,
+            "date": "1926",
+            "B_phot_mag": 15.809
+          },
+          {
+            "ss_no": 220,
+            "date": "1926",
+            "B_phot_mag": 15.807
+          },
+          {
+            "ss_no": 221,
+            "date": "1926",
+            "B_phot_mag": 15.757
+          },
+          {
+            "ss_no": 222,
+            "date": "1926",
+            "B_phot_mag": 15.905
+          },
+          {
+            "ss_no": 223,
+            "date": "1926",
+            "B_phot_mag": 15.932
+          },
+          {
+            "ss_no": 225,
+            "date": "1926",
+            "B_phot_mag": 16.504
+          },
+          {
+            "ss_no": 226,
+            "date": "1926",
+            "B_phot_mag": 16.358
+          },
+          {
+            "ss_no": 227,
+            "date": "1926",
+            "B_phot_mag": 16.328
+          },
+          {
+            "ss_no": 228,
+            "date": "1926",
+            "B_phot_mag": 16.34
+          },
+          {
+            "ss_no": 229,
+            "date": "1926",
+            "B_phot_mag": 17.034
+          },
+          {
+            "ss_no": 230,
+            "date": "1926",
+            "B_phot_mag": 16.749
+          },
+          {
+            "ss_no": 231,
+            "date": "1926",
+            "B_phot_mag": 16.674
+          },
+          {
+            "ss_no": 232,
+            "date": "1926",
+            "B_phot_mag": 16.276
+          },
+          {
+            "ss_no": 233,
+            "date": "1926",
+            "B_phot_mag": 16.828
+          },
+          {
+            "ss_no": 234,
+            "date": "1926",
+            "B_phot_mag": 16.292
+          },
+          {
+            "ss_no": 235,
+            "date": "1926",
+            "B_phot_mag": 17.03
+          },
+          {
+            "ss_no": 236,
+            "date": "1926",
+            "B_phot_mag": 16.566
+          },
+          {
+            "ss_no": 248,
+            "date": "1926",
+            "B_phot_mag": 15.237
+          },
+          {
+            "ss_no": 249,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.167
+          },
+          {
+            "ss_no": 250,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.103
+          },
+          {
+            "ss_no": 252,
+            "date": "1926",
+            "B_phot_mag": 15.061
+          },
+          {
+            "ss_no": 253,
+            "date": "1926",
+            "B_phot_mag": 14.948
+          },
+          {
+            "ss_no": 254,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.873
+          },
+          {
+            "ss_no": 255,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.805
+          },
+          {
+            "ss_no": 256,
+            "date": "1926",
+            "B_phot_mag": 14.674
+          },
+          {
+            "ss_no": 257,
+            "date": "June 16th or 17th 1926",
+            "B_phot_mag": 14.72
+          },
+          {
+            "ss_no": 258,
+            "date": "June 16, 1926",
+            "B_phot_mag": 14.6
+          },
+          {
+            "ss_no": 259,
+            "date": "1926",
+            "B_phot_mag": 15.07
+          },
+          {
+            "ss_no": 260,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.298
+          },
+          {
+            "ss_no": 261,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.296
+          },
+          {
+            "ss_no": 262,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.366
+          },
+          {
+            "ss_no": 263,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.396
+          },
+          {
+            "ss_no": 264,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.52
+          },
+          {
+            "ss_no": 265,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.523
+          },
+          {
+            "ss_no": 266,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.572
+          },
+          {
+            "ss_no": 267,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.654
+          },
+          {
+            "ss_no": 268,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.56
+          },
+          {
+            "ss_no": 269,
+            "date": "June 16, 1926",
+            "B_phot_mag": 16.007
+          },
+          {
+            "ss_no": 270,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.61
+          },
+          {
+            "ss_no": 271,
+            "date": "June 16, 1926",
+            "B_phot_mag": 15.766
+          },
+          {
+            "ss_no": 272,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.364
+          },
+          {
+            "ss_no": 273,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.499
+          },
+          {
+            "ss_no": 274,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.567
+          },
+          {
+            "ss_no": 275,
+            "date": "1926",
+            "B_phot_mag": 15.448
+          },
+          {
+            "ss_no": 276,
+            "date": "1926",
+            "B_phot_mag": 15.474
+          },
+          {
+            "ss_no": 277,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.555
+          },
+          {
+            "ss_no": 278,
+            "date": "1926",
+            "B_phot_mag": 15.635
+          },
+          {
+            "ss_no": 279,
+            "date": "1926",
+            "B_phot_mag": 15.606
+          },
+          {
+            "ss_no": 280,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.569
+          },
+          {
+            "ss_no": 281,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.605
+          },
+          {
+            "ss_no": 282,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.783
+          },
+          {
+            "ss_no": 283,
+            "date": "June 17, 1926",
+            "B_phot_mag": 15.782
+          },
+          {
+            "ss_no": 284,
+            "date": "1926",
+            "B_phot_mag": 15.781
+          },
+          {
+            "ss_no": 285,
+            "date": "1926",
+            "B_phot_mag": 16.033
+          },
+          {
+            "ss_no": 286,
+            "date": "1926",
+            "B_phot_mag": 15.946
+          },
+          {
+            "ss_no": 287,
+            "date": "June 17, 1926",
+            "B_phot_mag": 16.086
+          },
+          {
+            "ss_no": 288,
+            "date": "1926",
+            "B_phot_mag": 16.315
+          }
+        ],
+        "excess_variability_sigma_vs_constants": 9.76
+      }
+    ],
+    "plates": [
+      {
+        "id": "cul:5dv41ns8n1",
+        "ss_no": 203,
+        "date_textual": "May 11, 1926",
+        "inscribed_notes": "Transcribed from slide: SS203 / 1",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 90,
+        "wcs_rms_arcsec": 0.422,
+        "plate_scale_arcsec_per_px": 1.3087,
+        "plate_scale_arcsec_per_mm": 26.77,
+        "derived_focal_length_m": 7.71
+      },
+      {
+        "id": "cul:3r2280gk1n",
+        "ss_no": 204,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 204 / 2",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 163,
+        "wcs_rms_arcsec": 0.349,
+        "plate_scale_arcsec_per_px": 1.309,
+        "plate_scale_arcsec_per_mm": 26.96,
+        "derived_focal_length_m": 7.65
+      },
+      {
+        "id": "cul:fqz612jv6v",
+        "ss_no": 205,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 205 / 3",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 161,
+        "wcs_rms_arcsec": 0.37,
+        "plate_scale_arcsec_per_px": 1.3091,
+        "plate_scale_arcsec_per_mm": 27.06,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:12jm63z1gq",
+        "ss_no": 206,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 206 / 4",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 158,
+        "wcs_rms_arcsec": 0.345,
+        "plate_scale_arcsec_per_px": 1.3093,
+        "plate_scale_arcsec_per_mm": 27.18,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:0k6djhb3sj",
+        "ss_no": 207,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 207 / 5",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 158,
+        "wcs_rms_arcsec": 0.346,
+        "plate_scale_arcsec_per_px": 1.3093,
+        "plate_scale_arcsec_per_mm": 27.14,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:2ngf1vhrj9",
+        "ss_no": 208,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 208 / 6",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 152,
+        "wcs_rms_arcsec": 0.356,
+        "plate_scale_arcsec_per_px": 1.3086,
+        "plate_scale_arcsec_per_mm": 27.26,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:pc866t1q0b",
+        "ss_no": 209,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 209 / 7",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 155,
+        "wcs_rms_arcsec": 0.407,
+        "plate_scale_arcsec_per_px": 1.3093,
+        "plate_scale_arcsec_per_mm": 27.04,
+        "derived_focal_length_m": 7.63
+      },
+      {
+        "id": "cul:9zw3r22h40",
+        "ss_no": 210,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 210 / 8",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 152,
+        "wcs_rms_arcsec": 0.384,
+        "plate_scale_arcsec_per_px": 1.3091,
+        "plate_scale_arcsec_per_mm": 27.11,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:k98sf7m7j7",
+        "ss_no": 211,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 211 / 9",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 153,
+        "wcs_rms_arcsec": 0.412,
+        "plate_scale_arcsec_per_px": 1.3092,
+        "plate_scale_arcsec_per_mm": 27.15,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:8931zcrs7t",
+        "ss_no": 212,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 212 / 10",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 151,
+        "wcs_rms_arcsec": 0.398,
+        "plate_scale_arcsec_per_px": 1.3087,
+        "plate_scale_arcsec_per_mm": 27.09,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:g1jwstqsmx",
+        "ss_no": 213,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 213 / 11",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 101,
+        "wcs_rms_arcsec": 0.429,
+        "plate_scale_arcsec_per_px": 1.3096,
+        "plate_scale_arcsec_per_mm": 27.23,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:jwstqjq98t",
+        "ss_no": 214,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 214 / 124 / 12",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 108,
+        "wcs_rms_arcsec": 0.48,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 27.35,
+        "derived_focal_length_m": 7.54
+      },
+      {
+        "id": "cul:9cnp5hqkzh",
+        "ss_no": 215,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 215 / 125 / 13",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 144,
+        "wcs_rms_arcsec": 0.404,
+        "plate_scale_arcsec_per_px": 1.3057,
+        "plate_scale_arcsec_per_mm": 27.2,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:6m905qg2wv",
+        "ss_no": 216,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 216 / 126 / 14",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.358,
+        "plate_scale_arcsec_per_px": 1.3048,
+        "plate_scale_arcsec_per_mm": 27.01,
+        "derived_focal_length_m": 7.64
+      },
+      {
+        "id": "cul:mcvdnck1z3",
+        "ss_no": 217,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 217 / 127 / 15",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.387,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 27.03,
+        "derived_focal_length_m": 7.63
+      },
+      {
+        "id": "cul:b8gtht7ffj",
+        "ss_no": 218,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 218 / 128 / 16",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.399,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 27.19,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:mpg4f4r0fg",
+        "ss_no": 219,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 219 /129 / 17",
+        "solved": true,
+        "is_schilt_inked_finder_chart": true,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.397,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.21,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:f7m0cfxxjq",
+        "ss_no": 220,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 220 / 18",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.383,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 26.9,
+        "derived_focal_length_m": 7.67
+      },
+      {
+        "id": "cul:fxpnvx0tcq",
+        "ss_no": 221,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: SS 221 / 221 / 19",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.358,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 27.16,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:dfn2z352q2",
+        "ss_no": 222,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 222 / 20",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 168,
+        "wcs_rms_arcsec": 0.386,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 27.39,
+        "derived_focal_length_m": 7.53
+      },
+      {
+        "id": "cul:612jm645pp",
+        "ss_no": 223,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 223 / 21",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 173,
+        "wcs_rms_arcsec": 0.41,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 32.41,
+        "derived_focal_length_m": 6.36
+      },
+      {
+        "id": "cul:8931zcrs7v",
+        "ss_no": 225,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 225 / 22",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 160,
+        "wcs_rms_arcsec": 0.322,
+        "plate_scale_arcsec_per_px": 1.3048,
+        "plate_scale_arcsec_per_mm": 26.92,
+        "derived_focal_length_m": 7.66
+      },
+      {
+        "id": "cul:p5hqbzkr2j",
+        "ss_no": 226,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 226 / 23",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 162,
+        "wcs_rms_arcsec": 0.333,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 27.26,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:x0k6djhjpp",
+        "ss_no": 227,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 227 / 24",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 155,
+        "wcs_rms_arcsec": 0.359,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 27.16,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:cz8w9gj53c",
+        "ss_no": 228,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 228 / 25",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 148,
+        "wcs_rms_arcsec": 0.381,
+        "plate_scale_arcsec_per_px": 1.3052,
+        "plate_scale_arcsec_per_mm": 27.23,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:w6m905qpnt",
+        "ss_no": 229,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 229/ 26",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 143,
+        "wcs_rms_arcsec": 0.346,
+        "plate_scale_arcsec_per_px": 1.3049,
+        "plate_scale_arcsec_per_mm": 27.23,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:8gtht76rbj",
+        "ss_no": 230,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 230 / 27",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 142,
+        "wcs_rms_arcsec": 0.359,
+        "plate_scale_arcsec_per_px": 1.3054,
+        "plate_scale_arcsec_per_mm": 27.18,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:gf1vhhmqkn",
+        "ss_no": 231,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 231 / 28",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 143,
+        "wcs_rms_arcsec": 0.349,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 27.12,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:mpg4f4r0fh",
+        "ss_no": 232,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 232 / 29",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 138,
+        "wcs_rms_arcsec": 0.328,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 27.19,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:fttdz08trw",
+        "ss_no": 233,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 233 / 30",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 135,
+        "wcs_rms_arcsec": 0.351,
+        "plate_scale_arcsec_per_px": 1.3053,
+        "plate_scale_arcsec_per_mm": 27.16,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:kd51c5b6xh",
+        "ss_no": 234,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 234 / 31",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 124,
+        "wcs_rms_arcsec": 0.344,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 27.14,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:kwh70rz4bg",
+        "ss_no": 235,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 235 / 32",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 112,
+        "wcs_rms_arcsec": 0.374,
+        "plate_scale_arcsec_per_px": 1.3051,
+        "plate_scale_arcsec_per_mm": 27.16,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:31zcrjdpns",
+        "ss_no": 236,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 236 / 33",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 124,
+        "wcs_rms_arcsec": 0.385,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 26.87,
+        "derived_focal_length_m": 7.68
+      },
+      {
+        "id": "cul:w3r2280qb5",
+        "ss_no": 248,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 258 / 11",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.358,
+        "plate_scale_arcsec_per_px": 1.3039,
+        "plate_scale_arcsec_per_mm": 27.06,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:vdncjsxtv4",
+        "ss_no": 249,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 257 / 257 / 10",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.36,
+        "plate_scale_arcsec_per_px": 1.3048,
+        "plate_scale_arcsec_per_mm": 27.38,
+        "derived_focal_length_m": 7.53
+      },
+      {
+        "id": "cul:3ffbg79mk2",
+        "ss_no": 250,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 256 / 256 / 9 / 9",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 162,
+        "wcs_rms_arcsec": 0.313,
+        "plate_scale_arcsec_per_px": 1.3043,
+        "plate_scale_arcsec_per_mm": 27.11,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:ns1rn8pstc",
+        "ss_no": 252,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 255 / 8",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.368,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 27.15,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:3tx95x6jpd",
+        "ss_no": 253,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 254 / 7",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 166,
+        "wcs_rms_arcsec": 0.36,
+        "plate_scale_arcsec_per_px": 1.304,
+        "plate_scale_arcsec_per_mm": 27.33,
+        "derived_focal_length_m": 7.55
+      },
+      {
+        "id": "cul:bk3j9kdcws",
+        "ss_no": 254,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 253 / 263 / 6",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 161,
+        "wcs_rms_arcsec": 0.45,
+        "plate_scale_arcsec_per_px": 1.3038,
+        "plate_scale_arcsec_per_mm": 27.06,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:cvdncjt5nq",
+        "ss_no": 255,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 252 / 252 / 4",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 169,
+        "wcs_rms_arcsec": 0.339,
+        "plate_scale_arcsec_per_px": 1.3043,
+        "plate_scale_arcsec_per_mm": 27.23,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:dfn2z352q3",
+        "ss_no": 256,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 250 / 3",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.412,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 26.97,
+        "derived_focal_length_m": 7.65
+      },
+      {
+        "id": "cul:mkkwh710x5",
+        "ss_no": 257,
+        "date_textual": "June 16th or 17th 1926",
+        "inscribed_notes": "Transcribed from slide: 249 / 2",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 166,
+        "wcs_rms_arcsec": 0.37,
+        "plate_scale_arcsec_per_px": 1.3051,
+        "plate_scale_arcsec_per_mm": 27.27,
+        "derived_focal_length_m": 7.56
+      },
+      {
+        "id": "cul:zw3r2287k9",
+        "ss_no": 258,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 248",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.353,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 27.21,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:djh9w0w22c",
+        "ss_no": 259,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 259 / 12",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.363,
+        "plate_scale_arcsec_per_px": 1.3036,
+        "plate_scale_arcsec_per_mm": 27.07,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:6q573n627v",
+        "ss_no": 260,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 260 / 260 / 13",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.345,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 27.07,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:qbzkh18j3s",
+        "ss_no": 261,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: 261 / 261 / 14",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 160,
+        "wcs_rms_arcsec": 0.34,
+        "plate_scale_arcsec_per_px": 1.3037,
+        "plate_scale_arcsec_per_mm": 27.19,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:59zw3r2974",
+        "ss_no": 262,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 262 / 262 / 15",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.332,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 26.94,
+        "derived_focal_length_m": 7.66
+      },
+      {
+        "id": "cul:h70rxwdkr0",
+        "ss_no": 263,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 263 / 263 / 16",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.337,
+        "plate_scale_arcsec_per_px": 1.3041,
+        "plate_scale_arcsec_per_mm": 27.16,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:7pvmcvdw8h",
+        "ss_no": 264,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 264 / 264 / 17",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.343,
+        "plate_scale_arcsec_per_px": 1.3046,
+        "plate_scale_arcsec_per_mm": 27.13,
+        "derived_focal_length_m": 7.6
+      },
+      {
+        "id": "cul:7h44j0zx91",
+        "ss_no": 265,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 265 / 265 / 18",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 159,
+        "wcs_rms_arcsec": 0.301,
+        "plate_scale_arcsec_per_px": 1.3037,
+        "plate_scale_arcsec_per_mm": 27.2,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:zcrjdfn9th",
+        "ss_no": 266,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 266 / 266 / 19",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.366,
+        "plate_scale_arcsec_per_px": 1.3041,
+        "plate_scale_arcsec_per_mm": 27.06,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:qv9s4mwfjf",
+        "ss_no": 267,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 267 / 267 / 20",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.349,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.33,
+        "derived_focal_length_m": 7.55
+      },
+      {
+        "id": "cul:4f4qrfjft2",
+        "ss_no": 268,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 268 / 268 / 21",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 161,
+        "wcs_rms_arcsec": 0.366,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 27.09,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:qz612jmf5x",
+        "ss_no": 269,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 269 / 269 / 22",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 163,
+        "wcs_rms_arcsec": 0.371,
+        "plate_scale_arcsec_per_px": 1.3045,
+        "plate_scale_arcsec_per_mm": 26.73,
+        "derived_focal_length_m": 7.72
+      },
+      {
+        "id": "cul:vt4b8gtrqh",
+        "ss_no": 270,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 270 / 270 / 23",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.355,
+        "plate_scale_arcsec_per_px": 1.3049,
+        "plate_scale_arcsec_per_mm": 27.06,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:2fqz612sn3",
+        "ss_no": 271,
+        "date_textual": "June 16, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 271 / 271 / 24",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 161,
+        "wcs_rms_arcsec": 0.358,
+        "plate_scale_arcsec_per_px": 1.3047,
+        "plate_scale_arcsec_per_mm": 27.12,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:x0k6djhjpq",
+        "ss_no": 272,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 272 / 272 / 1",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 168,
+        "wcs_rms_arcsec": 0.386,
+        "plate_scale_arcsec_per_px": 1.3041,
+        "plate_scale_arcsec_per_mm": 27.2,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:h44j0zpm9c",
+        "ss_no": 273,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 273 / 273 / 2",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 161,
+        "wcs_rms_arcsec": 0.391,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.1,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:5tb2rbp6ns",
+        "ss_no": 274,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 274 / 274 / 3",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 169,
+        "wcs_rms_arcsec": 0.419,
+        "plate_scale_arcsec_per_px": 1.3041,
+        "plate_scale_arcsec_per_mm": 27.12,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:1vhhmgqwcd",
+        "ss_no": 275,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 275 / 4",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.427,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 27.17,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:q83bk3jjs6",
+        "ss_no": 276,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 276 / 5",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.416,
+        "plate_scale_arcsec_per_px": 1.305,
+        "plate_scale_arcsec_per_mm": 26.87,
+        "derived_focal_length_m": 7.68
+      },
+      {
+        "id": "cul:r4xgxd2d8r",
+        "ss_no": 277,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 277 / 277 / 6",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.406,
+        "plate_scale_arcsec_per_px": 1.3034,
+        "plate_scale_arcsec_per_mm": 27.05,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:brv15dvc1g",
+        "ss_no": 278,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 278 / 7",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 168,
+        "wcs_rms_arcsec": 0.406,
+        "plate_scale_arcsec_per_px": 1.3032,
+        "plate_scale_arcsec_per_mm": 27.19,
+        "derived_focal_length_m": 7.59
+      },
+      {
+        "id": "cul:h9w0vt4kc8",
+        "ss_no": 279,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 279 / 8",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 169,
+        "wcs_rms_arcsec": 0.407,
+        "plate_scale_arcsec_per_px": 1.3033,
+        "plate_scale_arcsec_per_mm": 27.1,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:qnk98sfgk5",
+        "ss_no": 280,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 280 / 280 / 9",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.409,
+        "plate_scale_arcsec_per_px": 1.3032,
+        "plate_scale_arcsec_per_mm": 27.04,
+        "derived_focal_length_m": 7.63
+      },
+      {
+        "id": "cul:v15dv41www",
+        "ss_no": 281,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 281 / 281 / 10",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.39,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.24,
+        "derived_focal_length_m": 7.57
+      },
+      {
+        "id": "cul:sj3tx9651w",
+        "ss_no": 282,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 282 / 282 / 11",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.372,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.28,
+        "derived_focal_length_m": 7.56
+      },
+      {
+        "id": "cul:rn8pk0p9qw",
+        "ss_no": 283,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: SS 283 / 283 / 12",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 166,
+        "wcs_rms_arcsec": 0.37,
+        "plate_scale_arcsec_per_px": 1.3041,
+        "plate_scale_arcsec_per_mm": 27.08,
+        "derived_focal_length_m": 7.62
+      },
+      {
+        "id": "cul:rxwdbrv88w",
+        "ss_no": 284,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 284 / 13 / [measurement marks, including +/- X and +/- Sigma]",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 167,
+        "wcs_rms_arcsec": 0.336,
+        "plate_scale_arcsec_per_px": 1.304,
+        "plate_scale_arcsec_per_mm": 27.1,
+        "derived_focal_length_m": 7.61
+      },
+      {
+        "id": "cul:bcc2fqzdvv",
+        "ss_no": 285,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 285 / 14",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 164,
+        "wcs_rms_arcsec": 0.382,
+        "plate_scale_arcsec_per_px": 1.3038,
+        "plate_scale_arcsec_per_mm": 27.36,
+        "derived_focal_length_m": 7.54
+      },
+      {
+        "id": "cul:n5tb2rbwwf",
+        "ss_no": 286,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 286 / 15",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 165,
+        "wcs_rms_arcsec": 0.412,
+        "plate_scale_arcsec_per_px": 1.304,
+        "plate_scale_arcsec_per_mm": 27.23,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:2ngf1vhrjb",
+        "ss_no": 287,
+        "date_textual": "June 17, 1926",
+        "inscribed_notes": "Transcribed from slide: 287 / 287 / 16",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 166,
+        "wcs_rms_arcsec": 0.406,
+        "plate_scale_arcsec_per_px": 1.3042,
+        "plate_scale_arcsec_per_mm": 27.19,
+        "derived_focal_length_m": 7.58
+      },
+      {
+        "id": "cul:rxwdbrv88x",
+        "ss_no": 288,
+        "date_textual": "1926",
+        "inscribed_notes": "Transcribed from slide: 288 / 17",
+        "solved": true,
+        "is_schilt_inked_finder_chart": false,
+        "target_identified": "Messier 3 (NGC 5272, Globular Cluster in Canes Venatici)",
+        "matched_gaia_stars": 163,
+        "wcs_rms_arcsec": 0.391,
+        "plate_scale_arcsec_per_px": 1.3054,
+        "plate_scale_arcsec_per_mm": 27.26,
+        "derived_focal_length_m": 7.57
+      }
+    ]
+  },
+  "elapsed_seconds": 21.47
+}

@@ -1,0 +1,60 @@
+# ==============================================================================
+# Keep repository strictly < 25 MB! All heavy archival scans, per-plate 7-layer
+# caches, FITS cubes, and secondary comparison rasters are fetched/rebuilt via:
+#   ./download_and_reproduce.sh
+# ==============================================================================
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw downloaded scans & per-plate IIIF sidecar caches (fetched via scripts/00_download_all_data.py)
+data/raw_plates/images/
+data/raw_plates/info/
+data/raw_plates/manifests/
+data/raw_plates/metadata/
+data/raw_plates/all_788_plates_index.json
+data/environment/plate_sky_and_meteorology_788.json
+data/previews/
+data/spectra/
+data/catalog/rutherfurd_raw_solr_788.json
+data/recovered_metrics/*.json
+
+# External multi-MB FITS/PDS reference cubes (fetched via scripts/00_download_all_data.py)
+data/modern_reference/*.fits
+data/modern_reference/*.jpg
+data/modern_reference/nasa_pds_lola_ldem_4.img
+data/modern_reference/nasa_pds_lola_ldem_4.lbl
+data/modern_reference/nso_kitt_peak_fts_484_500nm.txt
+
+# Generated multi-GB raster caches, 12-HDU FITS cubes, & zip/tar bundles
+outputs/noise_layers/
+outputs/recovered_plates/
+outputs/recovered_comparisons/
+outputs/starfields_clean/
+outputs/isolated_annotations/
+outputs/noise_isolation_atlases/
+outputs/modern_comparisons/
+outputs/fits_layer_cubes/
+outputs/fits_spectra/
+outputs/interactive_observatory/
+outputs/release_bundle/
+outputs/turnkey_science/sky_rectified_fits/
+outputs/turnkey_science/planetary_rectified/
+outputs/turnkey_science/spectra_uniform_csv/
+outputs/turnkey_science/rutherfurd_788_turnkey_master_ephemeris.json
+outputs/astronomy_catalogs/*.json
+!outputs/astronomy_catalogs/archive_788_astronomy_master_summary.json
+
+# Track core publication figures (Fig 01, 07, 13-16); regenerate oversized multi-MB montage PNGs locally
+outputs/figures/fig02_*.png
+outputs/figures/fig03_*.png
+outputs/figures/fig04_*.png
+outputs/figures/fig05_*.png
+outputs/figures/fig06_*.png
+outputs/figures/fig08_*.png
+outputs/figures/fig09_*.png
+outputs/figures/fig10_*.png
+outputs/figures/fig11_*.png
+outputs/figures/fig12_*.png
+outputs/figures/fig16_1865_*.png
+outputs/figures/apparatus_*.jpg

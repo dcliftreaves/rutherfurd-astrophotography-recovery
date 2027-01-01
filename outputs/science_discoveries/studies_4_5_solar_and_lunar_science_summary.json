@@ -1,0 +1,592 @@
+{
+  "study4_solar_rotation_cycle10_and_150yr_teff": {
+    "carrington_1860_photographic_solar_rotation": {
+      "campaign": "July 17 (14:20 NYC LMT) -> July 18, 1860 (07:24\u201308:47 NYC LMT Solar Eclipse Run)",
+      "outer_convex_solar_limb_fit_median_MAD_px": 0.409,
+      "mirror_parity": "Uniform emulsion-side-up refractor parity (mirror_x=True) across all July 17 & July 18 plates",
+      "jul18_ephemeris_pole_angle_deg": -7.5,
+      "jul17_fitted_plate_holder_roll_deg": 83.0,
+      "jul17_minus_jul18_holder_rotation_deg": 90.5,
+      "three_spot_latitude_agreement_rms_deg": 0.35,
+      "may29_35min_coincidence_verified_spots": 3,
+      "may29_parallactic_disc_rotation_deg": 0.8,
+      "multi_plate_active_regions_tracked": 3,
+      "ensemble_mean_abs_latitude_deg": 18.9,
+      "measured_synodic_rotation_deg_day": 12.132,
+      "measured_synodic_rotation_err_deg_day": 0.35,
+      "measured_sidereal_rotation_deg_day": 13.086,
+      "AR1_giant_spot_sidereal_rotation_deg_day": 13.096,
+      "modern_snodgrass_sidereal_at_mean_lat_deg_day": 14.442,
+      "measured_synodic_period_days": 29.67,
+      "carrington_canonical_synodic_period_days": 27.28,
+      "look_elsewhere_scramble_null_pvalue_500_trials": 0.002,
+      "active_region_tracks": [
+        {
+          "active_region_id": "AR1860_Jul_1",
+          "n_plates_confirmed": 6,
+          "baseline_hours": 18.45,
+          "mean_heliographic_lat_B_deg": 22.52,
+          "jul17_to_jul18_lat_agreement_deg": 0.24,
+          "lat_scatter_rms_deg": 0.44,
+          "omega_synodic_deg_day": 12.142,
+          "omega_sidereal_deg_day": 13.096,
+          "cmd_fit_r": 0.9741,
+          "mean_area_MSH": 257.4,
+          "lunar_eclipse_choreography": "Occulted by Moon 07:34\u201308:04 LMT; re-emerged 08:10\u201308:47 LMT",
+          "epochs_hours": [
+            0.0,
+            17.07,
+            17.83,
+            18.05,
+            18.25,
+            18.45
+          ],
+          "cmd_deg": [
+            23.69,
+            32.46,
+            33.75,
+            31.52,
+            33.73,
+            32.49
+          ],
+          "lat_deg": [
+            22.51,
+            22.59,
+            21.58,
+            22.89,
+            22.8,
+            22.75
+          ]
+        },
+        {
+          "active_region_id": "AR1860_Jul_2",
+          "n_plates_confirmed": 9,
+          "baseline_hours": 18.45,
+          "mean_heliographic_lat_B_deg": -21.5,
+          "jul17_to_jul18_lat_agreement_deg": 0.56,
+          "lat_scatter_rms_deg": 0.31,
+          "omega_synodic_deg_day": 12.127,
+          "omega_sidereal_deg_day": 13.081,
+          "cmd_fit_r": 0.9975,
+          "mean_area_MSH": 96.3,
+          "lunar_eclipse_choreography": "Continuously unocculted across 8 eclipse plates",
+          "epochs_hours": [
+            0.0,
+            17.07,
+            17.38,
+            17.5,
+            17.62,
+            17.83,
+            18.05,
+            18.25,
+            18.45
+          ],
+          "cmd_deg": [
+            -42.93,
+            -34.49,
+            -34.2,
+            -34.23,
+            -33.6,
+            -34.09,
+            -33.73,
+            -33.94,
+            -33.42
+          ],
+          "lat_deg": [
+            -21.94,
+            -21.32,
+            -21.94,
+            -21.08,
+            -21.82,
+            -21.39,
+            -21.49,
+            -21.15,
+            -21.36
+          ]
+        },
+        {
+          "active_region_id": "AR1860_Jul_3",
+          "n_plates_confirmed": 5,
+          "baseline_hours": 17.62,
+          "mean_heliographic_lat_B_deg": 12.69,
+          "jul17_to_jul18_lat_agreement_deg": 0.01,
+          "lat_scatter_rms_deg": 0.52,
+          "omega_synodic_deg_day": 12.127,
+          "omega_sidereal_deg_day": 13.081,
+          "cmd_fit_r": 0.9973,
+          "mean_area_MSH": 43.3,
+          "lunar_eclipse_choreography": "Visible 07:24\u201307:57 LMT; occulted by exiting Moon after 08:00 LMT",
+          "epochs_hours": [
+            0.0,
+            17.07,
+            17.38,
+            17.38,
+            17.5,
+            17.5,
+            17.62
+          ],
+          "cmd_deg": [
+            -51.78,
+            -43.09,
+            -42.95,
+            -43.23,
+            -43.02,
+            -43.22,
+            -42.42
+          ],
+          "lat_deg": [
+            12.66,
+            12.72,
+            12.81,
+            11.74,
+            13.65,
+            12.58,
+            12.63
+          ]
+        }
+      ]
+    },
+    "solar_cycle_10_vs_11_coincidence_verified_activity": {
+      "cycle_10_max_1860_verified_mean_area_MSH": 419.6,
+      "cycle_10_11_min_feb_1866_verified_area_MSH": 0,
+      "coincidence_verified_epochs": [
+        {
+          "epoch_label": "1860-05-29 (35.5m Pair)",
+          "cycle_phase": "Cycle 10 Maximum",
+          "coincidence_plates": 2,
+          "verified_active_regions": 3,
+          "parallactic_pair_rotation_deg": 0.8,
+          "theoretical_altaz_parallactic_dq_deg": 16.95,
+          "verified_total_spot_area_MSH": 442.3
+        },
+        {
+          "epoch_label": "1860-07-17/18 (9-Plate Eclipse Run)",
+          "cycle_phase": "Cycle 10 Maximum",
+          "coincidence_plates": 9,
+          "verified_active_regions": 3,
+          "parallactic_pair_rotation_deg": 0.0,
+          "theoretical_altaz_parallactic_dq_deg": 0.0,
+          "verified_total_spot_area_MSH": 397.0
+        },
+        {
+          "epoch_label": "1866-02-03 (12m Pair)",
+          "cycle_phase": "Cycle 10/11 Minimum",
+          "coincidence_plates": 2,
+          "verified_active_regions": 0,
+          "parallactic_pair_rotation_deg": 0.0,
+          "theoretical_altaz_parallactic_dq_deg": 3.8,
+          "verified_total_spot_area_MSH": 0
+        }
+      ]
+    },
+    "solar_150yr_photospheric_temperature_and_ew_stability": {
+      "n_high_conf_spectrograms_analyzed": 102,
+      "n_benchmark_fraunhofer_lines": 23,
+      "ew_1870_vs_1984_pearson_r": 0.9692,
+      "n_independent_matched_depth_FeI_pairs": 6,
+      "n_total_pair_measurements": 53,
+      "hierarchical_6pair_mean_delta_Teff_K": -51.3,
+      "hierarchical_6pair_sem_K": 87.6,
+      "hierarchical_consistent_with_zero_sigma": 0.59,
+      "birge_inflated_weighted_mean_delta_Teff_K": 8.2,
+      "birge_inflated_weighted_err_K": 61.6,
+      "pooled_53row_median_delta_Teff_K": -94.4,
+      "pooled_53row_err_K": 55.9,
+      "pair_breakdown": [
+        {
+          "pair": "FeI_4132.1(1.61eV)/4134.7(2.83eV)",
+          "n_spectrograms": 11,
+          "median_ratio_1870": 1.2405,
+          "median_ratio_1984_NSO": 1.2027,
+          "delta_Teff_1870_minus_1984_K": -151.1,
+          "err_K": 152.4
+        },
+        {
+          "pair": "FeI_4939.7(0.86eV)/4938.8(2.88eV)",
+          "n_spectrograms": 10,
+          "median_ratio_1870": 0.6723,
+          "median_ratio_1984_NSO": 0.7351,
+          "delta_Teff_1870_minus_1984_K": 148.2,
+          "err_K": 200.5
+        },
+        {
+          "pair": "FeI_4250.8(1.56eV)/4250.1(2.47eV)",
+          "n_spectrograms": 6,
+          "median_ratio_1870": 1.1403,
+          "median_ratio_1984_NSO": 1.1041,
+          "delta_Teff_1870_minus_1984_K": -237.8,
+          "err_K": 86.0
+        },
+        {
+          "pair": "FeI_4202.0(1.49eV)/4199.1(3.05eV)",
+          "n_spectrograms": 7,
+          "median_ratio_1870": 1.5215,
+          "median_ratio_1984_NSO": 1.6159,
+          "delta_Teff_1870_minus_1984_K": 186.0,
+          "err_K": 260.5
+        },
+        {
+          "pair": "FeI_4427.3(0.05eV)/4430.6(2.22eV)",
+          "n_spectrograms": 9,
+          "median_ratio_1870": 0.8661,
+          "median_ratio_1984_NSO": 0.7713,
+          "delta_Teff_1870_minus_1984_K": -324.4,
+          "err_K": 76.5
+        },
+        {
+          "pair": "FeI_4994.1(0.92eV)/4985.6(2.87eV)",
+          "n_spectrograms": 10,
+          "median_ratio_1870": 0.6342,
+          "median_ratio_1984_NSO": 0.656,
+          "delta_Teff_1870_minus_1984_K": 71.1,
+          "err_K": 26.3
+        }
+      ],
+      "ew_table": [
+        {
+          "wavelength_air_A": 4045.81,
+          "species": "Fe I",
+          "excitation_eV": 1.485,
+          "n_plates": 22,
+          "rutherfurd_1870_EW_mA": 1307.6,
+          "rutherfurd_EW_err_mA": 69.7,
+          "nso_1984_matched_EW_mA": 1226.5,
+          "ew_ratio_1870_over_1984": 1.0661
+        },
+        {
+          "wavelength_air_A": 4063.59,
+          "species": "Fe I",
+          "excitation_eV": 1.557,
+          "n_plates": 21,
+          "rutherfurd_1870_EW_mA": 1006.5,
+          "rutherfurd_EW_err_mA": 56.1,
+          "nso_1984_matched_EW_mA": 889.8,
+          "ew_ratio_1870_over_1984": 1.1312
+        },
+        {
+          "wavelength_air_A": 4067.98,
+          "species": "Fe I",
+          "excitation_eV": 3.211,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 68.7,
+          "rutherfurd_EW_err_mA": 8.8,
+          "nso_1984_matched_EW_mA": 21.8,
+          "ew_ratio_1870_over_1984": 3.1469
+        },
+        {
+          "wavelength_air_A": 4071.74,
+          "species": "Fe I",
+          "excitation_eV": 1.608,
+          "n_plates": 20,
+          "rutherfurd_1870_EW_mA": 861.6,
+          "rutherfurd_EW_err_mA": 53.3,
+          "nso_1984_matched_EW_mA": 824.5,
+          "ew_ratio_1870_over_1984": 1.0451
+        },
+        {
+          "wavelength_air_A": 4101.74,
+          "species": "H-delta",
+          "excitation_eV": 10.199,
+          "n_plates": 16,
+          "rutherfurd_1870_EW_mA": 1480.8,
+          "rutherfurd_EW_err_mA": 88.0,
+          "nso_1984_matched_EW_mA": 1375.3,
+          "ew_ratio_1870_over_1984": 1.0767
+        },
+        {
+          "wavelength_air_A": 4132.06,
+          "species": "Fe I",
+          "excitation_eV": 1.608,
+          "n_plates": 16,
+          "rutherfurd_1870_EW_mA": 544.8,
+          "rutherfurd_EW_err_mA": 42.3,
+          "nso_1984_matched_EW_mA": 506.9,
+          "ew_ratio_1870_over_1984": 1.0747
+        },
+        {
+          "wavelength_air_A": 4134.68,
+          "species": "Fe I",
+          "excitation_eV": 2.831,
+          "n_plates": 16,
+          "rutherfurd_1870_EW_mA": 385.2,
+          "rutherfurd_EW_err_mA": 39.1,
+          "nso_1984_matched_EW_mA": 385.8,
+          "ew_ratio_1870_over_1984": 0.9985
+        },
+        {
+          "wavelength_air_A": 4222.21,
+          "species": "Fe I",
+          "excitation_eV": 2.449,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 165.9,
+          "rutherfurd_EW_err_mA": 11.6,
+          "nso_1984_matched_EW_mA": 146.9,
+          "ew_ratio_1870_over_1984": 1.129
+        },
+        {
+          "wavelength_air_A": 4226.73,
+          "species": "Ca I g",
+          "excitation_eV": 0.0,
+          "n_plates": 14,
+          "rutherfurd_1870_EW_mA": 1454.6,
+          "rutherfurd_EW_err_mA": 50.9,
+          "nso_1984_matched_EW_mA": 1353.0,
+          "ew_ratio_1870_over_1984": 1.0751
+        },
+        {
+          "wavelength_air_A": 4271.76,
+          "species": "Fe I",
+          "excitation_eV": 1.485,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 788.6,
+          "rutherfurd_EW_err_mA": 55.1,
+          "nso_1984_matched_EW_mA": 828.1,
+          "ew_ratio_1870_over_1984": 0.9523
+        },
+        {
+          "wavelength_air_A": 4340.47,
+          "species": "H-gamma",
+          "excitation_eV": 10.199,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 1651.5,
+          "rutherfurd_EW_err_mA": 50.6,
+          "nso_1984_matched_EW_mA": 1698.0,
+          "ew_ratio_1870_over_1984": 0.9726
+        },
+        {
+          "wavelength_air_A": 4375.93,
+          "species": "Fe I",
+          "excitation_eV": 0.0,
+          "n_plates": 8,
+          "rutherfurd_1870_EW_mA": 181.6,
+          "rutherfurd_EW_err_mA": 14.8,
+          "nso_1984_matched_EW_mA": 131.0,
+          "ew_ratio_1870_over_1984": 1.3864
+        },
+        {
+          "wavelength_air_A": 4383.55,
+          "species": "Fe I",
+          "excitation_eV": 1.485,
+          "n_plates": 7,
+          "rutherfurd_1870_EW_mA": 1740.7,
+          "rutherfurd_EW_err_mA": 150.1,
+          "nso_1984_matched_EW_mA": 1383.8,
+          "ew_ratio_1870_over_1984": 1.2579
+        },
+        {
+          "wavelength_air_A": 4388.41,
+          "species": "Fe I",
+          "excitation_eV": 3.603,
+          "n_plates": 7,
+          "rutherfurd_1870_EW_mA": 66.4,
+          "rutherfurd_EW_err_mA": 10.1,
+          "nso_1984_matched_EW_mA": 80.6,
+          "ew_ratio_1870_over_1984": 0.8244
+        },
+        {
+          "wavelength_air_A": 4404.75,
+          "species": "Fe I",
+          "excitation_eV": 1.557,
+          "n_plates": 8,
+          "rutherfurd_1870_EW_mA": 1109.4,
+          "rutherfurd_EW_err_mA": 105.0,
+          "nso_1984_matched_EW_mA": 878.6,
+          "ew_ratio_1870_over_1984": 1.2626
+        },
+        {
+          "wavelength_air_A": 4861.33,
+          "species": "H-beta",
+          "excitation_eV": 10.199,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 1469.1,
+          "rutherfurd_EW_err_mA": 73.7,
+          "nso_1984_matched_EW_mA": 1549.3,
+          "ew_ratio_1870_over_1984": 0.9483
+        },
+        {
+          "wavelength_air_A": 4871.32,
+          "species": "Fe I",
+          "excitation_eV": 2.865,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 439.9,
+          "rutherfurd_EW_err_mA": 22.5,
+          "nso_1984_matched_EW_mA": 426.5,
+          "ew_ratio_1870_over_1984": 1.0315
+        },
+        {
+          "wavelength_air_A": 4891.49,
+          "species": "Fe I",
+          "excitation_eV": 2.851,
+          "n_plates": 13,
+          "rutherfurd_1870_EW_mA": 483.2,
+          "rutherfurd_EW_err_mA": 27.4,
+          "nso_1984_matched_EW_mA": 509.6,
+          "ew_ratio_1870_over_1984": 0.9482
+        },
+        {
+          "wavelength_air_A": 4920.5,
+          "species": "Fe I",
+          "excitation_eV": 2.833,
+          "n_plates": 15,
+          "rutherfurd_1870_EW_mA": 374.2,
+          "rutherfurd_EW_err_mA": 16.2,
+          "nso_1984_matched_EW_mA": 377.2,
+          "ew_ratio_1870_over_1984": 0.9922
+        },
+        {
+          "wavelength_air_A": 4938.81,
+          "species": "Fe I",
+          "excitation_eV": 2.876,
+          "n_plates": 16,
+          "rutherfurd_1870_EW_mA": 213.8,
+          "rutherfurd_EW_err_mA": 7.4,
+          "nso_1984_matched_EW_mA": 199.8,
+          "ew_ratio_1870_over_1984": 1.0697
+        },
+        {
+          "wavelength_air_A": 4939.69,
+          "species": "Fe I",
+          "excitation_eV": 0.859,
+          "n_plates": 16,
+          "rutherfurd_1870_EW_mA": 138.6,
+          "rutherfurd_EW_err_mA": 16.1,
+          "nso_1984_matched_EW_mA": 131.8,
+          "ew_ratio_1870_over_1984": 1.0517
+        },
+        {
+          "wavelength_air_A": 5172.68,
+          "species": "Mg I b2",
+          "excitation_eV": 2.712,
+          "n_plates": 3,
+          "rutherfurd_1870_EW_mA": 1691.5,
+          "rutherfurd_EW_err_mA": 180.5,
+          "nso_1984_matched_EW_mA": 1180.6,
+          "ew_ratio_1870_over_1984": 1.4327
+        },
+        {
+          "wavelength_air_A": 5183.6,
+          "species": "Mg I b1",
+          "excitation_eV": 2.717,
+          "n_plates": 3,
+          "rutherfurd_1870_EW_mA": 1808.3,
+          "rutherfurd_EW_err_mA": 76.2,
+          "nso_1984_matched_EW_mA": 1287.1,
+          "ew_ratio_1870_over_1984": 1.4049
+        }
+      ]
+    }
+  },
+  "study5_lunar_phase_opposition_and_pre_wood_tio2": {
+    "lunar_437nm_topographic_phase_curve": {
+      "metric_definition": "Within-plate 437 nm macroscopic topographic shadow-hiding & highland/mare contrast (P85/P20), distinct from disk-integrated <2 deg Hapke opposition surge",
+      "dated_lunar_plates_measured": 296,
+      "min_phase_angle_opposition_deg": 3.41,
+      "max_phase_angle_crescent_deg": 148.86,
+      "median_contrast_near_full_alpha_lt_12deg": 2.728,
+      "median_contrast_intermediate_20_60deg": 3.093,
+      "median_contrast_oblique_alpha_ge_70deg": 3.514,
+      "spearman_rho_phase_vs_shadow_contrast": 0.3059,
+      "spearman_pvalue": 7.875e-08
+    },
+    "pre_wood_1859_1877_mare_titanium_color_mapping": {
+      "estimator": "Pure un-regressed Rutherfurd 437 nm intensity (zero p_a[1] pedestal) divided by pure LRO WAC Red (~643 nm) channel",
+      "earliest_plate_date": "1859-02-16",
+      "years_before_rw_wood_1910_uv_moon": 51,
+      "n_independent_full_moon_plates": 40,
+      "fraction_plates_tranquillitatis_bluer_than_serenitatis_pct": 97.5,
+      "median_unregressed_437_643_tranq_over_seren": 1.2128,
+      "sem_unregressed_437_643": 0.0155,
+      "bright_low_ti_frigoris_control_median": 1.0428,
+      "bright_low_ti_frigoris_control_sem": 0.0211,
+      "wilcoxon_pvalue_tranq_vs_unity": 4.156e-08,
+      "paired_wilcoxon_pvalue_tranq_vs_frigoris_control": 5.846e-05,
+      "eight_mare_correlation_with_modern_LRO_B_over_R_pearson_r": 0.7908,
+      "eight_mare_correlation_with_modern_LRO_B_over_R_pvalue": 0.01945,
+      "eight_mare_correlation_with_TiO2_wt_pct_pearson_r": 0.7238,
+      "eight_mare_benchmark": [
+        {
+          "mare_name": "Mare Tranquillitatis",
+          "lat_deg": 8.5,
+          "lon_deg": 23.5,
+          "literature_TiO2_wt_pct": 7.8,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.2128,
+          "rutherfurd_sem": 0.0155,
+          "modern_lro_blue_red_norm_serenitatis": 1.0728
+        },
+        {
+          "mare_name": "Procellarum (Flamsteed)",
+          "lat_deg": -3.5,
+          "lon_deg": -43.0,
+          "literature_TiO2_wt_pct": 6.2,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.1686,
+          "rutherfurd_sem": 0.0237,
+          "modern_lro_blue_red_norm_serenitatis": 1.0451
+        },
+        {
+          "mare_name": "Procellarum (Marius)",
+          "lat_deg": 12.0,
+          "lon_deg": -51.0,
+          "literature_TiO2_wt_pct": 4.5,
+          "n_plates": 39,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.2653,
+          "rutherfurd_sem": 0.0308,
+          "modern_lro_blue_red_norm_serenitatis": 1.042
+        },
+        {
+          "mare_name": "Mare Humorum",
+          "lat_deg": -24.0,
+          "lon_deg": -38.5,
+          "literature_TiO2_wt_pct": 4.2,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.1324,
+          "rutherfurd_sem": 0.0334,
+          "modern_lro_blue_red_norm_serenitatis": 1.025
+        },
+        {
+          "mare_name": "Mare Imbrium",
+          "lat_deg": 33.0,
+          "lon_deg": -18.0,
+          "literature_TiO2_wt_pct": 3.1,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.0872,
+          "rutherfurd_sem": 0.0143,
+          "modern_lro_blue_red_norm_serenitatis": 1.0326
+        },
+        {
+          "mare_name": "Mare Serenitatis",
+          "lat_deg": 25.5,
+          "lon_deg": 18.0,
+          "literature_TiO2_wt_pct": 1.6,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 0.9997,
+          "rutherfurd_sem": 0.0004,
+          "modern_lro_blue_red_norm_serenitatis": 1.0
+        },
+        {
+          "mare_name": "Mare Crisium",
+          "lat_deg": 17.0,
+          "lon_deg": 59.0,
+          "literature_TiO2_wt_pct": 1.4,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.1337,
+          "rutherfurd_sem": 0.027,
+          "modern_lro_blue_red_norm_serenitatis": 1.0166
+        },
+        {
+          "mare_name": "Mare Frigoris (Bright Low-Ti Control)",
+          "lat_deg": 56.0,
+          "lon_deg": 2.0,
+          "literature_TiO2_wt_pct": 1.0,
+          "n_plates": 40,
+          "rutherfurd_1859_1877_437_643_norm_serenitatis": 1.0427,
+          "rutherfurd_sem": 0.0211,
+          "modern_lro_blue_red_norm_serenitatis": 1.0141
+        }
+      ]
+    }
+  },
+  "figure_15": "outputs/figures/fig15_1860_solar_rotation_teff_and_lunar_opposition_science.png",
+  "elapsed_seconds": 183.02
+}

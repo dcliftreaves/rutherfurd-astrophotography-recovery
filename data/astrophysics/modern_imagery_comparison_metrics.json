@@ -1,0 +1,130 @@
+{
+  "deep_sky_modern_dss2_and_gaia_benchmarks": {
+    "pleiades_photometric_correlation_r": 0.9809,
+    "pleiades_photometric_rms_mag": 0.153,
+    "pleiades_photometry_stars": [
+      {
+        "star": "Alcyone (\u03b7 Tau)",
+        "B_mag": 2.78,
+        "V_mag": 2.87,
+        "B_minus_V": -0.09,
+        "log10_collodion_flux": 3.2084
+      },
+      {
+        "star": "Atlas (27 Tau)",
+        "B_mag": 3.54,
+        "V_mag": 3.63,
+        "B_minus_V": -0.09,
+        "log10_collodion_flux": 2.9856
+      },
+      {
+        "star": "Electra (17 Tau)",
+        "B_mag": 3.6,
+        "V_mag": 3.7,
+        "B_minus_V": -0.1,
+        "log10_collodion_flux": 3.0827
+      },
+      {
+        "star": "Maia (20 Tau)",
+        "B_mag": 3.8,
+        "V_mag": 3.87,
+        "B_minus_V": -0.07,
+        "log10_collodion_flux": 3.0456
+      },
+      {
+        "star": "Merope (23 Tau)",
+        "B_mag": 4.12,
+        "V_mag": 4.18,
+        "B_minus_V": -0.06,
+        "log10_collodion_flux": 2.9091
+      },
+      {
+        "star": "Taygeta (19 Tau)",
+        "B_mag": 4.19,
+        "V_mag": 4.3,
+        "B_minus_V": -0.11,
+        "log10_collodion_flux": 2.9119
+      },
+      {
+        "star": "Pleione (28 Tau)",
+        "B_mag": 5.01,
+        "V_mag": 5.09,
+        "B_minus_V": -0.08,
+        "log10_collodion_flux": 2.7177
+      },
+      {
+        "star": "Celaeno (16 Tau)",
+        "B_mag": 5.42,
+        "V_mag": 5.46,
+        "B_minus_V": -0.04,
+        "log10_collodion_flux": 2.6423
+      }
+    ],
+    "modern_cutouts_saved": [
+      "data/modern_reference/modern_dss2_blue_pleiades_m45.jpg",
+      "data/modern_reference/modern_dss2_blue_praesepe_m44.jpg",
+      "data/modern_reference/modern_dss2_blue_61_cygni.jpg",
+      "outputs/modern_comparisons/pleiades_1866_vs_modern_dss2_overlay.jpg"
+    ]
+  },
+  "lunar_modern_nasa_lro_benchmarks": [
+    {
+      "id": "cul:dv41ns20kp",
+      "epoch_label": "Feb 16, 1859 (11:00 PM Eclipse-Eve Full Moon)",
+      "selenographic_libration": {
+        "libration_lon_deg": 2.34,
+        "libration_lat_deg": -0.55,
+        "sub_solar_lon_deg": 6.09,
+        "phase_elongation_deg": 176.25
+      },
+      "registered_rotation_deg": 162.0,
+      "pearson_albedo_correlation_r": 0.8744,
+      "structural_similarity_ssim": 0.612
+    },
+    {
+      "id": "cul:2rbnzs7r0j",
+      "epoch_label": "March 9, 1859 (35s Waxing Crescent)",
+      "selenographic_libration": {
+        "libration_lon_deg": -5.57,
+        "libration_lat_deg": -6.65,
+        "sub_solar_lon_deg": 111.7,
+        "phase_elongation_deg": 62.74
+      },
+      "registered_rotation_deg": 269.5,
+      "pearson_albedo_correlation_r": -0.1314,
+      "structural_similarity_ssim": 0.2427
+    },
+    {
+      "id": "cul:hqbzkh1hbn",
+      "epoch_label": "Oct 30, 1868 (0.75s 13-in Full/Gibbous Moon)",
+      "selenographic_libration": {
+        "libration_lon_deg": -4.56,
+        "libration_lat_deg": 6.34,
+        "sub_solar_lon_deg": -0.83,
+        "phase_elongation_deg": 176.27
+      },
+      "registered_rotation_deg": 20.0,
+      "pearson_albedo_correlation_r": 0.83,
+      "structural_similarity_ssim": 0.6048
+    },
+    {
+      "id": "cul:xwdbrv1dd5",
+      "epoch_label": "Feb 21, 1877 (9:00 PM First-Quarter Stereo Pair)",
+      "selenographic_libration": {
+        "libration_lon_deg": -6.3,
+        "libration_lat_deg": -6.65,
+        "sub_solar_lon_deg": 72.09,
+        "phase_elongation_deg": 101.61
+      },
+      "registered_rotation_deg": 194.5,
+      "pearson_albedo_correlation_r": 0.7904,
+      "structural_similarity_ssim": 0.3119
+    }
+  ],
+  "solar_and_spectral_modern_benchmarks": {
+    "solar_limb_darkening_436nm_correlation_r": 0.9743,
+    "solar_limb_darkening_rms": 0.0789,
+    "modern_solar_spectrum_overlay_correlation_r": 0.1456,
+    "modern_solar_spectrum_residual_rms": 0.1583
+  }
+}

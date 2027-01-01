@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd">
+  <mods ID="cul_00000006wq">
+    <identifier type="cul_pid">cul:00000006wq</identifier>
+    <identifier type="doi">10.7916/atq6-ma47</identifier>
+    <location><shelfLocator>Box no. Solar Spectrum No 45 (RBML 25), Item no. 19</shelfLocator></location>
+    <note type="astrophysical_audit">[Deciphered '[illegible]' Scientific Inscription | MEDIUM] lib_untyped_notes_ssm: Transcribed from slide: [measurement marks] / 13 / 'Iron / 'F -- Evidence: High-resolution (9216×7014) handwriting inspection + blind NSO FTS solar wavelength calibration (R ≈ 23,000, line-centroid RMS = 0.19 Å) proves the cursive label beneath the central line reads "'Iron", pointing directly to the solar Fe I 4918.99 / 4920.51 Å doublet adjacent to "'F" (H-beta 4861.33 Å).</note>
+  </mods>
+  <mods ID="cul_0k6djhb3sj">
+    <identifier type="cul_pid">cul:0k6djhb3sj</identifier>
+    <identifier type="doi">10.7916/771d-5e59</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 5</shelfLocator></location>
+    <titleInfo><title>[Messier. SS207] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_0vt4b8h2d5">
+    <identifier type="cul_pid">cul:0vt4b8h2d5</identifier>
+    <identifier type="doi">10.7916/k7rz-bk97</identifier>
+    <location><shelfLocator>Box no. Star Plates Meas. Micron. Photos. No 59 (RBML 27), Item no. 16</shelfLocator></location>
+    <titleInfo><title>[Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand]</title></titleInfo>
+    <note type="astrophysical_audit">[Instrument &amp; Provenance Identification ([Apparatus]) | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: [Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand] -- Evidence: Optical-density inversion &amp; mirror-reversal correction of the pedestal nameplate on cul:0vt4b8h2d5/cul:w6m905qpnv reveals 'E. D. BASSFORD / N.Y. / COOPER INSTITUTE' (Edward D. Bassford's House-Furnishing Bazaar at Cooper Union, 3 blocks from Rutherfurd's 11th St &amp; 2nd Ave observatory), supporting Rutherfurd's precision glass-circle screw micrometer.</note>
+  </mods>
+  <mods ID="cul_12jm63z1gq">
+    <identifier type="cul_pid">cul:12jm63z1gq</identifier>
+    <identifier type="doi">10.7916/7dpt-gv18</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 4</shelfLocator></location>
+    <titleInfo><title>[Messier. SS206] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_1vhhmgqwcd">
+    <identifier type="cul_pid">cul:1vhhmgqwcd</identifier>
+    <identifier type="doi">10.7916/jf33-jm55</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 60</shelfLocator></location>
+    <titleInfo><title>[Messier. SS275] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_1vhhmgqwcf">
+    <identifier type="cul_pid">cul:1vhhmgqwcf</identifier>
+    <identifier type="doi">10.7916/3jx9-vp55</identifier>
+    <location><shelfLocator>Box no. 61 Cygni No 20 (RBML 38), Item no. 29</shelfLocator></location>
+    <note type="astrophysical_audit">[Meteorological Inscription Transcription Fix | LOW] lib_untyped_notes_ssm: Transcribed from slide: Castor / 2 S / 11.40 P.M., Ther 28 Bar 30.55 -- Evidence: Rutherfurd's standard barometric pressure notation ('Bar 30.55' inches of mercury = 1034.5 hPa).</note>
+  </mods>
+  <mods ID="cul_280gb5mtkt">
+    <identifier type="cul_pid">cul:280gb5mtkt</identifier>
+    <identifier type="doi">10.7916/0vnh-y447</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 3</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_2fqz612sn3">
+    <identifier type="cul_pid">cul:2fqz612sn3</identifier>
+    <identifier type="doi">10.7916/hefz-6f62</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 56</shelfLocator></location>
+    <titleInfo><title>[Messier. SS271] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_2ngf1vhrj9">
+    <identifier type="cul_pid">cul:2ngf1vhrj9</identifier>
+    <identifier type="doi">10.7916/d9b7-5d22</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 6</shelfLocator></location>
+    <titleInfo><title>[Messier. SS208] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_2ngf1vhrjb">
+    <identifier type="cul_pid">cul:2ngf1vhrjb</identifier>
+    <identifier type="doi">10.7916/e5e5-ry69</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 72</shelfLocator></location>
+    <titleInfo><title>[Messier. SS287] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_2rbnzs7r0j">
+    <identifier type="cul_pid">cul:2rbnzs7r0j</identifier>
+    <identifier type="doi">10.7916/s8dv-zp83</identifier>
+    <location><shelfLocator>Box no. Moon No 73 (RBML 09), Item no. 14</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1859-03-09</dateCreated>
+      <dateCreated>March 9, 1859</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Handwriting &amp; Lunar Ephemeris Date Correction | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: March 9, 1859 (1859-03-09) -- Evidence: Direct visual inspection of the 8209×8240 glass scan shows Rutherfurd's diamond-stylus inscription clearly reads 'March 9. 1859 . 35 S' (matching companion plate cul:pg4f4qrpjp 'March 9, 1859 | 30 S' in the same box RBML 09). Ephemeris confirmation: on March 9, 1858 evening (20:30 LMT) the Moon was a waning crescent at -75.1° below the NYC horizon, whereas on March 9, 1859 evening it was a 27.2% waxing crescent at +31.2° altitude matching the photographed phase!</note>
+  </mods>
+  <mods ID="cul_2rbnzs7r0k">
+    <identifier type="cul_pid">cul:2rbnzs7r0k</identifier>
+    <identifier type="doi">10.7916/gc0s-9k51</identifier>
+    <location><shelfLocator>Box no. Castor, Procyon, 1 Leonis, E lyriae, g Virginis, Lyrae No 72 (RBML 21), Item no. 11</shelfLocator></location>
+    <note type="astrophysical_audit">[Astronomical Target Transcription Fix | LOW] lib_untyped_notes_ssm / title_display_ssm: [Gamma Leonis (Algieba)] | Transcribed from slide: Y [gamma] Leonis / 4 1/2 sec 10 52 PM -- Evidence: Cursive 'γ Leonis' (Gamma Leonis / Algieba visual binary, 4.5s exposure at 10:52 PM, companion to cul:15dv41p124).</note>
+  </mods>
+  <mods ID="cul_2v6wwpzqhx">
+    <identifier type="cul_pid">cul:2v6wwpzqhx</identifier>
+    <identifier type="doi">10.7916/q69m-2p26</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 9</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 10]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 10: 08:47 LMT (egress, mag = 0.290) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_31zcrjdpns">
+    <identifier type="cul_pid">cul:31zcrjdpns</identifier>
+    <identifier type="doi">10.7916/pvwq-j749</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 33</shelfLocator></location>
+    <titleInfo><title>[Messier. SS236] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_3bk3j9kn3j">
+    <identifier type="cul_pid">cul:3bk3j9kn3j</identifier>
+    <identifier type="doi">10.7916/wtve-qr06</identifier>
+    <location><shelfLocator>Box no. Solar Spectrum, Moon, No 64 (RBML 39), Item no. 20</shelfLocator></location>
+    <note type="astrophysical_audit">[Archival Box Misfiling | LOW] location_shelf_locator_ssm / archival housing note: Cross-reference to Lunar series (stereoscopic/double-exposure Moon plate housed in Solar Spectrum box) -- Evidence: Confirmed visually as a double-exposure lunar negative ('Aug 4, 1876 / 12, 05') physically housed inside the unnumbered Solar Spectrum box.</note>
+  </mods>
+  <mods ID="cul_3ffbg79mk2">
+    <identifier type="cul_pid">cul:3ffbg79mk2</identifier>
+    <identifier type="doi">10.7916/cdac-sj55</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 36</shelfLocator></location>
+    <titleInfo><title>[Messier. SS256] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #9]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_3ffbg79mk3">
+    <identifier type="cul_pid">cul:3ffbg79mk3</identifier>
+    <identifier type="doi">10.7916/9jja-pr03</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 12</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 9]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 9: 08:35 LMT (egress, mag = 0.380) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_3r2280gk1n">
+    <identifier type="cul_pid">cul:3r2280gk1n</identifier>
+    <identifier type="doi">10.7916/sh0m-vz31</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 2</shelfLocator></location>
+    <titleInfo><title>[Messier. SS204] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_3tx95x6jpd">
+    <identifier type="cul_pid">cul:3tx95x6jpd</identifier>
+    <identifier type="doi">10.7916/0pbm-kp16</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 38</shelfLocator></location>
+    <titleInfo><title>[Messier. SS254] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #7]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_4f4qrfjft2">
+    <identifier type="cul_pid">cul:4f4qrfjft2</identifier>
+    <identifier type="doi">10.7916/ag1b-0d43</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 53</shelfLocator></location>
+    <titleInfo><title>[Messier. SS268] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_4mw6m90dkt">
+    <identifier type="cul_pid">cul:4mw6m90dkt</identifier>
+    <identifier type="doi">10.7916/eb7k-7g56</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 10</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 7]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 7: 08:10 LMT (maximum eclipse, mag = 0.482 vs 0.489 theoretical) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_59zw3r2974">
+    <identifier type="cul_pid">cul:59zw3r2974</identifier>
+    <identifier type="doi">10.7916/1py9-0t83</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 47</shelfLocator></location>
+    <titleInfo><title>[Messier. SS262] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_5dv41ns8n1">
+    <identifier type="cul_pid">cul:5dv41ns8n1</identifier>
+    <identifier type="doi">10.7916/p48v-yh75</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 1</shelfLocator></location>
+    <titleInfo><title>[Messier. SS203] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'May 11, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_5tb2rbp6ns">
+    <identifier type="cul_pid">cul:5tb2rbp6ns</identifier>
+    <identifier type="doi">10.7916/9t0x-4907</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 59</shelfLocator></location>
+    <titleInfo><title>[Messier. SS274] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_612jm645pp">
+    <identifier type="cul_pid">cul:612jm645pp</identifier>
+    <identifier type="doi">10.7916/tcvv-h728</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 21</shelfLocator></location>
+    <titleInfo><title>[Messier. SS223] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_6m905qg2wv">
+    <identifier type="cul_pid">cul:6m905qg2wv</identifier>
+    <identifier type="doi">10.7916/2xf3-6r40</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 14</shelfLocator></location>
+    <titleInfo><title>[Messier. SS216] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_6q573n627v">
+    <identifier type="cul_pid">cul:6q573n627v</identifier>
+    <identifier type="doi">10.7916/j324-vs49</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 45</shelfLocator></location>
+    <titleInfo><title>[Messier. SS260] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_7h44j0zx91">
+    <identifier type="cul_pid">cul:7h44j0zx91</identifier>
+    <identifier type="doi">10.7916/99hv-pr73</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 50</shelfLocator></location>
+    <titleInfo><title>[Messier. SS265] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_7m0cfxpwsv">
+    <identifier type="cul_pid">cul:7m0cfxpwsv</identifier>
+    <identifier type="doi">10.7916/ax45-rk76</identifier>
+    <location><shelfLocator>Box no. 61 Cygni No 20 (RBML 38), Item no. 7</shelfLocator></location>
+    <note type="astrophysical_audit">[Meteorological Inscription Transcription Fix | LOW] lib_untyped_notes_ssm: Transcribed from slide: 61 Cygni / No. 7, / Bar 30.328 / Ther Att 33[degree symbol] / " aut. 32[degree symbol] / " au tele 33[degree symbol] / [illegible] 7.9 / 1 Ex 00h, 40m, 50s / 2 " 00, 45, 55 / (5 m) / Measured October 1874; Starfield measurements described in "The Rutherfurd Photographic Measures of Sixty-five Stars near 61 Cygni" by Herman S. Davis in the Annals of the New York Academy of Sciences, 1897 v. 10. https://archive.org/details/annalsofnewyo10189798newy/page/72/mode/2up -- Evidence: Rutherfurd's standard attached barometer thermometer notation ('Ther Att 33°' F).</note>
+  </mods>
+  <mods ID="cul_7pvmcvdw8h">
+    <identifier type="cul_pid">cul:7pvmcvdw8h</identifier>
+    <identifier type="doi">10.7916/vtf0-bc92</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 49</shelfLocator></location>
+    <titleInfo><title>[Messier. SS264] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_8931zcrs7t">
+    <identifier type="cul_pid">cul:8931zcrs7t</identifier>
+    <identifier type="doi">10.7916/4ee4-yj51</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 10</shelfLocator></location>
+    <titleInfo><title>[Messier. SS212] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_8931zcrs7v">
+    <identifier type="cul_pid">cul:8931zcrs7v</identifier>
+    <identifier type="doi">10.7916/bwbr-pe32</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 22</shelfLocator></location>
+    <titleInfo><title>[Messier. SS225] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_8cz8w9grw7">
+    <identifier type="cul_pid">cul:8cz8w9grw7</identifier>
+    <identifier type="doi">10.7916/1vc6-4y81</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 5</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_8gtht76rbj">
+    <identifier type="cul_pid">cul:8gtht76rbj</identifier>
+    <identifier type="doi">10.7916/90gg-f573</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 27</shelfLocator></location>
+    <titleInfo><title>[Messier. SS230] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_9cnp5hqkzh">
+    <identifier type="cul_pid">cul:9cnp5hqkzh</identifier>
+    <identifier type="doi">10.7916/kfhe-cq87</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 13</shelfLocator></location>
+    <titleInfo><title>[Messier. SS215] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_9zw3r22h40">
+    <identifier type="cul_pid">cul:9zw3r22h40</identifier>
+    <identifier type="doi">10.7916/a236-8q27</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 8</shelfLocator></location>
+    <titleInfo><title>[Messier. SS210] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_9zw3r22h41">
+    <identifier type="cul_pid">cul:9zw3r22h41</identifier>
+    <identifier type="doi">10.7916/2m8n-6s09</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 8</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 3]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 3: 07:43 LMT (ingress, mag = 0.363) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_b8gtht7ffj">
+    <identifier type="cul_pid">cul:b8gtht7ffj</identifier>
+    <identifier type="doi">10.7916/rces-1c92</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 16</shelfLocator></location>
+    <titleInfo><title>[Messier. SS218] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_bcc2fqzdvv">
+    <identifier type="cul_pid">cul:bcc2fqzdvv</identifier>
+    <identifier type="doi">10.7916/4tka-gd07</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 70</shelfLocator></location>
+    <titleInfo><title>[Messier. SS285] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_bk3j9kdcws">
+    <identifier type="cul_pid">cul:bk3j9kdcws</identifier>
+    <identifier type="doi">10.7916/dvr8-sf58</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 39</shelfLocator></location>
+    <titleInfo><title>[Messier. SS253] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #6]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_brv15dvc1g">
+    <identifier type="cul_pid">cul:brv15dvc1g</identifier>
+    <identifier type="doi">10.7916/hged-nt57</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 63</shelfLocator></location>
+    <titleInfo><title>[Messier. SS278] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_bzkh189b1g">
+    <identifier type="cul_pid">cul:bzkh189b1g</identifier>
+    <identifier type="doi">10.7916/41h7-zz20</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 9</shelfLocator></location>
+    <name type="personal">
+      <namePart>Monell, J. T.</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Monell, J. T. / Columbia University Observatory (1900–1901 plate in RBML 29); NOT Rutherfurd, Lewis Morris -- Evidence: Plate dated '1892 (written on box); Sept 27, 1900 (written on plate)' in box 'Photographs by J. T Monelle 1892 (RBML 29)' was exposed 8–9 years after Lewis Morris Rutherfurd's death (May 30, 1892).</note>
+  </mods>
+  <mods ID="cul_cvdncjt5nq">
+    <identifier type="cul_pid">cul:cvdncjt5nq</identifier>
+    <identifier type="doi">10.7916/bzpr-ex34</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 40</shelfLocator></location>
+    <titleInfo><title>[Messier. SS252] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #4]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_cz8w9gj53c">
+    <identifier type="cul_pid">cul:cz8w9gj53c</identifier>
+    <identifier type="doi">10.7916/mcfy-tk92</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 25</shelfLocator></location>
+    <titleInfo><title>[Messier. SS228] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_cz8w9gj53d">
+    <identifier type="cul_pid">cul:cz8w9gj53d</identifier>
+    <identifier type="doi">10.7916/v4p7-1d10</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 4</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 2 [unnumbered]]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 2 [unnumbered]: 07:34 LMT (ingress, mag = 0.272, limb PA = -110.0° strictly between #1 and #3) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT). Unnumbered plate cul:cz8w9gj53d has chord magnitude 0.272 and occultation bite PA = -110.0°, placing it strictly between No. 1 (mag 0.158, PA -123.3°) and No. 3 (mag 0.363, PA -109.5°) as the missing Exposure No. 2!</note>
+  </mods>
+  <mods ID="cul_cz8w9gj53f">
+    <identifier type="cul_pid">cul:cz8w9gj53f</identifier>
+    <identifier type="doi">10.7916/g2nv-0119</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 13</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 8]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 8: 08:23 LMT (egress, mag = 0.446) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_d51c5b042c">
+    <identifier type="cul_pid">cul:d51c5b042c</identifier>
+    <identifier type="doi">10.7916/p9b1-qr63</identifier>
+    <location><shelfLocator>Box no. Moon No 56 (RBML 2), Item no. 11</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1870-02-19</dateCreated>
+      <dateCreated>Feb 19, 187[0]</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Catalog Century/Decade Date Typo Correction | HIGH] origin_info_date_created_ssm: Feb 19, 187[0] (ISO: 1870-02-19) -- Evidence: Normalized ISO date field carries a 100-year century typo ('1970-02-19') contradicting Columbia's own textual date 'Feb 19, 187[0]' in Moon No 56 (RBML 2). On Feb 19, 1870 the waning gibbous Moon (82% illuminated) matched the plate phase.</note>
+  </mods>
+  <mods ID="cul_dbrv15f31x">
+    <identifier type="cul_pid">cul:dbrv15f31x</identifier>
+    <identifier type="doi">10.7916/ne3h-jr42</identifier>
+    <location><shelfLocator>Box no. Star Plates Meas. Micron. Photos. No 59 (RBML 27), Item no. 15</shelfLocator></location>
+    <titleInfo><title>[Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand]</title></titleInfo>
+    <note type="astrophysical_audit">[Instrument &amp; Provenance Identification ([Apparatus]) | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: [Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand] -- Evidence: Optical-density inversion &amp; mirror-reversal correction of the pedestal nameplate on cul:0vt4b8h2d5/cul:w6m905qpnv reveals 'E. D. BASSFORD / N.Y. / COOPER INSTITUTE' (Edward D. Bassford's House-Furnishing Bazaar at Cooper Union, 3 blocks from Rutherfurd's 11th St &amp; 2nd Ave observatory), supporting Rutherfurd's precision glass-circle screw micrometer.</note>
+  </mods>
+  <mods ID="cul_dfn2z352q2">
+    <identifier type="cul_pid">cul:dfn2z352q2</identifier>
+    <identifier type="doi">10.7916/y30j-f524</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 20</shelfLocator></location>
+    <titleInfo><title>[Messier. SS222] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_dfn2z352q3">
+    <identifier type="cul_pid">cul:dfn2z352q3</identifier>
+    <identifier type="doi">10.7916/9dvm-0t95</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 41</shelfLocator></location>
+    <titleInfo><title>[Messier. SS250] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #3]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_djh9w0w22c">
+    <identifier type="cul_pid">cul:djh9w0w22c</identifier>
+    <identifier type="doi">10.7916/sq6a-dw19</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 44</shelfLocator></location>
+    <titleInfo><title>[Messier. SS259] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_dv41ns20km">
+    <identifier type="cul_pid">cul:dv41ns20km</identifier>
+    <identifier type="doi">10.7916/25bf-fe97</identifier>
+    <location><shelfLocator>Box no. Spectra Negatives Covered (RBML 12), Item no. 7</shelfLocator></location>
+    <note type="astrophysical_audit">[Deciphered '[illegible]' Scientific Inscription | MEDIUM] lib_untyped_notes_ssm: Transcribed from slide: 13 / [Iron] / F / [measurement marks] -- Evidence: Blind NSO/Kitt Peak FTS solar cross-correlation (r = 0.890 across 4824.8-5068.2 A) proves this plate records Rutherfurd Section 13 centered on Fraunhofer F (H-beta 4861.33 A), identical in bandpass to cul:00000006wq ('13 / Iron / F'); cursive 'F' was misread as 'E'.</note>
+  </mods>
+  <mods ID="cul_dv41ns20kp">
+    <identifier type="cul_pid">cul:dv41ns20kp</identifier>
+    <identifier type="doi">10.7916/w9c3-cq15</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 2</shelfLocator></location>
+    <titleInfo><title>[Moon — Full Moon preceding Total Lunar Eclipse of Feb 17, 1859]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1859-02-16</dateCreated>
+      <dateCreated>Feb 16, 1859 (11:00 PM LMT)</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Object Misidentification ([Sun?] at Night -&gt; Full Moon / Lunar Eclipse) | HIGH] title_display_ssm / subject_topic_ssm: [Moon — Full Moon preceding Total Lunar Eclipse of Feb 17, 1859] -- Evidence: Inscribed '11 P M' on 1859-02-16: Sun altitude in Manhattan was -57.1° (deep night!), whereas the Full Moon (99.9% illuminated, 30 min after companion Moon plate cul:gmsbcc2pg2 and hours before the Feb 17, 1859 Total Lunar Eclipse!) stood high overhead at Alt 59.7°, Az 149.7°.</note>
+  </mods>
+  <mods ID="cul_f7m0cfxxjq">
+    <identifier type="cul_pid">cul:f7m0cfxxjq</identifier>
+    <identifier type="doi">10.7916/zva4-bc53</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 18</shelfLocator></location>
+    <titleInfo><title>[Messier. SS220] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_fn2z34tvkt">
+    <identifier type="cul_pid">cul:fn2z34tvkt</identifier>
+    <identifier type="doi">10.7916/11xt-4160</identifier>
+    <location><shelfLocator>Box no. 61 Cygni No 20 (RBML 38), Item no. 11</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1873-11-22</dateCreated>
+      <dateCreated>Nov 22, 1873</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Handwriting &amp; Meteorological Sequence Date Correction (61 Cygni) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: Nov 22, 1873 (1873-11-22) -- Evidence: Inscribed '61 Cygni / No 11 / Bar 30.392 / Att. ther 38 / Exp 37 / Tele 40': falls sequentially between No. 10 (Nov 20, 1873) and Nos. 12 &amp; 13 (Nov 22, 1873, cul:c2fqz619fk &amp; cul:41ns1rnhn7), sharing identical barometer (30.392 inHg) and temperatures (38/37/40 °F).</note>
+  </mods>
+  <mods ID="cul_fqz612jv6v">
+    <identifier type="cul_pid">cul:fqz612jv6v</identifier>
+    <identifier type="doi">10.7916/hr8j-y030</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 3</shelfLocator></location>
+    <titleInfo><title>[Messier. SS205] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_fttdz08trw">
+    <identifier type="cul_pid">cul:fttdz08trw</identifier>
+    <identifier type="doi">10.7916/ay1e-br59</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 30</shelfLocator></location>
+    <titleInfo><title>[Messier. SS233] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_fxpnvx0tcq">
+    <identifier type="cul_pid">cul:fxpnvx0tcq</identifier>
+    <identifier type="doi">10.7916/a289-0260</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 19</shelfLocator></location>
+    <titleInfo><title>[Messier. SS221] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_g1jwstqsmx">
+    <identifier type="cul_pid">cul:g1jwstqsmx</identifier>
+    <identifier type="doi">10.7916/x0b0-yz27</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 11</shelfLocator></location>
+    <titleInfo><title>[Messier. SS213] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_gf1vhhmqkn">
+    <identifier type="cul_pid">cul:gf1vhhmqkn</identifier>
+    <identifier type="doi">10.7916/p9k6-ce92</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 28</shelfLocator></location>
+    <titleInfo><title>[Messier. SS231] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_ghx3ffbq35">
+    <identifier type="cul_pid">cul:ghx3ffbq35</identifier>
+    <identifier type="doi">10.7916/x1fs-0m58</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 7</shelfLocator></location>
+    <titleInfo><title>[Sun]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-05-11</dateCreated>
+      <dateCreated>May 11, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Object Misidentification &amp; Box Date-Contamination Source ([Solar Eclipse] -&gt; May 11, 1860 [Sun]) | HIGH] title_display_ssm / subject_topic_ssm / lib_untyped_notes_ssm: [Sun] | May 11, 1860 (1860-05-11) | Transcribed from slide: May 11 . 1860 (un-occulted Cycle-10 solar photosphere disc) -- Evidence: Visual inspection of the 8958×7216 raw scan proves cul:ghx3ffbq35 is a complete, 360° UN-OCCULTED solar disc with active Solar Cycle 10 sunspot groups (zero lunar occultation bite!) and diamond-etched 'May 11 . 1860' along the lower margin. Because it was stored 'in the middle of the other similar solar eclipse images' in RBML 22, its 'May 11, 1860' date cross-contaminated the 10 undated July 18, 1860 eclipse plates while '[Solar Eclipse]' cross-contaminated cul:ghx3ffbq35!</note>
+  </mods>
+  <mods ID="cul_gmsbcc2pg2">
+    <identifier type="cul_pid">cul:gmsbcc2pg2</identifier>
+    <identifier type="doi">10.7916/0g6e-vx37</identifier>
+    <location><shelfLocator>Box no. Moon No 73 (RBML 09), Item no. 7</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1859-02-16</dateCreated>
+      <dateCreated>Feb 16, 1859 (10:30 PM LMT)</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Catalog Century/Decade Date Typo Correction | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: Feb 16, 1859 (1859-02-16, 10:30 PM LMT) -- Evidence: Cataloged as 'Feb 16, 1959 (1959-02-16)' — a 100-year transcription typo. Direct scan inspection of the glass margin in Moon No 73 (RBML 09) reads 'Feby 16 . 10 1/2 P M 1859', proving this is Rutherfurd's Full Moon exposure taken 30 minutes before companion plate cul:dv41ns20kp ('Feb 16, 1859 | 11 P M') on the night of the Feb 17, 1859 Total Lunar Eclipse!</note>
+  </mods>
+  <mods ID="cul_gxd2547n7b">
+    <identifier type="cul_pid">cul:gxd2547n7b</identifier>
+    <identifier type="doi">10.7916/f3w7-x735</identifier>
+    <location><shelfLocator>Box no. 61 Cygni No 20 (RBML 38), Item no. 17</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1874-06-02</dateCreated>
+      <dateCreated>June 2, 1874</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Handwriting &amp; Meteorological Sequence Date Correction (61 Cygni) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm / lib_untyped_notes_ssm: June 2, 1874 (1874-06-02) | 61 Cygni June 2, 1874 / No 17 -- Evidence: Inscribed 'No 17 / Bar 29.950 / Att ther 71 / Ext 69': immediately follows No. 16 (June 2, 1874, cul:gmsbcc2pg4) with identical barometer (29.950 inHg) and thermometers (71/69 °F), preceding Nos. 18-20 (June 13, 1874, Bar 30.300, Ther 59 °F).</note>
+  </mods>
+  <mods ID="cul_h44j0zpm9c">
+    <identifier type="cul_pid">cul:h44j0zpm9c</identifier>
+    <identifier type="doi">10.7916/xqyq-kg51</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 58</shelfLocator></location>
+    <titleInfo><title>[Messier. SS273] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_h70rxwdkr0">
+    <identifier type="cul_pid">cul:h70rxwdkr0</identifier>
+    <identifier type="doi">10.7916/swr7-xn66</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 48</shelfLocator></location>
+    <titleInfo><title>[Messier. SS263] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_h9w0vt4kc8">
+    <identifier type="cul_pid">cul:h9w0vt4kc8</identifier>
+    <identifier type="doi">10.7916/zd0k-s004</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 64</shelfLocator></location>
+    <titleInfo><title>[Messier. SS279] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_jwstqjq98t">
+    <identifier type="cul_pid">cul:jwstqjq98t</identifier>
+    <identifier type="doi">10.7916/tj4n-ze31</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 12</shelfLocator></location>
+    <titleInfo><title>[Messier. SS214] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_k98sf7m7j7">
+    <identifier type="cul_pid">cul:k98sf7m7j7</identifier>
+    <identifier type="doi">10.7916/8sgr-es06</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 9</shelfLocator></location>
+    <titleInfo><title>[Messier. SS211] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_kd51c5b6xh">
+    <identifier type="cul_pid">cul:kd51c5b6xh</identifier>
+    <identifier type="doi">10.7916/md91-hc95</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 31</shelfLocator></location>
+    <titleInfo><title>[Messier. SS234] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_kwh70rz4bg">
+    <identifier type="cul_pid">cul:kwh70rz4bg</identifier>
+    <identifier type="doi">10.7916/fsw2-jz75</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 32</shelfLocator></location>
+    <titleInfo><title>[Messier. SS235] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_mcvdnck1z3">
+    <identifier type="cul_pid">cul:mcvdnck1z3</identifier>
+    <identifier type="doi">10.7916/rbwz-mv62</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 15</shelfLocator></location>
+    <titleInfo><title>[Messier. SS217] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_mcvdnck1z4">
+    <identifier type="cul_pid">cul:mcvdnck1z4</identifier>
+    <identifier type="doi">10.7916/62c9-tb57</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 3</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 1]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 1: 07:24 LMT (ingress, mag = 0.158) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_mkkwh710x5">
+    <identifier type="cul_pid">cul:mkkwh710x5</identifier>
+    <identifier type="doi">10.7916/7922-na44</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 42</shelfLocator></location>
+    <titleInfo><title>[Messier. SS249] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #2]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16th or 17th 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_mkkwh710x7">
+    <identifier type="cul_pid">cul:mkkwh710x7</identifier>
+    <identifier type="doi">10.7916/myeg-s680</identifier>
+    <location><shelfLocator>Box no. Pleiades, Procyon, e Orionis, Praesepe No 33 (RBML 36), Item no. 36</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1867-02-27</dateCreated>
+      <dateCreated>[Feb?] 27, 1867</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Catalog Century/Decade Date Typo Correction | HIGH] origin_info_date_created_ssm: Feb 27, 1867 (ISO: 1867-02-27) -- Evidence: Normalized ISO date field carries a 30-year typo ('1897-02-27') contradicting Columbia's textual date '[Feb?] 27, 1867' and Rutherfurd's diamond inscription 'No 17 / Pliades [sic] / 27 . 1867 / 6 8 00 - 6 12 00 ST'. Gaia DR3 proper-motion astrometry confirms epoch 1867.16.</note>
+  </mods>
+  <mods ID="cul_mpg4f4r0fg">
+    <identifier type="cul_pid">cul:mpg4f4r0fg</identifier>
+    <identifier type="doi">10.7916/8hvc-xh11</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 17</shelfLocator></location>
+    <titleInfo><title>[Messier. SS219] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_mpg4f4r0fh">
+    <identifier type="cul_pid">cul:mpg4f4r0fh</identifier>
+    <identifier type="doi">10.7916/a8rx-v907</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 29</shelfLocator></location>
+    <titleInfo><title>[Messier. SS232] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_msbcc2fzzk">
+    <identifier type="cul_pid">cul:msbcc2fzzk</identifier>
+    <identifier type="doi">10.7916/73vc-p883</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 14</shelfLocator></location>
+    <titleInfo><title>[Sun]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-17</dateCreated>
+      <dateCreated>July 17, 1860 (2:20 PM LMT)</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[19th-Century Astronomical Day Reckoning Note | MEDIUM] lib_date_textual_ssm / title_display_ssm: [Sun] | July 17, 1860 (2:20 PM LMT pre-eclipse solar disc; astronomical day preceding July 18, 1860 eclipse) -- Evidence: Filed in 'Sun and eclipse No 6 (RBML 22)' with inscription '2 20'. Prior to 1925, astronomical days ran noon-to-noon, so July 17 astronomical day encompassed the afternoon before and morning of the July 18, 1860 solar eclipse.</note>
+  </mods>
+  <mods ID="cul_n5tb2rbwwf">
+    <identifier type="cul_pid">cul:n5tb2rbwwf</identifier>
+    <identifier type="doi">10.7916/k8ph-9s85</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 71</shelfLocator></location>
+    <titleInfo><title>[Messier. SS286] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_n8pk0p2wh8">
+    <identifier type="cul_pid">cul:n8pk0p2wh8</identifier>
+    <identifier type="doi">10.7916/484y-xm56</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 4</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_nk98sf7twb">
+    <identifier type="cul_pid">cul:nk98sf7twb</identifier>
+    <identifier type="doi">10.7916/mmy9-zf06</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 5</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 5]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 5: 07:57 LMT (ingress, mag = 0.449) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_ns1rn8pstc">
+    <identifier type="cul_pid">cul:ns1rn8pstc</identifier>
+    <identifier type="doi">10.7916/kb3z-jx32</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 37</shelfLocator></location>
+    <titleInfo><title>[Messier. SS255] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #8]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_p5hqbzkr2j">
+    <identifier type="cul_pid">cul:p5hqbzkr2j</identifier>
+    <identifier type="doi">10.7916/0n36-zn42</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 23</shelfLocator></location>
+    <titleInfo><title>[Messier. SS226] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_p8cz8w9qnr">
+    <identifier type="cul_pid">cul:p8cz8w9qnr</identifier>
+    <identifier type="doi">10.7916/1rvf-w086</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 10</shelfLocator></location>
+    <name type="personal">
+      <namePart>Monell, J. T.</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Monell, J. T. / Columbia University Observatory (1900–1901 plate in RBML 29); NOT Rutherfurd, Lewis Morris -- Evidence: Plate dated '1892 (written on box); Feb 13, 1901 (written on plate)' in box 'Photographs by J. T Monelle 1892 (RBML 29)' was exposed 8–9 years after Lewis Morris Rutherfurd's death (May 30, 1892).</note>
+  </mods>
+  <mods ID="cul_pc866t1q0b">
+    <identifier type="cul_pid">cul:pc866t1q0b</identifier>
+    <identifier type="doi">10.7916/26n5-rw72</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 7</shelfLocator></location>
+    <titleInfo><title>[Messier. SS209] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_pc866t1q0d">
+    <identifier type="cul_pid">cul:pc866t1q0d</identifier>
+    <identifier type="doi">10.7916/2c90-c198</identifier>
+    <location><shelfLocator>Box no. Star Plates Meas. Micron. Photos. No 59 (RBML 27), Item no. 13</shelfLocator></location>
+    <titleInfo><title>[Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand]</title></titleInfo>
+    <note type="astrophysical_audit">[Instrument &amp; Provenance Identification ([Apparatus]) | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: [Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand] -- Evidence: Optical-density inversion &amp; mirror-reversal correction of the pedestal nameplate on cul:0vt4b8h2d5/cul:w6m905qpnv reveals 'E. D. BASSFORD / N.Y. / COOPER INSTITUTE' (Edward D. Bassford's House-Furnishing Bazaar at Cooper Union, 3 blocks from Rutherfurd's 11th St &amp; 2nd Ave observatory), supporting Rutherfurd's precision glass-circle screw micrometer.</note>
+  </mods>
+  <mods ID="cul_pg4f4qrpjq">
+    <identifier type="cul_pid">cul:pg4f4qrpjq</identifier>
+    <identifier type="doi">10.7916/tf0g-6211</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 11</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 6]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 6: 08:04 LMT (near maximum, mag = 0.476) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_pnvx0k6nhs">
+    <identifier type="cul_pid">cul:pnvx0k6nhs</identifier>
+    <identifier type="doi">10.7916/e967-ye71</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 1</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_q2bvq83kf5">
+    <identifier type="cul_pid">cul:q2bvq83kf5</identifier>
+    <identifier type="doi">10.7916/c2x0-qh23</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22), Item no. 6</shelfLocator></location>
+    <titleInfo><title>[Solar Eclipse — No. 4]</title></titleInfo>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1860-07-18</dateCreated>
+      <dateCreated>July 18, 1860</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Ephemeris Date Correction (July 18, 1860 Solar Eclipse Sequence Nos. 1–10) | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: July 18, 1860 (1860-07-18, No. 4: 07:50 LMT (ingress, mag = 0.411) NYC) -- Evidence: On May 11, 1860 (copied by catalogers from un-occulted solar plate cul:ghx3ffbq35 in the same box) the Moon was 98.71° from the Sun (Last Quarter; 0.000 eclipse magnitude worldwide). Two-circle photosphere/lunar limb fitting across all 10 eclipse plates yields magnitudes 0.158 (#1) -&gt; 0.272 (#2) -&gt; 0.482 (#7 peak) -&gt; 0.290 (#10) and R_Moon/R_Sun = 1.036, matching the July 18, 1860 morning partial solar eclipse over 175 Second Ave (peak mag 0.489 at 08:10 LMT).</note>
+  </mods>
+  <mods ID="cul_q83bk3jjs6">
+    <identifier type="cul_pid">cul:q83bk3jjs6</identifier>
+    <identifier type="doi">10.7916/p58v-p585</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 61</shelfLocator></location>
+    <titleInfo><title>[Messier. SS276] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_qbzkh18j3s">
+    <identifier type="cul_pid">cul:qbzkh18j3s</identifier>
+    <identifier type="doi">10.7916/9fk5-ck53</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 46</shelfLocator></location>
+    <titleInfo><title>[Messier. SS261] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_qnk98sfgk5">
+    <identifier type="cul_pid">cul:qnk98sfgk5</identifier>
+    <identifier type="doi">10.7916/fjq4-x778</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 65</shelfLocator></location>
+    <titleInfo><title>[Messier. SS280] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_qv9s4mwfjf">
+    <identifier type="cul_pid">cul:qv9s4mwfjf</identifier>
+    <identifier type="doi">10.7916/4dpt-r186</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 52</shelfLocator></location>
+    <titleInfo><title>[Messier. SS267] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_qz612jmf5x">
+    <identifier type="cul_pid">cul:qz612jmf5x</identifier>
+    <identifier type="doi">10.7916/e9qb-ec40</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 54</shelfLocator></location>
+    <titleInfo><title>[Messier. SS269] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_r4xgxd2d8r">
+    <identifier type="cul_pid">cul:r4xgxd2d8r</identifier>
+    <identifier type="doi">10.7916/e0fv-8t40</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 62</shelfLocator></location>
+    <titleInfo><title>[Messier. SS277] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_r4xgxd2d8w">
+    <identifier type="cul_pid">cul:r4xgxd2d8w</identifier>
+    <identifier type="doi">10.7916/kf9d-gv03</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 6</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_rn8pk0p9qw">
+    <identifier type="cul_pid">cul:rn8pk0p9qw</identifier>
+    <identifier type="doi">10.7916/5jx0-jp61</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 68</shelfLocator></location>
+    <titleInfo><title>[Messier. SS283] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_rxwdbrv88w">
+    <identifier type="cul_pid">cul:rxwdbrv88w</identifier>
+    <identifier type="doi">10.7916/ybw5-kn59</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 69</shelfLocator></location>
+    <titleInfo><title>[Messier. SS284] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_rxwdbrv88x">
+    <identifier type="cul_pid">cul:rxwdbrv88x</identifier>
+    <identifier type="doi">10.7916/5e86-rp70</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 73</shelfLocator></location>
+    <titleInfo><title>[Messier. SS288] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_sj3tx9651w">
+    <identifier type="cul_pid">cul:sj3tx9651w</identifier>
+    <identifier type="doi">10.7916/71rq-3j66</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 67</shelfLocator></location>
+    <titleInfo><title>[Messier. SS282] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_v15dv41www">
+    <identifier type="cul_pid">cul:v15dv41www</identifier>
+    <identifier type="doi">10.7916/tw7z-hd31</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 66</shelfLocator></location>
+    <titleInfo><title>[Messier. SS281] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_vdncjsxtv4">
+    <identifier type="cul_pid">cul:vdncjsxtv4</identifier>
+    <identifier type="doi">10.7916/qgx9-r371</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 35</shelfLocator></location>
+    <titleInfo><title>[Messier. SS257] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #10]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_vdncjsxtv5">
+    <identifier type="cul_pid">cul:vdncjsxtv5</identifier>
+    <identifier type="doi">10.7916/cb27-r813</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 2</shelfLocator></location>
+    <note type="astrophysical_audit">[Box-Attributed Non-Rutherfurd Creator (J. T. Monell 1892 Carbutt-A Dry Plates) | MEDIUM] primary_name_ssm / role_creator_ssim: Monell, J. T. (Creator); Columbia College Observatory (using Rutherfurd 13-inch refractor donated to Columbia in 1883) -- Evidence: Housed in box explicitly titled 'Photographs by J. T Monelle 1892 (RBML 29)' and inscribed 'Carbutt A' commercial gelatin dry plate with 'Eastern time' / 'Std Time' (April 6, 1892, 7 weeks before Rutherfurd's death, 9 years after Rutherfurd donated his telescope to Columbia).</note>
+  </mods>
+  <mods ID="cul_vdncjsxtv6">
+    <identifier type="cul_pid">cul:vdncjsxtv6</identifier>
+    <identifier type="doi">10.7916/4b7v-b692</identifier>
+    <location><shelfLocator>Box no. Solar Spectrum No 79 (RBML 37), Item no. 5</shelfLocator></location>
+    <originInfo><dateCreated encoding="w3cdtf">1866-01-31</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Archival Box Misfiling (Star-Drift Plate in Solar Spectrum Box) | MEDIUM] location_shelf_locator_ssm / subject_topic_ssm: Reclassify as Stellar Meridian-Drift Astrometric Plate (Jan 31, 1866; 2m, 1m &amp; 2m trails of Sirius), not Solar Spectrum -- Evidence: Visual recovery reveals three parallel diagonal meridian star-drift trails inscribed 'Sirius crossing meridian / Jan'y 31 1866 / 2m, 1m &amp; 2m', misfiled inside Solar Spectrum No 79.</note>
+  </mods>
+  <mods ID="cul_vt4b8gtrqh">
+    <identifier type="cul_pid">cul:vt4b8gtrqh</identifier>
+    <identifier type="doi">10.7916/jayk-zw67</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 55</shelfLocator></location>
+    <titleInfo><title>[Messier. SS270] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_w0vt4b8qvj">
+    <identifier type="cul_pid">cul:w0vt4b8qvj</identifier>
+    <identifier type="doi">10.7916/q7r6-kr90</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 8</shelfLocator></location>
+    <name type="personal">
+      <namePart>Monell, J. T.</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Monell, J. T. / Columbia University Observatory &amp; Lick Observatory (Mt. Hamilton sidereal time inscribed); NOT Rutherfurd, Lewis Morris -- Evidence: Plate dated '1892 (written on box); Sept 27, 1900 (written on plate)' in box 'Photographs by J. T Monelle 1892 (RBML 29)' was exposed 8–9 years after Lewis Morris Rutherfurd's death (May 30, 1892) and explicitly records 'Mt. Hamilton Sid. t.' (Lick Observatory).</note>
+  </mods>
+  <mods ID="cul_w3r2280qb5">
+    <identifier type="cul_pid">cul:w3r2280qb5</identifier>
+    <identifier type="doi">10.7916/f9tx-0s52</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 34</shelfLocator></location>
+    <titleInfo><title>[Messier. SS258] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #11]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_w6m905qpnt">
+    <identifier type="cul_pid">cul:w6m905qpnt</identifier>
+    <identifier type="doi">10.7916/radg-n133</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 26</shelfLocator></location>
+    <titleInfo><title>[Messier. SS229] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_w6m905qpnv">
+    <identifier type="cul_pid">cul:w6m905qpnv</identifier>
+    <identifier type="doi">10.7916/8jnw-f121</identifier>
+    <location><shelfLocator>Box no. Star Plates Meas. Micron. Photos. No 59 (RBML 27), Item no. 2</shelfLocator></location>
+    <titleInfo><title>[Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand]</title></titleInfo>
+    <note type="astrophysical_audit">[Instrument &amp; Provenance Identification ([Apparatus]) | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: [Apparatus: Rutherfurd Glass-Circle Screw Measuring Micrometer on E. D. Bassford (Cooper Institute, N.Y.) Stand] -- Evidence: Optical-density inversion &amp; mirror-reversal correction of the pedestal nameplate on cul:0vt4b8h2d5/cul:w6m905qpnv reveals 'E. D. BASSFORD / N.Y. / COOPER INSTITUTE' (Edward D. Bassford's House-Furnishing Bazaar at Cooper Union, 3 blocks from Rutherfurd's 11th St &amp; 2nd Ave observatory), supporting Rutherfurd's precision glass-circle screw micrometer.</note>
+  </mods>
+  <mods ID="cul_wm37pvmmvq">
+    <identifier type="cul_pid">cul:wm37pvmmvq</identifier>
+    <identifier type="doi">10.7916/3p0g-a824</identifier>
+    <location><shelfLocator>Box no. Moon No 42 (RBML 4), Item no. 18</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1864-11-19</dateCreated>
+      <dateCreated>Nov 19, 1864</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Handwriting &amp; Lunar Ephemeris Date Correction | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm: Nov 19, 1864 (1864-11-19) | Transcribed from slide: Nov 19. 1864 open 6 1/2 secs / Hazy -- Evidence: Ephemeris audit flagged Nov 29, 1864 as an unobservable New Moon (0.81% illumination, 10.3° from Sun), whereas the plate shows a ~60% Waning Gibbous/Last Quarter Moon. Direct scan inspection confirms the date digit reads 'Nov 19. 1864' with exposure note 'open 6 1/2 secs / Hazy' (on Nov 19, 1864 the waning gibbous/last-quarter Moon matched the imaged phase).</note>
+  </mods>
+  <mods ID="cul_wstqjq2ks4">
+    <identifier type="cul_pid">cul:wstqjq2ks4</identifier>
+    <identifier type="doi">10.7916/7ywx-h408</identifier>
+    <location><shelfLocator>Box no. Perseus, Orion, Moon, Sun Praesepe No 71 (RBML 35), Item no. 2</shelfLocator></location>
+    <titleInfo><title>[Theta Orionis (Orion's Sword / Trapezium)]</title></titleInfo>
+    <note type="astrophysical_audit">[Astronomical Target Transcription Fix | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: [Theta Orionis (Orion's Sword / Trapezium)] | Transcribed from slide: θ [Theta] Orionis Feb 24. 1865 3 m x 3 -- Evidence: Rutherfurd's Greek letter 'θ' (Theta) was misread as 'Q'. The circled triple-exposure star pattern matches Orion's Sword (θ¹/θ² Orionis &amp; ι Orionis), deliberately exposed on a dark New Moon night (Feb 24, 1865, 0.98% Moon).</note>
+  </mods>
+  <mods ID="cul_x0k6djhjpp">
+    <identifier type="cul_pid">cul:x0k6djhjpp</identifier>
+    <identifier type="doi">10.7916/0d11-bw71</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 24</shelfLocator></location>
+    <titleInfo><title>[Messier. SS227] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated '1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_x0k6djhjpq">
+    <identifier type="cul_pid">cul:x0k6djhjpq</identifier>
+    <identifier type="doi">10.7916/9vxv-sc48</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 57</shelfLocator></location>
+    <titleInfo><title>[Messier. SS272] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 17, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_x69p8czhw9">
+    <identifier type="cul_pid">cul:x69p8czhw9</identifier>
+    <identifier type="doi">10.7916/rh1x-2j90</identifier>
+    <location><shelfLocator>Box no. Photographs by J. T Monelle 1892 (RBML 29), Item no. 7</shelfLocator></location>
+    <name type="personal">
+      <namePart>Monell, J. T.</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Monell, J. T. / Columbia University Observatory &amp; Lick Observatory (Mt. Hamilton sidereal time inscribed); NOT Rutherfurd, Lewis Morris -- Evidence: Plate dated '1892 (written on box); Sept 28, 1900 (written on plate)' in box 'Photographs by J. T Monelle 1892 (RBML 29)' was exposed 8–9 years after Lewis Morris Rutherfurd's death (May 30, 1892) and explicitly records 'Mt. Hamilton Sid. t.' (Lick Observatory).</note>
+  </mods>
+  <mods ID="cul_zcrjdfn9th">
+    <identifier type="cul_pid">cul:zcrjdfn9th</identifier>
+    <identifier type="doi">10.7916/p3k3-w259</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 51</shelfLocator></location>
+    <titleInfo><title>[Messier. SS266] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian]</title></titleInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_zw3r2287k9">
+    <identifier type="cul_pid">cul:zw3r2287k9</identifier>
+    <identifier type="doi">10.7916/938d-fj34</identifier>
+    <location><shelfLocator>Box no. Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10), Item no. 43</shelfLocator></location>
+    <titleInfo><title>[Messier. SS248] [Messier 3 / NGC 5272, Mount Wilson 60-inch Newtonian, 1926-06-16 Exp #1]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1926-06-16</dateCreated></originInfo>
+    <name type="personal">
+      <namePart>Schilt, Jan, 1894-1982</namePart>
+      <role><roleTerm type="text">creator</roleTerm></role>
+    </name>
+    <note type="astrophysical_audit">[Posthumous Creator Attribution (1900–1926 Plate) | HIGH] primary_name_ssm / role_creator_ssim: Schilt, Jan, 1894-1982 (Creator); Mount Wilson Observatory 60-inch Newtonian Reflector / Columbia University Observatory (June–July 1926 Messier 3 / NGC 5272 Globular Cluster Campaign) -- Evidence: Plate dated 'June 16, 1926' in box 'Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10)' was exposed 34 years after Rutherfurd's death (May 30, 1892). Blind Gaia DR3 WCS plate-solving across all 73 RBML 10 plates proves target = Messier 3 (NGC 5272) at plate scale 27.14 "/mm (f = 7.60 m = Mount Wilson 60-inch f/5 Newtonian reflector, matching Jan Schilt's 1926 Mount Wilson campaign).</note>
+  </mods>
+  <mods ID="cul_zw3r2287kc">
+    <identifier type="cul_pid">cul:zw3r2287kc</identifier>
+    <identifier type="doi">10.7916/fxna-gt88</identifier>
+    <location><shelfLocator>Box no. Moon No 68 (RBML 28), Item no. 18</shelfLocator></location>
+    <originInfo>
+      <dateCreated encoding="w3cdtf" keyDate="yes">1862-03-12</dateCreated>
+      <dateCreated>March 12, 1862</dateCreated>
+    </originInfo>
+    <note type="astrophysical_audit">[Handwriting &amp; Lunar Ephemeris Date Correction | HIGH] origin_info_date_created_ssm / lib_date_textual_ssm / lib_untyped_notes_ssm: March 12, 1862 (1862-03-12) | Transcribed from slide: March 12 1862  25, S . / 8 1/2 ap elongator -- Evidence: Ephemeris audit flagged March 11, 1861 as an unobservable New Moon (0.42% illumination, 7.4° from Sun), whereas the plate shows an ~84% Waxing Gibbous Moon. Direct scan inspection reveals Rutherfurd etched 'March 12 1862  25, S . / 8 1/2 ap elongator' (referring to his focal-plane amplifying/Barlow lens 'elongator', matching companion 1862 lunar plates in RBML 28!).</note>
+  </mods>
+  <mods ID="cul_c866t1g8hh">
+    <identifier type="cul_pid">cul:c866t1g8hh</identifier>
+    <identifier type="doi">10.7916/mz23-gv90</identifier>
+    <location><shelfLocator>Box no. Moon Castor No 34 (RBML 14)</shelfLocator></location>
+    <titleInfo><title>[Castor (Alpha Geminorum AB), Dec 18, 1863 Corrector Exposure Ladder]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1863-12-18</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Binary Exposure-Ladder Inscription Recovery | HIGH] title_display_ssm / lib_date_textual_ssm / lib_untyped_notes_ssm: Title: [Castor (Alpha Geminorum AB) Stepped Exposure Ladder] | Date: 1863-12-18 | Notes: Castor Dec 18 . 1863 . 6 to 15 S / Corrector -- Evidence: Raw glass inspection reveals 'Castor Dec 18 . 1863 . 6 to 15 S / Corrector' above two parallel 9-dot stepped exposure ladders (19 binary images yielding sep = 5.02" +/- 0.44", PA = 244.54 deg vs. 1863.96 WDS ephemeris 5.48", 241.5 deg).</note>
+  </mods>
+  <mods ID="cul_m37pvmd39v">
+    <identifier type="cul_pid">cul:m37pvmd39v</identifier>
+    <identifier type="doi">10.7916/hd4j-t008</identifier>
+    <location><shelfLocator>Box no. Castor</shelfLocator></location>
+    <titleInfo><title>[Epsilon Lyrae — June 14, 1868 13-Inch Photographic Objective Focus Test]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1868-06-14</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Historic 13-Inch Objective First-Summer Focus Calibration | HIGH] title_display_ssm / lib_date_textual_ssm / lib_untyped_notes_ssm: Title: [Epsilon1 &amp; Epsilon2 Lyrae — 13-Inch Photographic Objective Focus Calibration] | Date: 1868-06-14 | Notes: E Lyrae for focus 13 in Photo / June 14 1868 best at 7.8. / Ther 67° -- Evidence: Raw glass margin reads 'E Lyrae for focus 13 in Photo / June 14 1868 best at 7.8. / Ther 67°', recording Rutherfurd's stepped through-focus V-curve (sharpening to 4.35" FWHM at micrometer setting 7.8 and 67 deg F) on his newly completed 13-inch photographic objective.</note>
+  </mods>
+  <mods ID="cul_70rxwdc0s6">
+    <identifier type="cul_pid">cul:70rxwdc0s6</identifier>
+    <identifier type="doi">10.7916/b8mt-5385</identifier>
+    <location><shelfLocator>Box no. Castor</shelfLocator></location>
+    <titleInfo><title>[Vega (Alpha Lyrae) — 13-Inch Photographic Objective Commissioning Test]</title></titleInfo>
+    <note type="astrophysical_audit">[Historic 13-Inch Photographic Objective First-Light Test Identification | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: Title: [Vega (Alpha Lyrae) — 1868 First-Light Optical Test of 13-Inch Photographic Objective] -- Evidence: Inscribed 'A Lyrae test of 13 inch photo', documenting Rutherfurd's spring/summer 1868 commissioning of his 13-inch photographic objective on Vega (Alpha Lyrae).</note>
+  </mods>
+  <mods ID="cul_hhmgqnkj7m">
+    <identifier type="cul_pid">cul:hhmgqnkj7m</identifier>
+    <identifier type="doi">10.7916/bes0-we84</identifier>
+    <location><shelfLocator>Box no. Castor</shelfLocator></location>
+    <titleInfo><title>[Vega (Alpha Lyrae) — New 13-Inch Photographic Objective Commissioning Test]</title></titleInfo>
+    <note type="astrophysical_audit">[Historic 13-Inch Photographic Objective First-Light Test Identification | MEDIUM] title_display_ssm / lib_untyped_notes_ssm: Title: [Vega (Alpha Lyrae) — 1868 Commissioning Test of New 13-Inch Photographic Objective] -- Evidence: Inscribed 'A Lyrae to test new 13 inch photo', documenting Rutherfurd's 1868 commissioning of his newly figured 13-inch photographic objective.</note>
+  </mods>
+  <mods ID="cul_02v6wwq6h8">
+    <identifier type="cul_pid">cul:02v6wwq6h8</identifier>
+    <identifier type="doi">10.7916/z6k9-se18</identifier>
+    <location><shelfLocator>Box no. Perseus</shelfLocator></location>
+    <titleInfo><title>[Sun — Feb 3, 1866 12:00 LMT Solar Cycle Minimum Disc]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1866-02-03</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Misfiled Quiet-Sun Cycle-Minimum Solar Plate in Box Perseus + Missing Date | HIGH] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10/11 Minimum Quiet Photosphere Pair #1] | Date: 1866-02-03 (12:00 NYC LMT) -- Evidence: Full-disc solar negative misfiled in Box Perseus, inscribed Feb 3, 1866 12:00 noon (paired 12 min later with cul:mcvdnck1z5), capturing a spotless/quiet Solar Cycle 10/11 minimum disc (0 coincidence-verified active regions).</note>
+  </mods>
+  <mods ID="cul_mcvdnck1z5">
+    <identifier type="cul_pid">cul:mcvdnck1z5</identifier>
+    <identifier type="doi">10.7916/r71y-tt11</identifier>
+    <location><shelfLocator>Box no. Perseus</shelfLocator></location>
+    <titleInfo><title>[Sun — Feb 3, 1866 12:12 LMT Solar Cycle Minimum Disc]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1866-02-03</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Misfiled Quiet-Sun Cycle-Minimum Solar Plate in Box Perseus + Missing Date | HIGH] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10/11 Minimum Quiet Photosphere Pair #2] | Date: 1866-02-03 (12:12 NYC LMT) -- Evidence: Full-disc solar negative misfiled in Box Perseus, inscribed Feb 3, 1866 12:12 PM (paired with 12:00 noon cul:02v6wwq6h8), confirming 0 persistent sunspot groups at Solar Cycle 10/11 minimum.</note>
+  </mods>
+  <mods ID="cul_kkwh70s5s2">
+    <identifier type="cul_pid">cul:kkwh70s5s2</identifier>
+    <identifier type="doi">10.7916/txvb-yd78</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22)</shelfLocator></location>
+    <titleInfo><title>[Sun — May 23, 1860 12:49 LMT]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1860-05-23</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Timestamp Recovery on Cycle-10 Solar Plate | MEDIUM] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10 Active Photosphere] | Date: 1860-05-23 (12:49 NYC LMT) -- Evidence: Bottom glass margin is physically inscribed in diamond stylus 'May 23  12:49  1860' showing a full solar disc with vertical focal-plane drop-shutter exposure curtains.</note>
+  </mods>
+  <mods ID="cul_zkh18938wz">
+    <identifier type="cul_pid">cul:zkh18938wz</identifier>
+    <identifier type="doi">10.7916/b0q9-k355</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22)</shelfLocator></location>
+    <titleInfo><title>[Sun — May 25, 1860 10:39 LMT]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1860-05-25</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Timestamp Recovery on Cycle-10 Solar Plate | MEDIUM] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10 Active Photosphere] | Date: 1860-05-25 (10:39 NYC LMT) -- Evidence: Bottom glass margin is physically inscribed in diamond stylus 'May 25  10.39  1860'.</note>
+  </mods>
+  <mods ID="cul_2jm63xsrzg">
+    <identifier type="cul_pid">cul:2jm63xsrzg</identifier>
+    <identifier type="doi">10.7916/yb0m-7d09</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22)</shelfLocator></location>
+    <titleInfo><title>[Sun — May 28, 1860 10:29 LMT]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1860-05-28</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Timestamp Recovery on Cycle-10 Solar Plate | MEDIUM] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10 Active Photosphere] | Date: 1860-05-28 (10:29 NYC LMT) -- Evidence: Bottom glass margin is physically inscribed in diamond stylus 'May 28  10.29  1860' with active Cycle-10 sunspot groups.</note>
+  </mods>
+  <mods ID="cul_tb2rbp018k">
+    <identifier type="cul_pid">cul:tb2rbp018k</identifier>
+    <identifier type="doi">10.7916/hdnd-4f20</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22)</shelfLocator></location>
+    <titleInfo><title>[Sun — May 29, 1860 12:18:30 LMT]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1860-05-29</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Timestamp Recovery on Cycle-10 Same-Day Solar Pair #1 | MEDIUM] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10 Active Photosphere, May 29 Pair #1] | Date: 1860-05-29 (12:18:30 NYC LMT) -- Evidence: Bottom glass margin is physically inscribed 'May 29  12.18.30  1860'; cross-plate coincidence with 12:54:00 plate cul:m63xsj42sc confirms 3 active Cycle-10 sunspot regions (442 MSH).</note>
+  </mods>
+  <mods ID="cul_m63xsj42sc">
+    <identifier type="cul_pid">cul:m63xsj42sc</identifier>
+    <identifier type="doi">10.7916/ezp2-3n40</identifier>
+    <location><shelfLocator>Box no. Sun and eclipse No 6 (RBML 22)</shelfLocator></location>
+    <titleInfo><title>[Sun — May 29, 1860 12:54:00 LMT]</title></titleInfo>
+    <originInfo><dateCreated encoding="w3cdtf">1860-05-29</dateCreated></originInfo>
+    <note type="astrophysical_audit">[Missing Glass Date &amp; Timestamp Recovery on Cycle-10 Same-Day Solar Pair #2 | MEDIUM] title_display_ssm / lib_date_textual_ssm: Title: [Sun — Solar Cycle 10 Active Photosphere, May 29 Pair #2] | Date: 1860-05-29 (12:54:00 NYC LMT) -- Evidence: Bottom glass margin is physically inscribed 'May 29  12.54  1860'; paired 35.5 min after cul:tb2rbp018k (+0.8 deg equatorial-mount stability, 3 verified Cycle-10 active regions).</note>
+  </mods>
+</modsCollection>

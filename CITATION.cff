@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these calibrated products, archival errata, or scripts, please cite both this repository and Columbia University RBML."
+title: "Bit-Conserving Recovery, Turnkey Calibration, and Century-Scale Astrophysics from the 1858–1926 Columbia RBML Rutherfurd Glass-Plate Archive"
+authors:
+  - family-names: "Clift-Reaves"
+    given-names: "D."
+version: "2.0.0"
+date-released: "2026-12-31"
+url: "https://github.com/dcliftreaves/rutherfurd-astrophotography-recovery"
+license: "MIT"

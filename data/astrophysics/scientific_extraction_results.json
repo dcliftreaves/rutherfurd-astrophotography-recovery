@@ -1,0 +1,448 @@
+{
+  "spectroscopy_summary_16_plates": [
+    {
+      "id": "cul:98sf7m0mbt",
+      "shelf_box": "Solar spectrum No 53 (RBML 5)",
+      "physical_extent": "70mm x 80mm",
+      "inscribed_notes": "Transcribed from slide: H / F / b / D",
+      "dispersion_axis": "vertical",
+      "spectral_pixels": 3132,
+      "slit_tilt_deg": 0.145,
+      "continuum_snr": 224.2,
+      "fraunhofer_line_count": 139,
+      "instrumental_fwhm_px": 2.52,
+      "usable": true
+    },
+    {
+      "id": "cul:r4xgxd2d8z",
+      "role": "Handwritten wavelength key overlay plate for Box RBML 5 (Purple / Blue / F / b / E / D)",
+      "is_annotation_overlay": true,
+      "usable": true
+    },
+    {
+      "id": "cul:00000006wq",
+      "shelf_box": "Solar Spectrum No 45 (RBML 25)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: [measurement marks] / 13 / [illegible] / F",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 2162,
+      "slit_tilt_deg": -1.184,
+      "continuum_snr": 111.3,
+      "fraunhofer_line_count": 153,
+      "instrumental_fwhm_px": 3.04,
+      "usable": true
+    },
+    {
+      "id": "cul:qv9s4mwfjh",
+      "shelf_box": "Solar Spectrum No 45 (RBML 25)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: 12x / F",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1926,
+      "slit_tilt_deg": -0.585,
+      "continuum_snr": 71.6,
+      "fraunhofer_line_count": 148,
+      "instrumental_fwhm_px": 2.67,
+      "usable": true
+    },
+    {
+      "id": "cul:dv41ns20kr",
+      "shelf_box": "Solar Spectrum No 45 (RBML 25)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: [measurement marks] G / 3x",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1740,
+      "slit_tilt_deg": -1.023,
+      "continuum_snr": 39.5,
+      "fraunhofer_line_count": 150,
+      "instrumental_fwhm_px": 2.58,
+      "usable": true
+    },
+    {
+      "id": "cul:g4f4qrfs2g",
+      "shelf_box": "Solar Spectrum",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: 6 / [illegible] H [symbol] G",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 3432,
+      "slit_tilt_deg": -0.932,
+      "continuum_snr": 70.6,
+      "fraunhofer_line_count": 226,
+      "instrumental_fwhm_px": 3.21,
+      "usable": true
+    },
+    {
+      "id": "cul:6djh9w13rd",
+      "shelf_box": "Solar Spectrum",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: G / 3",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 2941,
+      "slit_tilt_deg": -0.86,
+      "continuum_snr": 48.4,
+      "fraunhofer_line_count": 222,
+      "instrumental_fwhm_px": 2.94,
+      "usable": true
+    },
+    {
+      "id": "cul:vmcvdncsnd",
+      "shelf_box": "Spectra Negatives Covered (RBML 12)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: E / 15 x [measurement marks]",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1819,
+      "slit_tilt_deg": 0.436,
+      "continuum_snr": 73.2,
+      "fraunhofer_line_count": 138,
+      "instrumental_fwhm_px": 2.84,
+      "usable": true
+    },
+    {
+      "id": "cul:02v6wwq6h4",
+      "shelf_box": "Spectra Negatives Covered (RBML 12)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: 12 / p / [measurement marks]",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1791,
+      "slit_tilt_deg": 2.57,
+      "continuum_snr": 98.0,
+      "fraunhofer_line_count": 128,
+      "instrumental_fwhm_px": 3.28,
+      "usable": true
+    },
+    {
+      "id": "cul:63xsj3v57q",
+      "shelf_box": "Solar Spectrum No 80 (RBML 23)",
+      "physical_extent": "108mm x 140mm",
+      "inscribed_notes": "Transcribed from slide: [prominent] No 7 [measurement marks] 10 11 12 13",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1525,
+      "slit_tilt_deg": -4.635,
+      "continuum_snr": 79.8,
+      "fraunhofer_line_count": 99,
+      "instrumental_fwhm_px": 2.3,
+      "usable": true
+    },
+    {
+      "id": "cul:rfj6q57bk8",
+      "shelf_box": "Solar Spectrum No 80 (RBML 23)",
+      "physical_extent": "108mm x 140mm",
+      "inscribed_notes": "Transcribed from slide: No 1 / No 2 / F / +",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1643,
+      "slit_tilt_deg": 1.809,
+      "continuum_snr": 96.1,
+      "fraunhofer_line_count": 127,
+      "instrumental_fwhm_px": 2.75,
+      "usable": true
+    },
+    {
+      "id": "cul:n5tb2rbwwj",
+      "shelf_box": "Solar Spectrum No 79 (RBML 37)",
+      "physical_extent": "108mm x 140mm",
+      "inscribed_notes": "Transcribed from slide: [illegible] / F / red / [measurement marks]",
+      "dispersion_axis": "vertical",
+      "spectral_pixels": 1245,
+      "slit_tilt_deg": -0.69,
+      "continuum_snr": 68.2,
+      "fraunhofer_line_count": 78,
+      "instrumental_fwhm_px": 2.52,
+      "usable": true
+    },
+    {
+      "id": "cul:sxksn033dj",
+      "shelf_box": "Solar Spectrum No 78 (RBML 26)",
+      "physical_extent": "80mm x 108mm",
+      "inscribed_notes": "Transcribed from slide: G / [measurement marks]",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 1159,
+      "slit_tilt_deg": -1.937,
+      "continuum_snr": 56.5,
+      "fraunhofer_line_count": 75,
+      "instrumental_fwhm_px": 3.43,
+      "usable": true
+    },
+    {
+      "id": "cul:p5hqbzkr2h",
+      "shelf_box": "Spectra No 75 (RBML 08)",
+      "physical_extent": "80-82mm x 106-110mm",
+      "inscribed_notes": "Transcribed from slide: G",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 3101,
+      "slit_tilt_deg": -1.201,
+      "continuum_snr": 169.2,
+      "fraunhofer_line_count": 139,
+      "instrumental_fwhm_px": 5.07,
+      "usable": true
+    },
+    {
+      "id": "cul:1g1jwstzgx",
+      "shelf_box": "Solar Spectrum No 34 (RBML 6)",
+      "physical_extent": "107mm x 138mm",
+      "inscribed_notes": "Transcribed from slide: 2",
+      "dispersion_axis": "horizontal",
+      "spectral_pixels": 5073,
+      "slit_tilt_deg": 0.82,
+      "continuum_snr": 168.2,
+      "fraunhofer_line_count": 168,
+      "instrumental_fwhm_px": 7.4,
+      "usable": true
+    },
+    {
+      "id": "cul:47d7wm3gn9",
+      "shelf_box": "Solar Spectrum No 91 (RBML 30)",
+      "physical_extent": "165mmx 215mm",
+      "inscribed_notes": "Transcribed from slide: R / v / 1",
+      "dispersion_axis": "vertical",
+      "spectral_pixels": 1239,
+      "slit_tilt_deg": -0.126,
+      "continuum_snr": 147.7,
+      "fraunhofer_line_count": 48,
+      "instrumental_fwhm_px": 3.68,
+      "usable": true
+    }
+  ],
+  "wavelength_calibration_benchmark": {
+    "benchmark_plate": "cul:00000006wq",
+    "archival_decipherment": "Catalog listed Rutherfurd's middle inscription as '[illegible]'; visual & spectroscopic calibration proves it reads \"'Iron\" pointing directly to the solar Fe I 4920.51 / 4918.99 \u00c5 doublet beside \"'F\" (H-beta 4861.33 \u00c5)!",
+    "wavelength_span_angstrom": [
+      4842.3,
+      4993.4
+    ],
+    "dispersion_angstrom_per_pixel": 0.0699,
+    "instrumental_fwhm_angstrom": 0.213,
+    "resolving_power_R": 22999.0,
+    "wavelength_solution_rms_angstrom": 0.427,
+    "matched_solar_lines": [
+      [
+        "F (H-beta 4861.33 \u00c5)",
+        486.133,
+        1888.52
+      ],
+      [
+        "Fe I 4871.32 \u00c5",
+        487.132,
+        1735.97
+      ],
+      [
+        "Fe I 4872.14 \u00c5",
+        487.214,
+        1735.97
+      ],
+      [
+        "Fe I 4878.22 \u00c5",
+        487.822,
+        1638.61
+      ],
+      [
+        "Fe I 4890.76 \u00c5",
+        489.076,
+        1448.53
+      ],
+      [
+        "Fe I 4891.50 \u00c5",
+        489.15,
+        1448.53
+      ],
+      [
+        "Fe I 4918.99 \u00c5",
+        491.899,
+        1059.03
+      ],
+      [
+        "Fe I 4920.51 \u00c5 ('Iron')",
+        492.051,
+        1034.4
+      ],
+      [
+        "Fe I/Ba II 4934.08 \u00c5",
+        493.408,
+        850.19
+      ],
+      [
+        "Fe I 4957.60 \u00c5",
+        495.76,
+        500.39
+      ]
+    ],
+    "h_beta_equivalent_width_hd_recovered_A": 1.304,
+    "h_beta_equivalent_width_naive_raw_A": 0.915,
+    "modern_solar_atlas_h_beta_window_ew_A": 3.52,
+    "master_plate_47d7wm3gn9_lines": 48,
+    "no34_plate_1g1jwstzgx_lines": 168
+  },
+  "solar_eclipse_1860_forensic_solution": [
+    {
+      "id": "cul:mcvdnck1z4",
+      "inscribed_notes": "Transcribed from slide: No 1 No 1",
+      "catalog_date_erroneous": "May 11, 1860",
+      "measured_eclipse_magnitude": 0.158,
+      "measured_area_obscuration_pct": 7.14,
+      "measured_moon_to_sun_radius_ratio": 1.036,
+      "solar_disc_diameter_on_plate_mm": 91.49
+    },
+    {
+      "id": "cul:q2bvq83kf5",
+      "inscribed_notes": "Transcribed from slide: no. 4",
+      "catalog_date_erroneous": "May 11, 1860",
+      "measured_eclipse_magnitude": 0.411,
+      "measured_area_obscuration_pct": 29.42,
+      "measured_moon_to_sun_radius_ratio": 1.031,
+      "solar_disc_diameter_on_plate_mm": 93.06
+    },
+    {
+      "id": "cul:4mw6m90dkt",
+      "inscribed_notes": "Transcribed from slide: no. 7",
+      "catalog_date_erroneous": "May 11, 1860",
+      "measured_eclipse_magnitude": 0.482,
+      "measured_area_obscuration_pct": 37.19,
+      "measured_moon_to_sun_radius_ratio": 1.045,
+      "solar_disc_diameter_on_plate_mm": 92.37
+    },
+    {
+      "id": "cul:2v6wwpzqhx",
+      "inscribed_notes": "Transcribed from slide: no. 10",
+      "catalog_date_erroneous": "May 11, 1860",
+      "measured_eclipse_magnitude": 0.29,
+      "measured_area_obscuration_pct": 17.8,
+      "measured_moon_to_sun_radius_ratio": 1.027,
+      "solar_disc_diameter_on_plate_mm": 92.67
+    }
+  ],
+  "astrometry_pleiades_and_61cygni": {
+    "pleiades_plate": "cul:b2rbnzsgck (March 10, 1866, 4m double-exposure, ST 06:27:45)",
+    "detected_double_exposure_star_pairs": 9,
+    "double_exposure_offset_px": [
+      -1.21,
+      130.32
+    ],
+    "double_exposure_offset_arcsec": 162.97,
+    "matched_named_pleiades_members": 8,
+    "measured_plate_scale_arcsec_per_px": 1.2505,
+    "measured_plate_scale_arcsec_per_mm": 53.78,
+    "nominal_1865_11_25_inch_fitz_scale_arcsec_per_mm": 48.34,
+    "derived_effective_focal_length_mm": 3835.7,
+    "derived_effective_focal_length_feet": 12.58,
+    "tan_wcs_astrometric_rms_arcsec": 0.361,
+    "pleiades_160_8yr_cluster_drift_arcsec": 7.68,
+    "matched_stars_table": [
+      {
+        "star": "Alcyone (\u03b7 Tau)",
+        "B_mag": 2.78,
+        "plate_x_px": 2397.31,
+        "plate_y_px": 2816.24,
+        "wcs_residual_arcsec": 0.242,
+        "proper_motion_1866_to_2026_arcsec": 7.68
+      },
+      {
+        "star": "Atlas (27 Tau)",
+        "B_mag": 3.54,
+        "plate_x_px": 2547.5,
+        "plate_y_px": 1714.31,
+        "wcs_residual_arcsec": 0.222,
+        "proper_motion_1866_to_2026_arcsec": 7.66
+      },
+      {
+        "star": "Electra (17 Tau)",
+        "B_mag": 3.6,
+        "plate_x_px": 2364.74,
+        "plate_y_px": 4530.28,
+        "wcs_residual_arcsec": 0.339,
+        "proper_motion_1866_to_2026_arcsec": 8.09
+      },
+      {
+        "star": "Maia (20 Tau)",
+        "B_mag": 3.8,
+        "plate_x_px": 1636.4,
+        "plate_y_px": 3901.13,
+        "wcs_residual_arcsec": 0.395,
+        "proper_motion_1866_to_2026_arcsec": 8.13
+      },
+      {
+        "star": "Merope (23 Tau)",
+        "B_mag": 4.12,
+        "plate_x_px": 2845.75,
+        "plate_y_px": 3579.24,
+        "wcs_residual_arcsec": 0.368,
+        "proper_motion_1866_to_2026_arcsec": 7.79
+      },
+      {
+        "star": "Taygeta (19 Tau)",
+        "B_mag": 4.19,
+        "plate_x_px": 1347.19,
+        "plate_y_px": 4304.87,
+        "wcs_residual_arcsec": 0.5,
+        "proper_motion_1866_to_2026_arcsec": 7.33
+      },
+      {
+        "star": "Pleione (28 Tau)",
+        "B_mag": 5.01,
+        "plate_x_px": 2307.66,
+        "plate_y_px": 1698.38,
+        "wcs_residual_arcsec": 0.329,
+        "proper_motion_1866_to_2026_arcsec": 8.14
+      },
+      {
+        "star": "Celaeno (16 Tau)",
+        "B_mag": 5.42,
+        "plate_x_px": 1857.31,
+        "plate_y_px": 4573.77,
+        "wcs_residual_arcsec": 0.413,
+        "proper_motion_1866_to_2026_arcsec": 8.06
+      }
+    ],
+    "cygni_61_1873_to_2026_baseline": {
+      "plate": "cul:c2fqz619fk (Nov 22, 1873, No. 12, 13-inch corrector)",
+      "baseline_years": 153.1,
+      "total_proper_motion_arcsec": 811.0,
+      "total_proper_motion_arcmin": 13.52,
+      "binary_separation_1873_arcsec": 19.42,
+      "binary_pa_1873_deg": 114.6,
+      "binary_separation_2026_arcsec": 32.14,
+      "binary_pa_2026_deg": 154.7,
+      "orbital_angle_swept_deg": 40.1
+    }
+  },
+  "lunar_optical_psf_evolution_1859_1877": [
+    {
+      "id": "cul:2rbnzs7r0j",
+      "epoch_instrument": "March 9, 1859 (35s, 11.25-in visual Fitz doublet)",
+      "lunar_radius_px": 1010.2,
+      "plate_scale_arcsec_px": 0.926,
+      "effective_psf_fwhm_px": 3.78,
+      "effective_psf_fwhm_arcsec": 3.5
+    },
+    {
+      "id": "cul:v9s4mw6v9p",
+      "epoch_instrument": "March 15, 1859 (8s, 11.25-in visual Fitz doublet)",
+      "lunar_radius_px": 426.9,
+      "plate_scale_arcsec_px": 2.19,
+      "effective_psf_fwhm_px": 4.43,
+      "effective_psf_fwhm_arcsec": 9.7
+    },
+    {
+      "id": "cul:2ngf1vhrj8",
+      "epoch_instrument": "July 26, 1866 (1s, 11.25-in Rutherfurd actinic doublet)",
+      "lunar_radius_px": 747.8,
+      "plate_scale_arcsec_px": 1.25,
+      "effective_psf_fwhm_px": 5.55,
+      "effective_psf_fwhm_arcsec": 6.94
+    },
+    {
+      "id": "cul:hqbzkh1hbn",
+      "epoch_instrument": "Oct 30, 1868 (0.75s, 13-in Rutherfurd corrector stopped to 10-in)",
+      "lunar_radius_px": 732.9,
+      "plate_scale_arcsec_px": 1.276,
+      "effective_psf_fwhm_px": 5.72,
+      "effective_psf_fwhm_arcsec": 7.3
+    },
+    {
+      "id": "cul:xwdbrv1dd5",
+      "epoch_instrument": "Feb 21, 1877 (Double Moon pair, 13-in Rutherfurd corrector)",
+      "lunar_radius_px": 762.9,
+      "plate_scale_arcsec_px": 1.226,
+      "effective_psf_fwhm_px": 2.42,
+      "effective_psf_fwhm_arcsec": 2.97
+    }
+  ]
+}

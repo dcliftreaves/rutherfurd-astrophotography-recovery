@@ -1,0 +1,228 @@
+id,doi,title,verified_target_object,date_textual,shelf_box,detected_stellar_images,estimated_unique_stars,is_double_exposure,double_exposure_sep_px,median_star_diameter_px,exposure_s,barometer_hpa,ambient_temp_c,estimated_limiting_B_mag,post_1892_columbia_program
+cul:08kprr55hh,10.7916/g3n1-wr98,[Procyon Clouds],[Procyon Clouds],"March 10, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),29,29,False,,6.58,,,0.0,9.21,False
+cul:0k6djhb3sj,10.7916/771d-5e59,[Messier. SS207],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),36,36,False,,4.65,,,,9.38,True
+cul:0k6djhb3sk,10.7916/n17a-wj05,[untitled],[untitled],"March 5, 1866",Castor,55,27,True,127.76,12.77,6.0,1017.71,,9.12,False
+cul:0p2ngf23gg,10.7916/rd4d-4k05,[Orionis],[Orionis],"Jan 27, 1867",Pleiades,73,36,True,17.87,10.59,180.0,1013.21,-6.67,9.87,False
+cul:12jm63z1gq,10.7916/7dpt-gv18,[Messier. SS206],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),33,33,False,,4.65,,,,9.31,True
+cul:12jm63z1gr,10.7916/9j78-7178,[Lyrae?],[Lyrae?],"June 14, 1868",Castor,46,46,False,,10.31,,,,9.58,False
+cul:15dv41p124,10.7916/tk7s-f135,[untitled],[untitled],"Feb 21, 1866",Castor,14,14,False,,6.62,3.5,,,8.51,False
+cul:18931zd0n9,10.7916/62yq-3y39,[Perseus],[Perseus],1865,Perseus,17,17,False,,11.83,,,,8.78,False
+cul:1c59zw4001,10.7916/gqjh-6332,[Cygni],[Cygni],"Nov 29, 1872",61 Cygni No 20 (RBML 38),77,38,True,19.94,8.96,300.0,1007.38,-3.89,9.99,False
+cul:1jwstqjxxd,10.7916/1k8b-a847,[Praesepe],[Praesepe],"March 10, 1866",Pleiades,50,50,False,,11.51,240.0,1025.91,0.0,10.18,False
+cul:1jwstqjxxf,10.7916/fvcw-s398,[Regulus],[Regulus],"March 8, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),54,54,False,,8.06,,1016.97,-6.11,9.7,False
+cul:1ns1rn8xfj,10.7916/t0q7-w584,[Virginus],[Virginus],"April 5, 1861",Castor,17,17,False,,11.56,15.0,,,8.89,False
+cul:1vhhmgqwcd,10.7916/jf33-jm55,[Messier. SS275],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),39,39,False,,5.41,,,,9.44,True
+cul:1vhhmgqwcf,10.7916/3jx9-vp55,[Castor],[Castor],"Feb 17, 1866",61 Cygni No 20 (RBML 38),19,19,False,,13.68,2.0,1034.54,-2.22,8.67,False
+cul:2547d7wv2h,10.7916/731f-hn89,[untitled],[untitled],Before July 1872,61 Cygni No 20 (RBML 38),8,8,False,,6.86,,,,8.17,False
+cul:2bvq83bt7k,10.7916/1g8h-na07,[Lyrae?],[Lyrae?],"Aug 7, 1865",Castor,38,19,True,215.53,5.75,20.0,,,9.02,False
+cul:2fqz612sn3,10.7916/hefz-6f62,[Messier. SS271],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),96,48,True,31.03,6.23,,,,9.61,True
+cul:2fqz612sn6,10.7916/8bm2-7129,[Castor],[Castor],"Feb 21, 1866",61 Cygni No 20 (RBML 38),15,15,False,,9.44,1.0,,,8.38,False
+cul:2jm63xsrzk,10.7916/yg2t-ba38,[Sirius],[Sirius],"March 5, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),47,47,False,,8.59,,,,9.59,False
+cul:2ngf1vhrj9,10.7916/d9b7-5d22,[Messier. SS208],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),41,41,False,,5.05,,,,9.48,True
+cul:2ngf1vhrjb,10.7916/e5e5-ry69,[Messier. SS287],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),42,42,False,,5.05,,,,9.5,True
+cul:2ngf1vhrjd,10.7916/ycbm-gd12,[untitled],[untitled],undated (circa 1850s-1870s),Castor,48,24,True,41.33,8.63,40.0,,,9.31,False
+cul:2rbnzs7r0k,10.7916/gc0s-9k51,[untitled],[untitled],"July 21, 1866",Castor,24,24,False,,11.34,4.5,,,8.98,False
+cul:31zcrjdpns,10.7916/pvwq-j749,[Messier. SS236],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),29,29,False,,5.05,,,,9.21,True
+cul:31zcrjdpnt,10.7916/ebkt-ya96,[Pleiades Starfield],[Pleiades Starfield],"Nov 15, 1865",Pleiades,21,21,False,,9.84,60.0,,,9.27,False
+cul:3ffbg79mk2,10.7916/cdac-sj55,[Messier. SS250],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),72,72,False,,6.18,,,,9.94,True
+cul:3r2280gk1n,10.7916/sh0m-vz31,[Messier. SS204],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),47,23,True,32.98,5.17,,,,9.02,True
+cul:3tx95x6jpd,10.7916/0pbm-kp16,[Messier. SS253],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),57,57,False,,5.75,,,,9.75,True
+cul:3xsj3txj69,10.7916/fsee-tf50,[Plate],[Plate],"Apr 3, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),44,44,False,,8.56,180.0,1025.43,7.78,10.03,False
+cul:3xsj3txj6b,10.7916/wj2q-jd86,[untitled],[untitled],March 1866,Sirius Porcyon E Orionis Regulus No 50 (RBML 40),17,17,False,,8.21,,,,8.78,False
+cul:41ns1rnhn6,10.7916/0f3b-5541,[Virginus?],[Virginus?],"Apr 10, 1865",Castor,12,12,False,,10.48,3.0,,,8.36,False
+cul:41ns1rnhn7,10.7916/1hat-vx43,[Cygni],[Cygni],"Nov 22, 1873",61 Cygni No 20 (RBML 38),43,43,False,,12.72,300.0,1029.19,2.78,10.09,False
+cul:44j0zpch19,10.7916/b22a-e279,[Praesepe],[Praesepe],"Feb 7, 1867",Pleiades,25,25,False,,8.06,,,1.67,9.09,False
+cul:44j0zpch1b,10.7916/5vmk-ne48,[Orionis],[Orionis],"Jan 23, 1867",Pleiades,97,48,True,25.88,9.44,180.0,1014.05,-2.78,10.1,False
+cul:4f4qrfjft2,10.7916/ag1b-0d43,[Messier. SS268],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),82,41,True,59.84,5.97,,,,9.48,True
+cul:4qrfj6qd69,10.7916/3d83-v631,[Cygni],[Cygni],"June 13, 1874",61 Cygni No 20 (RBML 38),60,60,False,,11.0,360.0,1026.08,13.89,10.38,False
+cul:4qrfj6qd6b,10.7916/7ft5-e672,[Stars?],[Stars?],undated (circa 1850s-1870s),s Aquarii E Lyrae Sirius No 44 (RBML 07),7,7,False,,14.45,,,,8.06,False
+cul:4xgxd25c0q,10.7916/mw9q-5747,[Pleiades Starfield],[Pleiades Starfield],"Nov 15, 1865",Pleiades,24,12,True,16.11,5.81,180.0,,,8.99,False
+cul:51c59zwbkz,10.7916/nrp0-t133,[Praesepe],[Praesepe],"March 10, 1866",Pleiades,100,50,True,71.1,10.43,240.0,1025.91,-1.11,10.18,False
+cul:59zw3r2974,10.7916/1py9-0t83,[Messier. SS262],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),77,77,False,,6.18,,,,9.99,True
+cul:5dv41ns8n1,10.7916/p48v-yh75,[Messier. SS203],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","May 11, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),17,17,False,,4.79,,,,8.78,True
+cul:5dv41ns8n5,10.7916/e1q0-mn05,[Cygni],[Cygni],"Dec 15, 1872",61 Cygni No 20 (RBML 38),17,17,False,,10.88,,1021.0,1.67,8.78,False
+cul:5qfttdz73x,10.7916/erv7-0462,[Plate],[Plate],"May 22, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),30,30,False,,11.17,53.0,1013.61,8.33,9.54,False
+cul:5qfttdz73z,10.7916/awhx-7828,[Praesepe],[Praesepe],"April 3, 1867",Pleiades,76,76,False,,11.28,300.0,1025.23,7.78,10.55,False
+cul:5qfttdz740,10.7916/4qga-fs56,[Castor],[Castor],"Feb 21, 1866",61 Cygni No 20 (RBML 38),20,20,False,,7.69,0.75,,,8.61,False
+cul:5tb2rbp6ns,10.7916/9t0x-4907,[Messier. SS274],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),49,49,False,,5.64,,,,9.63,True
+cul:5tb2rbp6nv,10.7916/sctf-7n17,[Pleiades Starfield],[Pleiades Starfield],"March 6, 1866",Pleiades,60,60,False,,11.2,30.0,1018.56,,10.01,False
+cul:612jm645pp,10.7916/tcvv-h728,[Messier. SS223],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),13,13,False,,3.91,,,,8.56,True
+cul:69p8cz94b7,10.7916/3b2d-b453,[Pleiades Starfield],[Pleiades Starfield],"March 6, 1866",Pleiades,72,36,True,32.2,12.61,60.0,1018.56,2.22,9.7,False
+cul:69p8cz94b9,10.7916/a6a6-6x22,[Procyon Clouds],[Procyon Clouds],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),24,24,False,,8.69,,1017.88,-1.39,9.05,False
+cul:6m905qg2wv,10.7916/2xf3-6r40,[Messier. SS216],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),42,42,False,,4.79,,,,9.5,True
+cul:6q573n627v,10.7916/j324-vs49,[Messier. SS260],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),74,74,False,,6.07,,,,9.96,True
+cul:6q573n627x,10.7916/qq82-kr71,[Cygni],[Cygni],"June 1, 1874",61 Cygni No 20 (RBML 38),30,30,False,,10.34,,,12.78,9.23,False
+cul:6t1g1jx1r8,10.7916/1h5z-yt42,[Pleiades Starfield],[Pleiades Starfield],"Feb 26, 1866",Pleiades,14,14,False,,9.17,40.0,1040.98,-2.22,8.88,False
+cul:6wwpzgn18p,10.7916/cr77-ct80,[Stars?],[Stars?],Nov 29 (circa 1850s-1870s),s Aquarii E Lyrae Sirius No 44 (RBML 07),15,15,False,,6.28,,,,8.68,False
+cul:70rxwdc0s6,10.7916/b8mt-5385,[Lyrae?],[Lyrae?],May 1868,Castor,104,52,True,116.3,7.44,,,,9.67,False
+cul:76hdr7szv2,10.7916/j5r2-0506,[Plate],[Plate],"Apr 3, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),36,36,False,,9.37,1140.0,1025.43,7.78,10.15,False
+cul:7h44j0zx91,10.7916/99hv-pr73,[Messier. SS265],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),84,84,False,,6.43,,,,10.06,True
+cul:7h44j0zx92,10.7916/3gdv-c630,[Pleiades?],[Pleiades?],undated (circa 1850s-1870s),Castor,53,26,True,10.84,6.08,,,,9.12,False
+cul:7m0cfxpwsv,10.7916/ax45-rk76,[Cygni],[Cygni],"Dec 17, 1872",61 Cygni No 20 (RBML 38),32,32,False,,12.22,50.0,1027.02,0.56,9.58,False
+cul:7pvmcvdw8h,10.7916/vtf0-bc92,[Messier. SS264],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),93,46,True,30.97,5.86,,,,9.58,True
+cul:7pvmcvdw8k,10.7916/9qt2-fz61,[Procyon Clouds],[Procyon Clouds],"March 8, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),29,29,False,,10.34,28.0,1016.97,-1.67,9.41,False
+cul:866t1g1swj,10.7916/hv83-zy86,[Sirius],[Sirius],"March 5, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),32,32,False,,10.49,30.0,1017.75,1.11,9.5,False
+cul:8931zcrs7t,10.7916/4ee4-yj51,[Messier. SS212],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),39,39,False,,4.92,,,,9.44,True
+cul:8931zcrs7v,10.7916/bwbr-pe32,[Messier. SS225],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),40,40,False,,4.58,,,,9.46,True
+cul:8cz8w9grw8,10.7916/9saq-5013,[Procyon Clouds],[Procyon Clouds],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),25,25,False,,11.0,11.0,,,9.15,False
+cul:8gtht76rbj,10.7916/90gg-f573,[Messier. SS230],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),31,31,False,,4.92,,,,9.26,True
+cul:8pk0p2nqch,10.7916/0xhq-zv16,[untitled],[untitled],undated (circa 1850s-1870s),Castor,2,2,False,,5.92,,,,,False
+cul:8w9ghx3ph7,10.7916/npj9-hc02,[Pleiades Starfield],[Pleiades Starfield],"Feb 26, 1866",Pleiades,19,19,False,,9.9,40.0,1040.98,-2.22,9.13,False
+cul:8w9ghx3ph8,10.7916/xcfy-3f38,[Regulus],[Regulus],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),20,20,False,,9.24,,1017.88,-6.39,8.91,False
+cul:931zcrjnfr,10.7916/sf2c-w110,[Virginus?],[Virginus?],"Apr 8, 1867",Castor,15,15,False,,8.74,3.0,,,8.54,False
+cul:95x69p8mqg,10.7916/3vez-q819,[Plate],[Plate],"Apr 30, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),40,40,False,,10.79,9.59,,5.0,9.51,False
+cul:9cnp5hqkzh,10.7916/kfhe-cq87,[Messier. SS215],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),51,25,True,40.33,5.29,,,,9.09,True
+cul:9ghx3ffkfm,10.7916/vn18-gq42,[Cygni],[Cygni],"November 9, 1871",61 Cygni No 20 (RBML 38),72,36,True,19.79,10.06,,,,9.38,False
+cul:9zw3r22h40,10.7916/a236-8q27,[Messier. SS210],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),41,41,False,,5.05,,,,9.48,True
+cul:b2rbnzsgch,10.7916/z0sf-1g30,[Plate],[Plate],"Apr 17, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),37,37,False,,9.57,3.0,,,9.27,False
+cul:b2rbnzsgck,10.7916/rna8-sv22,[Pleiades Starfield],[Pleiades Starfield],"March 10, 1866",Pleiades,100,100,False,,9.17,26.0,1025.91,0.0,10.4,False
+cul:b5mkkwhfzd,10.7916/4zx3-0c26,[Praesepe],[Praesepe],"April 3, 1867",Pleiades,60,60,False,,9.9,300.0,1025.23,7.78,10.36,False
+cul:b8gtht7ffj,10.7916/rces-1c92,[Messier. SS218],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),43,43,False,,5.17,,,,9.52,True
+cul:bcc2fqzdvv,10.7916/4tka-gd07,[Messier. SS285],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),36,36,False,,5.41,,,,9.38,True
+cul:bg79cnpdhq,10.7916/xs1q-7619,[Perseus?],[Perseus?],1863,Castor,12,12,False,,10.54,180.0,,,8.99,False
+cul:bk3j9kdcws,10.7916/dvr8-sf58,[Messier. SS254],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),57,57,False,,5.64,,,,9.75,True
+cul:bnzs7h4cd4,10.7916/n9z9-gr28,[Lyrae?],[Lyrae?],"June 14, 1868",Castor,69,34,True,100.65,7.9,,,,9.33,False
+cul:brv15dvc1g,10.7916/hged-nt57,[Messier. SS278],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),53,53,False,,5.17,,,,9.69,True
+cul:brv15dvc1h,10.7916/6464-tf10,[Pleiades Starfield],[Pleiades Starfield],"Nov 16, 1865",Pleiades,24,12,True,15.85,6.72,18.0,1019.57,13.33,8.64,False
+cul:brv15dvc1j,10.7916/a365-v615,[Castor],[Castor],"July 24, 1865",61 Cygni No 20 (RBML 38),11,11,False,,9.03,,,,8.43,False
+cul:bzkh189b1g,10.7916/41h7-zz20,[Pleiades Starfield],[Pleiades Starfield],"1892 (written on box); Sept 27, 1900 (written on plate)",Photographs by J. T Monelle 1892 (RBML 29),19,19,False,,7.23,5.0,,,8.81,True
+cul:bzkh189b1h,10.7916/1shk-j325,[Pleiades Starfield],[Pleiades Starfield],"Feb 21, 1866",Pleiades,73,36,True,51.43,9.3,180.0,1037.28,5.0,9.87,False
+cul:c2fqz619fk,10.7916/s3ex-b240,[Cygni],[Cygni],Nov 22. 1873,61 Cygni No 20 (RBML 38),39,39,False,,11.67,360.0,1029.19,2.78,10.04,False
+cul:c59zw3r911,10.7916/20hd-vc77,[Stars?],[Stars?],"Nov 16, 1864",s Aquarii E Lyrae Sirius No 44 (RBML 07),45,22,True,45.44,6.58,40.0,,,9.24,False
+cul:c866t1g8hh,10.7916/mz23-gv90,[Castor?],[Castor?],"Dec 18, 1863",Moon Castor No 34 (RBML 14),30,15,True,17.02,7.94,15.0,,,8.79,False
+cul:cc2fqz6847,10.7916/ajkv-hv11,[Plate],[Plate],"Apr 10, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),57,28,True,25.54,11.17,24.0,1027.84,5.0,9.36,False
+cul:cc2fqz6848,10.7916/v9he-9h64,[untitled],[untitled],[March?] (circa 1850s-1870s),Pleiades,48,48,False,,11.86,35.0,1018.56,2.22,9.85,False
+cul:cjsxksn6x3,10.7916/8546-sz08,[Cygni],[Cygni],Nov 20. 1873,61 Cygni No 20 (RBML 38),39,39,False,,12.82,300.0,1018.29,-1.11,10.01,False
+cul:crjdfn3623,10.7916/tk1v-gd31,[untitled],[untitled],undated (circa 1850s-1870s),Castor,16,16,False,,6.53,,,,8.73,False
+cul:cvdncjt5nq,10.7916/bzpr-ex34,[Messier. SS255],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),80,80,False,,5.75,,,,10.02,True
+cul:cz8w9gj53c,10.7916/mcfy-tk92,[Messier. SS228],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),32,32,False,,5.05,,,,9.28,True
+cul:d7wm37q3jw,10.7916/daka-p491,[Pleiades Starfield],[Pleiades Starfield],"Feb 7, 1867",Pleiades,111,55,True,34.35,10.76,300.0,1032.92,4.17,10.29,False
+cul:d7wm37q3jx,10.7916/s8jg-ht72,[Stars?],[Stars?],Nov 27 (circa 1850s-1870s),s Aquarii E Lyrae Sirius No 44 (RBML 07),7,7,False,,6.58,,,,8.06,False
+cul:dfn2z352q2,10.7916/y30j-f524,[Messier. SS222],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),50,50,False,,4.79,,,,9.64,True
+cul:dfn2z352q3,10.7916/9dvm-0t95,[Messier. SS256],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),58,58,False,,5.81,,,,9.76,True
+cul:djh9w0w22c,10.7916/sq6a-dw19,[Messier. SS259],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),60,60,False,,5.58,,,,9.79,True
+cul:dncjsxm1m0,10.7916/w491-0x43,[untitled],[untitled],Nov 14 (circa 1850s-1870s),Castor,6,6,False,,6.69,,,,7.94,False
+cul:dr7sqvb14z,10.7916/08g9-vy73,[Cancer?],[Cancer?],"Feb 21, 1865",Castor,14,14,False,,9.37,40.0,,,8.88,False
+cul:dv41ns20ks,10.7916/k79z-he84,[Pleiades Starfield],[Pleiades Starfield],"Nov 15, 1865",Pleiades,51,25,True,14.28,9.71,180.0,,,9.58,False
+cul:dz08kps059,10.7916/tejp-np81,[Praesepe],[Praesepe],"Jan 27, 1867",Pleiades,59,29,True,14.23,9.51,180.0,1013.21,-3.89,9.69,False
+cul:f7m0cfxxjq,10.7916/zva4-bc53,[Messier. SS220],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),37,37,False,,4.65,,,,9.4,True
+cul:fj6q573w2h,10.7916/n5mb-eh74,[Sirius],[Sirius],"March 5, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),20,20,False,,11.05,30.0,1017.71,1.11,9.12,False
+cul:fn2z34tvkt,10.7916/11xt-4160,[Cygni],[Cygni],"Nov 22, 1870",61 Cygni No 20 (RBML 38),32,32,False,,11.45,300.0,1029.19,2.78,9.85,False
+cul:fqz612jv6v,10.7916/hr8j-y030,[Messier. SS205],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),41,41,False,,4.51,,,,9.48,True
+cul:fttdz08trw,10.7916/ay1e-br59,[Messier. SS233],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),33,33,False,,5.17,,,,9.31,True
+cul:fxpnvx0tcq,10.7916/a289-0260,[Messier. SS221],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),83,41,True,16.54,5.41,,,,9.48,True
+cul:g1jwstqsmx,10.7916/x0b0-yz27,[Messier. SS213],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),25,25,False,,5.41,,,,9.09,True
+cul:gb5mkkwr47,10.7916/3xfh-a667,[Regulus],[Regulus],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),45,45,False,,11.89,,1017.2,-1.39,9.56,False
+cul:gf1vhhmqkn,10.7916/p9k6-ce92,[Messier. SS231],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),34,34,False,,4.98,,,,9.33,True
+cul:gf1vhhmqkq,10.7916/r3gx-th15,[Plate],[Plate],"May 22, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),42,42,False,,12.99,180.0,1013.61,8.33,9.99,False
+cul:gmsbcc2pg4,10.7916/ca8j-r925,[Cygni],[Cygni],"June 2, 1874",61 Cygni No 20 (RBML 38),49,49,False,,11.62,360.0,1014.22,20.56,10.22,False
+cul:gmsbcc2pg5,10.7916/7t8g-vn95,[Cygni],[Cygni],"June 13, 1874",61 Cygni No 20 (RBML 38),75,75,False,,11.51,360.0,1026.08,15.0,10.56,False
+cul:gqnk98sp6c,10.7916/3qqf-mg38,[Orionis],[Orionis],"Jan 23, 1867",Pleiades,51,25,True,16.79,9.84,180.0,1014.05,-2.78,9.58,False
+cul:gxd2547n7b,10.7916/f3w7-x735,[Cygni],[Cygni],June 12 1874,61 Cygni No 20 (RBML 38),46,46,False,,10.37,360.0,1014.22,20.56,10.17,False
+cul:h44j0zpm9c,10.7916/xqyq-kg51,[Messier. SS273],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),48,48,False,,5.97,,,,9.61,True
+cul:h70rxwdkr0,10.7916/swr7-xn66,[Messier. SS263],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),92,92,False,,6.08,,,,10.13,True
+cul:h70rxwdkr3,10.7916/61vn-2114,[Plate],[Plate],"May 24, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),15,15,False,,8.44,45.0,1017.37,11.11,8.95,False
+cul:h70rxwdkr5,10.7916/q23s-dw24,[Cygni],[Cygni],"Nov 12, 1871",61 Cygni No 20 (RBML 38),30,30,False,,5.64,,,,9.23,False
+cul:h9w0vt4kc8,10.7916/zd0k-s004,[Messier. SS279],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),55,55,False,,5.75,,,,9.72,True
+cul:h9w0vt4kcc,10.7916/6npd-vq57,[Castor?],[Castor?],"Jan 20, 1865",Castor,22,22,False,,6.23,,,,8.98,False
+cul:hhmgqnkj7m,10.7916/bes0-we84,[Lyrae?],[Lyrae?],May 1868,Castor,130,65,True,149.31,7.44,,,,9.85,False
+cul:j0zpc86fx6,10.7916/a5rd-ya34,[Praesepe],[Praesepe],"April 5, 1867",Pleiades,54,27,True,14.17,9.54,300.0,1025.23,7.78,9.72,False
+cul:j3tx95xf7w,10.7916/dddm-3e81,[Andromeda],[Andromeda],"Nov 29, 1859",Moon Andromadae No 67 (RBML 11),16,16,False,,9.57,60.0,,,9.05,False
+cul:j9kd51cd77,10.7916/97wx-qz68,[Castor?],[Castor?],"Dec 18, 1863",Moon Castor No 34 (RBML 14),42,42,False,,9.57,10.0,,,9.55,False
+cul:j9kd51cd78,10.7916/jqka-6k20,[Pleiades Starfield],[Pleiades Starfield],"Feb 21, 1866",Pleiades,9,9,False,,7.31,60.0,,,8.59,False
+cul:jdfn2z3cqj,10.7916/ge7n-tz52,[Pleiades Starfield],[Pleiades Starfield],"Nov 15, 1865",Pleiades,19,19,False,,6.68,120.0,,,9.29,False
+cul:jh9w0vtc8q,10.7916/5ygs-hp39,[Procyon Clouds],[Procyon Clouds],"March 5, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),16,16,False,,9.89,,1017.71,1.11,8.73,False
+cul:jsxksn0b0g,10.7916/vt9j-vx18,[Plate],[Plate],"Apr 3, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),45,45,False,,10.52,10.5,1025.43,7.78,9.62,False
+cul:jwstqjq98t,10.7916/tj4n-ze31,[Messier. SS214],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),41,41,False,,5.64,,,,9.48,True
+cul:jwstqjq98w,10.7916/64ar-5114,[Virginus],[Virginus],"April 5, 1861",Castor,4,4,False,,7.81,10.0,,,,False
+cul:k0p2ngf8ts,10.7916/6b6q-rp81,[Plate],[Plate],"May 6, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),22,22,False,,9.13,180.0,1016.59,11.11,9.47,False
+cul:k98sf7m7j7,10.7916/8sgr-es06,[Messier. SS211],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),44,44,False,,4.85,,,,9.54,True
+cul:k98sf7m7j9,10.7916/pdks-7n20,[Cygni],[Cygni],"June 13, 1874",61 Cygni No 20 (RBML 38),78,39,True,40.39,10.61,,1026.08,15.0,9.44,False
+cul:kd51c5b6xh,10.7916/md91-hc95,[Messier. SS234],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),30,30,False,,4.79,,,,9.23,True
+cul:kkwh70s5s4,10.7916/2ngk-3c07,[untitled],[untitled],undated (circa 1850s-1870s),61 Cygni No 20 (RBML 38),2,2,False,,10.97,,,,,False
+cul:kwh70rz4bg,10.7916/fsw2-jz75,[Messier. SS235],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),34,34,False,,5.29,,,,9.33,True
+cul:kwh70rz4bh,10.7916/vs14-1p24,[Stars?],[Stars?],"Nov 16, 1864",s Aquarii E Lyrae Sirius No 44 (RBML 07),53,26,True,49.45,8.29,,,,9.12,False
+cul:m0cfxpp3x6,10.7916/tb05-r046,[Stars?],[Stars?],Nov 27 (circa 1850s-1870s),s Aquarii E Lyrae Sirius No 44 (RBML 07),16,16,False,,7.53,,,,8.73,False
+cul:m37pvmd39v,10.7916/hd4j-t008,[Lyrae?],[Lyrae?],"June 14, 1868",Castor,85,42,True,97.29,7.4,,,,9.5,False
+cul:mcvdnck1z3,10.7916/rbwz-mv62,[Messier. SS217],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),56,28,True,18.48,4.79,,,,9.18,True
+cul:mkkwh710x5,10.7916/7922-na44,[Messier. SS257],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",June 16th or 17th 1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),49,49,False,,5.97,,,,9.63,True
+cul:mkkwh710x7,10.7916/myeg-s680,[Pleiades Starfield],[Pleiades Starfield],"Feb 27, 1867",Pleiades,132,66,True,23.7,10.73,,1013.21,-6.67,9.87,False
+cul:mpg4f4r0fg,10.7916/8hvc-xh11,[Messier. SS219],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),70,35,True,31.4,5.17,,,,9.36,True
+cul:mpg4f4r0fh,10.7916/a8rx-v907,[Messier. SS232],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),29,29,False,,4.79,,,,9.21,True
+cul:mpg4f4r0fj,10.7916/kq4k-ge14,[Cygni],[Cygni],"Nov 12, 1871",61 Cygni No 20 (RBML 38),29,14,True,33.58,10.65,,,,8.62,False
+cul:msbcc2fzzm,10.7916/xxyw-gj94,[Pleiades Starfield],[Pleiades Starfield],"Nov 16, 1865",Pleiades,21,10,True,14.57,4.65,25.0,1019.57,13.33,8.54,False
+cul:n5tb2rbwwf,10.7916/k8ph-9s85,[Messier. SS286],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),46,46,False,,5.23,,,,9.58,True
+cul:n8pk0p2wh9,10.7916/0gb9-vp71,[Praesepe?],[Praesepe?],"Feb 4, 1865",Castor,4,4,False,,15.6,180.0,,,,False
+cul:n8pk0p2whb,10.7916/1n0z-nc24,[Pleiades Starfield],[Pleiades Starfield],"Nov 16, 1865",Pleiades,48,48,False,,7.65,41.0,1019.57,13.33,9.87,False
+cul:n8pk0p2whc,10.7916/amw1-9q21,[Pleiades Starfield],[Pleiades Starfield],"Nov 15, 1865",Pleiades,46,23,True,14.42,9.61,180.0,,,9.51,False
+cul:ncjsxksvvc,10.7916/ayhb-tr66,[Orionis],[Orionis],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),38,38,False,,12.25,30.0,1018.56,0.28,9.64,False
+cul:ns1rn8pstc,10.7916/kb3z-jx32,[Messier. SS252],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),58,58,False,,5.53,,,,9.76,True
+cul:ns1rn8pstd,10.7916/0s69-c175,[Virginus?],[Virginus?],"May 22, 1866",Castor,25,25,False,,10.46,2.5,,,8.93,False
+cul:ns1rn8pstj,10.7916/sdra-cr18,[Orionis],[Orionis],"March 6, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),103,103,False,,11.99,,1018.56,-0.56,10.22,False
+cul:nvx0k6dsn5,10.7916/tfwv-eb13,[Pleiades Starfield],[Pleiades Starfield],"Jan 26, 1867",Pleiades,135,67,True,114.48,10.16,180.0,1013.21,-6.67,10.37,False
+cul:nzs7h44rwc,10.7916/x3nq-6v73,[Procyon],[Procyon],"Feb 21, 1866",Pleiades,48,48,False,,11.34,30.0,1037.73,,9.83,False
+cul:p5hqbzkr2j,10.7916/0n36-zn42,[Messier. SS226],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),40,40,False,,4.58,,,,9.46,True
+cul:p5hqbzkr2n,10.7916/7jmm-n781,[Castor],[Castor],"Jan 20, 1865",61 Cygni No 20 (RBML 38),7,7,False,,6.48,2.5,,,7.9,False
+cul:p8cz8w9qnr,10.7916/1rvf-w086,[Pleiades Starfield],[Pleiades Starfield],"1892 (written on box); Feb 13, 1901 (written on plate)",Photographs by J. T Monelle 1892 (RBML 29),24,24,False,,7.31,900.0,1005.76,,9.79,True
+cul:pc866t1q0b,10.7916/26n5-rw72,[Messier. SS209],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),42,42,False,,5.05,,,,9.5,True
+cul:q573n5tjzq,10.7916/bn56-jg24,[Stars?],[Stars?],"Nov 20, 1878",Moon No 63 (RBML 1),29,29,False,,11.78,3.0,,,9.07,False
+cul:q573n5tjzv,10.7916/m2cr-c737,[Castor],[Castor],"Jan 28, 1861",61 Cygni No 20 (RBML 38),5,5,False,,7.4,10.0,,,7.84,False
+cul:q83bk3jjs6,10.7916/p58v-p585,[Messier. SS276],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),41,41,False,,5.64,,,,9.48,True
+cul:qbzkh18j3s,10.7916/9fk5-ck53,[Messier. SS261],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),79,79,False,,5.86,,,,10.01,True
+cul:qbzkh18j3t,10.7916/y6ya-wa71,[Pleiades Starfield],[Pleiades Starfield],"Feb 7, 1867",Pleiades,98,49,True,29.16,11.94,300.0,1032.92,1.67,10.19,False
+cul:qfttdz0hfw,10.7916/raen-dh94,[Virginus?],[Virginus?],"May 12, 1866",Castor,55,27,True,30.8,12.36,9.0,,,9.18,False
+cul:qnk98sfgk5,10.7916/fjq4-x778,[Messier. SS280],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),62,62,False,,4.98,,,,9.82,True
+cul:qnk98sfgkb,10.7916/0x2m-z743,[Pleiades Starfield],[Pleiades Starfield],1866,Plate of Pleiades 1866 broken 1984 in shipment to Star & Telescope,115,115,False,,11.45,,,,10.31,False
+cul:qv9s4mwfjf,10.7916/4dpt-r186,[Messier. SS267],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),98,49,True,90.44,5.53,,,,9.63,True
+cul:qv9s4mwfjj,10.7916/y3yz-ah79,[Pleiades Starfield],[Pleiades Starfield],"March 10, 1866",Pleiades,82,41,True,24.03,11.99,53.0,1025.91,0.0,9.79,False
+cul:qz612jmf5x,10.7916/e9qb-ec40,[Messier. SS269],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),109,54,True,45.26,5.41,,,,9.7,True
+cul:r4xgxd2d8r,10.7916/e0fv-8t40,[Messier. SS277],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),55,55,False,,5.86,,,,9.72,True
+cul:r4xgxd2d8v,10.7916/79qj-8931,[Virginus?],[Virginus?],"Apr 3, 1867",Castor,26,26,False,,9.77,,,,9.12,False
+cul:r4xgxd2d8x,10.7916/n6xc-hh92,[Pleiades Starfield],[Pleiades Starfield],"Feb 21, 1866",Pleiades,25,25,False,,11.83,508.8,,,9.73,False
+cul:rbnzs7hc7m,10.7916/12fm-0s85,[Pleiades Starfield],[Pleiades Starfield],"Jan 23, 1867",Pleiades,47,23,True,22.26,9.71,0.0,1014.05,-2.78,9.02,False
+cul:rfj6q57bkb,10.7916/ebja-gd89,[Pleiades Starfield],[Pleiades Starfield],"Jan 31, 1866",Pleiades,55,27,True,24.24,8.96,180.0,1004.06,-1.11,9.64,False
+cul:rn8pk0p9qw,10.7916/5jx0-jp61,[Messier. SS283],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),60,60,False,,5.97,,,,9.79,True
+cul:rr4xgxd97b,10.7916/df1s-8z93,[Lyrae?],[Lyrae?],"June 13, 1868",Castor,113,56,True,56.21,11.45,,,,9.73,False
+cul:rv15dv48k5,10.7916/6dqn-2846,[Praesepe],[Praesepe],"Feb 7, 1867",Pleiades,23,23,False,,9.17,300.0,1032.92,1.67,9.59,False
+cul:rxwdbrv88w,10.7916/ybw5-kn59,[Messier. SS284],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),100,50,True,16.71,5.97,,,,9.64,True
+cul:rxwdbrv88x,10.7916/5e86-rp70,[Messier. SS288],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),36,36,False,,5.05,,,,9.38,True
+cul:s1rn8pk7ns,10.7916/nywx-eh50,[Orionis],[Orionis],"Jan 31, 1866",Pleiades,18,18,False,,8.4,180.0,1004.06,-1.11,9.31,False
+cul:s7h44j16qq,10.7916/qa57-k763,[Pleiades Starfield],[Pleiades Starfield],"Jan 23, 1867",Pleiades,46,23,True,198.77,9.9,30.0,1014.05,-2.78,9.24,False
+cul:sbcc2fr643,10.7916/f31g-0894,[Castor],[Castor],"Jan 20, 1865",61 Cygni No 20 (RBML 38),7,7,False,,7.98,10.0,,,8.11,False
+cul:sbcc2fr644,10.7916/k6j9-as38,[Praesepe],[Praesepe],"Feb 21, 1865",61 Cygni No 20 (RBML 38),26,26,False,,9.67,180.0,,,9.61,False
+cul:sj3tx9651w,10.7916/71rq-3j66,[Messier. SS282],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),53,53,False,,5.64,,,,9.69,True
+cul:sj3tx9651x,10.7916/66y5-9d30,[Andromeda],[Andromeda],"Nov 29, 1859",Moon Andromadae No 67 (RBML 11),5,5,False,,14.14,60.0,,,8.12,False
+cul:sj3tx9651z,10.7916/p915-7677,[Lyrae?],[Lyrae?],"June 13, 1868",Castor,89,44,True,36.81,11.0,,,,9.54,False
+cul:sj3tx96520,10.7916/awjk-2363,[Cygni],[Cygni],"June 1, 1874",61 Cygni No 20 (RBML 38),45,45,False,,10.03,,1015.37,15.56,9.56,False
+cul:t76hdr81rz,10.7916/zs8b-bf02,[Virginus],[Virginus],"April 5, 1861",Castor,3,3,False,,9.97,10.0,,,,False
+cul:ttdz08kxn3,10.7916/p10r-c507,[Pleiades Starfield],[Pleiades Starfield],"Feb 26, 1866",Pleiades,22,22,False,,8.96,40.0,1040.98,-2.22,9.24,False
+cul:v15dv41www,10.7916/tw7z-hd31,[Messier. SS281],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),56,56,False,,6.02,,,,9.73,True
+cul:v6wwpzgvn2,10.7916/8xfe-7404,[Pleiades Starfield],[Pleiades Starfield],"Feb 21, 1866",Pleiades,56,28,True,12.25,10.76,120.0,1037.28,5.0,9.6,False
+cul:v6wwpzgvn4,10.7916/5xc3-sr12,[Cygni],[Cygni],"Nov 15, 1873",61 Cygni No 20 (RBML 38),26,26,False,,14.07,300.0,1006.3,-17.78,9.68,False
+cul:vdncjsxtv4,10.7916/qgx9-r371,[Messier. SS249],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),75,75,False,,5.75,,,,9.97,True
+cul:vdncjsxtv6,10.7916/4b7v-b692,Sirius Crossing the Meridian,Sirius Crossing the Meridian,"Jan 31, 1866",Solar Spectrum No 79 (RBML 37),11,11,False,,8.74,120.0,,,8.85,False
+cul:vq83bk3s9t,10.7916/tdpr-0f88,[Pleiades Starfield],[Pleiades Starfield],"Jan 31, 1866",Pleiades,31,15,True,28.3,7.9,180.0,1004.06,-1.11,9.17,False
+cul:vt4b8gtrqh,10.7916/jayk-zw67,[Messier. SS270],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),94,47,True,29.33,5.7,,,,9.59,True
+cul:w0vt4b8qvj,10.7916/q7r6-kr90,[Starfield?],[Starfield?],"1892 (written on box); Sept 27, 1900 (written on plate)",Photographs by J. T Monelle 1892 (RBML 29),27,27,False,,6.86,30.0,,,9.37,True
+cul:w0vt4b8qvk,10.7916/8v1m-3f21,[Praesepe],[Praesepe],"April 18, 1867",Pleiades,89,44,True,40.87,13.82,300.0,1023.71,6.39,10.11,False
+cul:w3r2280qb5,10.7916/f9tx-0s52,[Messier. SS248],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),56,56,False,,5.81,,,,9.73,True
+cul:w6m905qpnt,10.7916/radg-n133,[Messier. SS229],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),37,37,False,,5.29,,,,9.4,True
+cul:w9ghx3fp9f,10.7916/ftmg-1537,[Lyrae],[Lyrae],"Aug 7, 1865",Castor,74,37,True,75.5,9.51,10.0,,,9.45,False
+cul:wh70rxwngm,10.7916/g2wa-xg31,[Orionis],[Orionis],"Jan 27, 1867",Pleiades,33,33,False,,10.22,180.0,1013.21,-6.67,9.8,False
+cul:wstqjq2ks4,10.7916/7ywx-h408,[Orionis?],[Orionis?],"Feb 24, 1865",Perseus,26,26,False,,7.9,180.0,,,9.61,False
+cul:wwpzgmsk57,10.7916/jtfm-p143,[Plate],[Plate],"Apr 30, 1866",Star Plates Meas. Micron. Photos. No 59 (RBML 27),55,55,False,,12.41,180.0,1025.64,7.78,10.21,False
+cul:x0k6djhjpp,10.7916/0d11-bw71,[Messier. SS227],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)",1926,Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),33,33,False,,4.79,,,,9.31,True
+cul:x0k6djhjpq,10.7916/9vxv-sc48,[Messier. SS272],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 17, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),51,51,False,,5.53,,,,9.66,True
+cul:x0k6djhjps,10.7916/wpzp-ff84,[Lyrae],[Lyrae],"Sept 9, 1864",Castor,123,61,True,43.67,7.48,26.0,,,10.0,False
+cul:x3ffbg7j66,10.7916/kpcz-8m46,[Orion?],[Orion?],"Feb 24, 1865",Castor,18,18,False,,9.17,180.0,,,9.31,False
+cul:x69p8czhw9,10.7916/rh1x-2j90,[Starfield?],[Starfield?],"1892 (written on box); Sept 28, 1900 (written on plate)",Photographs by J. T Monelle 1892 (RBML 29),28,28,False,,5.86,10.0,,,9.23,True
+cul:x95x69phgr,10.7916/p31j-hr72,[Pleiades Starfield],[Pleiades Starfield],"Mar 10, 1866",Pleiades,55,55,False,,10.4,6.0,1025.91,0.0,9.69,False
+cul:xksn02vftv,10.7916/vc31-2j89,[Pleiades Starfield],[Pleiades Starfield],"Jan 31, 1866",Pleiades,46,23,True,20.66,7.98,180.0,1004.06,-1.11,9.51,False
+cul:xpnvx0kfgg,10.7916/6qqg-sm81,[Stars?],[Stars?],undated (circa 1850s-1870s),s Aquarii E Lyrae Sirius No 44 (RBML 07),18,18,False,,12.58,,,,8.82,False
+cul:xsj3tx9f0m,10.7916/87ng-rv57,[Pleiades Starfield],[Pleiades Starfield],"Feb 7, 1867",Pleiades,138,69,True,23.13,10.31,0.0,1032.92,1.67,9.9,False
+cul:z34tmpgc8w,10.7916/6c30-5d46,[Lyrae],[Lyrae],"Sept 9, 1864",Castor,165,82,True,29.08,7.31,,,,10.04,False
+cul:zcrjdfn9th,10.7916/p3k3-w259,[Messier. SS266],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),91,45,True,27.13,5.86,,,,9.56,True
+cul:zpc866t8g4,10.7916/5fc8-5x98,[Sirius],[Sirius],"March 5, 1866",Sirius Porcyon E Orionis Regulus No 50 (RBML 40),84,42,True,101.65,10.7,2340.0,1017.71,1.39,10.38,False
+cul:zw3r2287k9,10.7916/938d-fj34,[Messier. SS258],"Messier 3 (NGC 5272, Mount Wilson 60-in f/5 Jan Schilt)","June 16, 1926",Negatives of Clock measured by Dr C H Landry (crossed out) (RBML 10),61,30,True,44.36,6.86,,,,9.23,True
+cul:zw3r2287kf,10.7916/8skw-s382,[Cygni],[Cygni],"Dec 15, 1872",61 Cygni No 20 (RBML 38),38,19,True,40.67,12.21,,1021.0,1.11,8.87,False
+cul:zw3r2287kg,10.7916/01va-p328,[Cygni],[Cygni],"Nov 15, 1873",61 Cygni No 20 (RBML 38),49,49,False,,12.26,300.0,1006.3,1.67,10.19,False

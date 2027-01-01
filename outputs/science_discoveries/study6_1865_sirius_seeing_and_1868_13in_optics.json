@@ -1,0 +1,81 @@
+{
+  "sirius_1866_01_31_meridian_transit_seeing_and_timing": {
+    "plate_id": "cul:vdncjsxtv6",
+    "date_recovered_from_glass": "1866-01-31",
+    "glass_inscription": "Sirius crossing meridian / Jany 31 1866  2 m , 1 m & 2 m.",
+    "previous_catalog_misclassification": "Filed undated in Box no. Solar Spectrum No 79 (RBML 37), Item no. 5",
+    "trail_lengths_px_sorted": [
+      345.87,
+      692.21,
+      692.98
+    ],
+    "duration_ratios_vs_1min_trail": [
+      1.0,
+      2.0014,
+      2.0036
+    ],
+    "shutter_timing_deviations_sec": [
+      0.0,
+      0.08,
+      0.22
+    ],
+    "direct_earth_rotation_scale_arcsec_px": 2.4981,
+    "implied_plate_width_mm_at_53p15_as_mm": 106.0,
+    "meridian_altitude_nyc_deg": 32.72,
+    "airmass_X": 1.85,
+    "trail_fwhm_at_X1p85_arcsec": 6.32,
+    "kolmogorov_zenith_equivalent_fwhm_arcsec": 4.37,
+    "low_freq_2p4s_transverse_image_motion_rms_arcsec": 0.314,
+    "silver_grain_centroid_noise_floor_arcsec": 0.076,
+    "jitter_snr_above_grain_floor": 4.3
+  },
+  "epsilon_lyrae_1868_06_14_13inch_focus_calibration": {
+    "plate_id": "cul:m37pvmd39v",
+    "date_recovered_from_glass": "1868-06-14",
+    "glass_inscription": "E Lyrae for focus 13 in Photo / June 14 1868  best at 7.8. / Ther 67\u00b0",
+    "ambient_temperature_F": 67.0,
+    "optimal_focus_micrometer_reading": 7.8,
+    "n_focus_ladder_exposures_measured": 17,
+    "min_in_focus_fwhm_arcsec": 4.35,
+    "max_defocused_fwhm_arcsec": 9.55,
+    "step_x_px": [
+      508.9,
+      731.8,
+      739.5,
+      887.0,
+      906.7,
+      910.3,
+      923.5,
+      1241.3,
+      1284.1,
+      1326.0,
+      1354.2,
+      1394.4,
+      1441.7,
+      1449.3,
+      1468.7,
+      1481.5,
+      1523.6
+    ],
+    "step_fwhm_arcsec": [
+      5.87,
+      5.03,
+      4.35,
+      6.24,
+      8.85,
+      8.42,
+      7.35,
+      5.13,
+      9.55,
+      7.88,
+      7.09,
+      9.27,
+      6.11,
+      8.12,
+      8.09,
+      7.84,
+      6.81
+    ]
+  },
+  "figure_16": "outputs/figures/fig16_1865_sirius_seeing_and_13in_focus_curve.png"
+}

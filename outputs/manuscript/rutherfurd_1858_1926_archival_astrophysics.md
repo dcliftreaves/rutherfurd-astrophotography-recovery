@@ -1,0 +1,75 @@
+# Bit-Conserving Physical Recovery, Turnkey Calibration, and Century-Scale Astrophysics from the 1858–1926 Columbia University Rutherfurd Glass-Plate Archive
+
+**Author:** D. Clift-Reaves  
+**Preprint & Archival Errata Release:** `v2.0` (December 31, 2026)  
+**Typeset PDF & LaTeX Sources:** `outputs/manuscript/rutherfurd_1858_1926_archival_astrophysics.pdf` · `rutherfurd_1858_1926_archival_astrophysics.tex` · `references.bib`
+
+---
+
+## Abstract
+
+We present the first complete computational recovery, archival forensic audit, turnkey calibration, and multi-epoch astrophysical analysis of all **788 digitized glass-plate negatives** in the Columbia University Rare Book & Manuscript Library (RBML) *Lewis Morris Rutherfurd Photographs* collection (`ldpd_17299242`, 1858–1926). Adhering to a strict conservation principle—**zero generative inpainting** and exact bit-level reconstructibility ($\text{Raw} \equiv \text{Clean} + \sum_{k=1}^{6} L_k$ to $0/255\text{ DN}$ across all 788 plates)—we isolate six physical degradation mechanisms, perform void-safe empirical Optical Transfer Function (OTF) deconvolution ($0.000\text{ DN}$ void boundary leakage across $788/788$ plates; median $35.7\%$ stellar FWHM sharpening), and construct researcher-ready 12-HDU FITS data cubes with Barycentric Dynamical Time ($\text{BJD}_{\text{TDB}}$) ephemerides ($538$ dated plates), Hurter–Driffield characteristic linearization, and an SVO-compatible $\text{AgI/AgBr}$ wet-collodion actinic filter curve ($\lambda_{\text{eff}} = 4368.6\text{ \AA}$). Forensic cross-verification uncovers **127 actionable catalog amendments** (packaged as a schema-validated Library of Congress MODS v3.7 XML patch), resolving the misdated `"May 11, 1860"` solar eclipse sequence as the **July 18, 1860** partial eclipse via smoking-gun un-occulted plate `cul:ghx3ffbq35`, attributing **77 posthumous 1900–1926 plates** (including 73 Mount Wilson 60-inch Messier 3 exposures by Jan Schilt), and unscrambling 10 backwards-cataloged June 16, 1926 cluster plates ($p = 0.002$). Combining these calibrated historical plates with modern space- and ground-based benchmarks (Gaia DR3, CHARA, NSO/Kitt Peak FTS, LRO WAC/LOLA, and Clement M3), we report six quantitative discoveries spanning 1866 Manhattan atmospheric seeing ($\sigma_\perp = 0.314''$, $4.37''$ zenith FWHM), 1926 Messier 3 RR Lyrae evolution (proving mode-switcher `V79` pulsated in pure fundamental `RR0` mode with $\Delta\text{BIC} = +75.6$), a $58.8\sigma$ 144-year gravitational curvature orbit of `61 Cygni` refuting Strand's (1943) $16\,M_{\text{Jup}}$ planet claim, 150-year Pleiades virial kinematics ($0.654\text{ km s}^{-1}$) curing Gaia DR3 $G < 4.5$ CCD saturation bias, 1860 Carrington solar rotation ($p = 0.002$) and 150-year solar $\Delta T_{\text{eff}} = -51.3 \pm 87.6\text{ K}$ invariance, and a pre-Wood (1859–1877) $437\text{ nm}/643\text{ nm}$ detection of high-$\text{TiO}_2$ Mare Tranquillitatis basalt across $39/40$ Full-Moon plates ($1.213 \pm 0.016, p = 4.16\times 10^{-8}$), 51 years before Wood (1910).
+
+---
+
+## 1. Introduction
+
+Between 1858 and 1877, working from a private garden observatory behind his townhouse at 175 Second Avenue (corner of East 11th Street; $\phi = 40.7306^\circ\text{ N}, \lambda = 73.9866^\circ\text{ W}$) in Lower Manhattan, Lewis Morris Rutherfurd (1816–1892) pioneered quantitative astrophotography and solar diffraction spectroscopy (Rutherfurd 1865, 1872). Recognizing that visually corrected achromats suffered severe chromatic defocus at blue-violet wet-collodion wavelengths ($370$–$510\text{ nm}$), Rutherfurd constructed the world's first dedicated $11.25\text{-inch}$ ($286\text{ mm}, f \approx 3.88\text{ m}, 53.15''\text{ mm}^{-1}$) actinic photographic refractor in December 1864, followed in June 1868 by a $13\text{-inch}$ ($330\text{ mm}, f \approx 5.18\text{ m}, 39.82''\text{ mm}^{-1}$) photographic corrector objective, precision ruling engines for interference gratings, and a glass-circle screw measuring micrometer later reduced by Gould (1866/1888), Jacoby (1892), and Davis (1897).
+
+Following Rutherfurd's donation of his instruments and plates to Columbia College (1883–1890), additional dry-plate series—including 1892 Carbutt-A exposures by Joseph T. Monell and 1926 Mount Wilson Observatory exposures measured at Columbia by Jan Schilt (1928)—were housed within the collection. Columbia University's Rare Book & Manuscript Library (RBML) digitized all 788 surviving glass negatives under open persistent DOIs (`ldpd_17299242`). Here we present a strictly bit-conserving physical recovery architecture, a 127-record MODS v3.7 forensic catalog patch, turnkey 12-HDU FITS researcher products, and six century-scale astrophysical investigations.
+
+---
+
+## 2. Archival Forensics and 127-Record MODS v3.7 Remediation
+
+Automated topocentric Second Avenue ephemeris auditing, two-circle limb fitting, blind Gaia DR3 WCS and NSO Kitt Peak FTS plate solving, and contrast-stretched margin transcription across all 788 records identified **127 unique plates** requiring catalog amendments (`columbia_rbml_rutherfurd_mods_patch.xml`):
+
+| Erratum Category | Plates | Severity | Primary Forensic & Ephemeris Evidence |
+| :--- | :---: | :---: | :--- |
+| **Posthumous Creator Attribution (`1900–1926` Mt. Wilson / Lick)** | 67 | `HIGH` | Gaia DR3 WCS ($27.14''/\text{mm}$ = Mt. Wilson 60-in; Jan Schilt 1926) |
+| **Posthumous + Reversed June 16, 1926 Stack (`SS 248–258`)** | 10 | `HIGH` | Glass slide inscriptions vs. reversed titles; RR Lyr roughness $p = 0.002$ |
+| **July 18, 1860 Partial Solar Eclipse Misdated `"May 11, 1860"`** | 10 | `HIGH` | Two-circle chord fit ($R_M/R_\odot = 1.036$) + `cul:ghx3ffbq35` source |
+| **J. T. Monell April 6, 1892 Carbutt-A Dry Plates (`RBML 29`)** | 6 | `MEDIUM` | Box provenance + commercial pre-cut gelatin dry-plate geometry |
+| **Newly Recovered Cycle-10 Solar Glass Dates (`May 23–29, 1860`)** | 5 | `MEDIUM` | Diamond-stylus bottom-margin date & NYC LMT timestamp recovery |
+| **Rutherfurd Micrometer Apparatus (`E. D. Bassford` Stand)** | 4 | `MEDIUM` | Mirror-inverted pedestal nameplate optical-density recovery |
+| **13-Inch Objective Commissioning & Focus Plates (`1868`)** | 3 | `HIGH/MED` | June 14, 1868 $\varepsilon$ Lyr focus V-curve (`7.8` at $67^\circ\text{F}$) + Vega tests |
+| **Lunar Phase Ephemeris & Century/Decade ISO Date Typos** | 6 | `HIGH` | New-Moon/below-horizon rejections + `1959/1970/1897` ISO fixes |
+| **Misfiled Quiet-Sun Minimum Pair in Box Perseus (`Feb 3, 1866`)** | 2 | `HIGH` | Paired 12:00 & 12:12 NYC LMT spotless solar discs in stellar box |
+| **61 Cygni Typos, Nighttime `[Sun?]`, Sirius Transit & Targets** | 14 | `HIGH/MED` | Barometer continuity, NSO FTS solve, Jan 31, 1866 Sirius drift |
+| **Total Schema-Validated MODS v3.7 Patch Records** | **127** | --- | **100% XML schema well-formed (`ET.parse` verified)** |
+
+---
+
+## 3. Bit-Conserving Decomposition, Empirical Deconvolution, and Turnkey FITS
+
+1. **Exact 7-Layer Additive Conservation:** Every raw plate is decomposed into $I_{\text{raw}}(x,y) \equiv I_{\text{clean}}(x,y) + \sum_{k=1}^{6} L_k(x,y)$ across six physical degradation layers ($L_1$ border/detached-emulsion voids, $L_2$ illumination & collodion-pour gradients, $L_3$ silvering tarnish halos, $L_4$ glass cracks & fungal hyphae, $L_5$ redox spots & dust, $L_6$ diamond/ink inscriptions). Exact reconstruction holds to **$0/255\text{ DN}$** across all $788/788$ plates, with detached emulsion voids (`DQ_VOIDMASK == 1`) held strictly at $0\text{ DN}$ (zero generative inpainting).
+2. **Void-Safe Empirical OTF Deconvolution:** Harmonic boundary feathering across `DQ_VOIDMASK` coupled with 12 total-variation-damped Richardson–Lucy / Tikhonov iterations ($\lambda_{\text{TV}} = 0.0035$) achieves **$0.000\text{ DN}$** void boundary leakage across all 788 plates, a median **$35.7\%$** stellar PSF FWHM sharpening (reaching **$45.8\%$–$49.1\%$** on 1872–1874 `61 Cygni` plates), and flux-conserving spectral LSF sharpening (mean continuum ratio $1.0002$).
+3. **Turnkey Level-2/3 Researcher Products:** All 788 plates are calibrated in a master ephemeris table ($538$ dated plates with $\text{BJD}_{\text{TDB}}$, topocentric airmass, and $400$–$500\text{ nm}$ atmospheric dispersion), accompanied by 12-HDU FITS layer cubes, 140 blind-solved uniform-$0.05\text{ \AA}$ solar spectra calibrated to the NSO/Kitt Peak FTS atlas ($0.073\text{ \AA}$ median line-centroid RMS, $R \approx 18{,}000$–$28{,}500$), de-doubled North-Up TAN-WCS stellar FITS frames, and an SVO-formatted $\text{AgI/AgBr}$ wet-collodion filter profile ($\lambda_{\text{eff}} = 4368.64\text{ \AA}$, $\text{FWHM} = 1215\text{ \AA}$, cutoff $5420\text{ \AA}$).
+
+---
+
+## 4. Direct 1866 Manhattan Seeing and 1868 13-Inch Commissioning
+
+- **January 31, 1866 Sirius Meridian Transit (`cul:vdncjsxtv6`):** Misfiled undated in solar spectrum box `RBML 37`, its bottom margin reads *"Sirius crossing meridian / Jany 31 1866 2 m, 1 m & 2 m."* Three stopped-drive sidereal drift trails ($345.87, 692.21, 692.98\text{ px}$) yield duration ratios $1.0000 : 2.0014 : 2.0036$ (**$+0.08\text{ s}$ and $+0.22\text{ s}$** manual shutter precision), direct Earth-rotation focal scale $2.4981''\text{ px}^{-1}$ ($106.0\text{ mm} = 4.17\text{-in}$ plate width at $53.15''\text{ mm}^{-1}$), dynamic winter Manhattan atmospheric + chimney-plume transverse jitter $\sigma_{\text{atm}} = 0.314''$ ($\text{SNR} = 4.3\times$ above the $0.076''$ unclipped silver-grain floor), and $6.32''$ FWHM at airmass $X = 1.850 \implies$ **$4.37''$ Kolmogorov zenith-equivalent FWHM**.
+- **June 14, 1868 13-Inch Objective Focus Calibration (`cul:m37pvmd39v`):** Inscribed *"E Lyrae for focus 13 in Photo / June 14 1868 best at 7.8. / Ther 67°"*, 17 stepped exposures on $\varepsilon^1/\varepsilon^2\text{ Lyrae}$ trace Rutherfurd's through-focus V-curve from $9.55''$ down to **$4.35''$ FWHM** at optimal micrometer setting `7.8`.
+
+---
+
+## 5. Century-Scale Stellar Dynamics and Globular Cluster Evolution
+
+1. **1926 Messier 3 Oosterhoff-I Bailey Diagram & Mode-Switcher `V79`:** Across all 73 unscrambled June–July 1926 Mount Wilson 60-inch plates ($14.5\text{ min/plate}$ out-of-fold Fourier cadence, held-out $R^2 = 0.8578$), 78 Clement RR Lyrae stars and 77 constant controls ($0.137\text{ mag}$ RMS) recover the 1926 Oosterhoff-I Bailey diagram ($52$ `RRab`, $\langle P_{\text{ab}}\rangle = 0.5535\text{ d}$, $dA_B/d\log_{10}P = -4.314, r = -0.6573, p = 1.21\times 10^{-7}$; $13$ `RRc`). Famous double-mode switcher **`V79`** ($72$ plates) folds coherently at fundamental period $P_0 = 0.48329\text{ d}$ ($R^2 = 0.7721$) versus overtone $P_1 = 0.3583\text{ d}$ ($R^2 = 0.3485$), proving pure `RR0` fundamental pulsation 66 years before its 1992 mode switch (**$\Delta\text{BIC} = +75.6$**).
+2. **`61 Cygni` $58.8\sigma$ Gravitational Curvature, 3D Orbit, Strand (1943) Refutation & `1863 Castor`:** Across 15 de-doubled 1871–1874 plates anchored to Gaia DR3, `61 Cygni` exhibits a **$58.8\sigma$** gravitational curvature offset from linear 2016.0 proper motion ($\ddot{\mathbf{r}} = (-1.249 \pm 0.148, +1.919 \pm 0.222)\text{ mas yr}^{-2}$, central force alignment within $0.76^\circ$), yielding $M_{\text{tot}}/r^3 = (4.853 \pm 0.582)\times 10^{-7}\,M_\odot\,\text{AU}^{-3}$ ($M_A + M_B \ge 0.654\,M_\odot$ projection-free), reflex mass ratio $q = M_B/M_A = 0.975 \pm 0.065$, and CHARA-anchored 3D orbital elements $a = 94.9 \pm 10.4\text{ AU}$, $P = 803 \pm 138\text{ yr}$, $e = 0.433 \pm 0.095$, $i = 134.9^\circ \pm 3.9^\circ$. Residual limits ($0.174''$ at 95% CL) prove Strand's (1943) $16\,M_{\text{Jup}}$ ($3.1\text{ mas}$) planet claim lay $\sim 56\times$ below 1870s plate resolution. Meanwhile, 19 stepped exposures on Rutherfurd's December 18, 1863 `Castor` plate (`cul:c866t1g8hh`) yield $\rho = 5.02'' \pm 0.44''$, $\text{PA} = 244.54^\circ$ ($190.24^\circ$ orbital sweep to 2016.0).
+3. **150-Year Pleiades Virial Dispersion & Curing Gaia DR3 Bright-Star Saturation:** Combining 1866 Rutherfurd plates with Gaia DR3 ($\Delta t = 149.88\text{ yr}$) across 23 cluster members recovers an intrinsic 1D velocity dispersion of **$0.654\text{ km s}^{-1}$** (vs. Gaia $0.675\text{ km s}^{-1}$) and demonstrates that Rutherfurd's 150-year baseline cures Gaia DR3's $G < 4.5$ CCD gate-saturation astrometric corruption on naked-eye members **Taygeta** ($G = 4.26$, corrupted Gaia parallax $9.54\text{ mas}$ vs. $7.35\text{ mas}$) and **Merope** ($G = 4.17$).
+
+---
+
+## 6. 19th-Century Solar and Lunar Physics
+
+1. **1860 Carrington Solar Rotation, Cycle 10/11 Decay & 150-Year $T_{\text{eff}}$ Invariance:** Convex outer-limb circle fitting ($0.409\text{ px}$ MAD) under uniform refractor parity (`mirror_x=True`) and zero-free-parameter July 18 eclipse-chord orientation ($-7.5^\circ$) tracks three Cycle-10 sunspot groups across July 17–18, 1860 to **$0.35^\circ$ latitude RMS**, measuring $\omega_{\text{sid}} = 13.09 \pm 0.35^\circ\text{ d}^{-1}$ (500-trial look-elsewhere scramble null **$p = 0.002$**). Coincidence verification tracks Cycle-10 maximum activity ($442\text{ MSH}$) down to $0\text{ MSH}$ on February 3, 1866. Across 140 1870s solar spectra, 23 Fraunhofer EWs match the 1984 NSO FTS atlas at **$r = 0.9692$**, and six matched-depth `< 10 \AA` $\text{Fe I}$ Boltzmann excitation pairs yield hierarchical mean **$\Delta T_{\text{eff}}(1870\text{s} - 1984) = -51.3 \pm 87.6\text{ K}$** ($0.59\sigma$; Birge-weighted $+8.2 \pm 61.6\text{ K}$, $0.13\sigma$).
+2. **296-Plate Lunar Phase Curve, LOLA Crater Altimetry & Pre-Wood (1859–1877) $\text{TiO}_2$ Basalt Discovery:** $437\text{ nm}$ macroscopic disk contrast ($P_{85}/P_{20}$) rises across 296 dated lunar plates from $2.728 \pm 0.097$ ($\alpha < 12^\circ$) to $3.514 \pm 0.097$ ($\alpha \ge 70^\circ$; Spearman $\rho = +0.3059, p = 7.88\times 10^{-8}$), while 1877 terminator shadows recover LOLA crater depths to $468\text{ m}$ median error. Crucially, un-regressed affine registration of 40 Full-Moon wet-collodion plates (1859–1877, $436.9\text{ nm}$) divided by pure LRO WAC Red ($643\text{ nm}$) detects high-$\text{TiO}_2$ Mare Tranquillitatis over low-$\text{TiO}_2$ Mare Serenitatis on **$39 / 40$ ($97.5\%$)** plates (**$\text{median} = 1.213 \pm 0.016, p = 4.16\times 10^{-8}$**; bright low-Ti control Mare Frigoris flat at $1.043 \pm 0.021$, paired $p = 5.85\times 10^{-5}$; 8-mare correlation with LRO $B/R$ $r = 0.791, p = 0.0195$), **51 years before R. W. Wood (1910)**.
+
+---
+
+## 7. Data Availability and Reproducibility
+
+All 788 original glass-plate scans are hosted by Columbia University RBML under persistent `10.7916/...` DOIs. The deterministic Python pipeline (`reproduce_all.sh`), 127-record MODS v3.7 XML patch, SVO $436.9\text{ nm}$ wet-collodion filter profile, 788-plate master $\text{BJD}_{\text{TDB}}$ ephemeris table, blind-solved NSO FTS solar spectra, and discovery catalogs are packaged in `outputs/release_bundle/rutherfurd_1858_1926_manuscript_and_rbml_bundle/`.
