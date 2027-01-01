@@ -4,7 +4,7 @@
 # Repository: https://github.com/dcliftreaves/rutherfurd-astrophotography-recovery
 #
 # Keeps the Git repository < 25 MB while downloading all 788 archival glass-plate
-# scans directly from Columbia University RBML's public IIIF / persistent DOIs
+# scan derivatives from Columbia University RBML's public IIIF / persistent DOIs
 # (`10.7916/...`) and regenerating every 7-layer WebP stack, 12-HDU FITS cube,
 # blind-solved NSO FTS solar spectrum, WCS astrometric solution, and figure.
 #
@@ -62,4 +62,4 @@ python3 scripts/06_build_interactive_observatory.py
 
 echo "[7/7] Running turnkey researcher verification quickstart..."
 python3 examples/quickstart_rutherfurd_turnkey.py
-echo "Complete! All 788 7-layer stacks, FITS cubes, MODS v3.7 errata, figures, and discovery catalogs reproduced."
+echo "Complete! Processing finished. Check download warnings, layer counts and showcase FITS products."
